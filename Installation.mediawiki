@@ -1,7 +1,7 @@
 Just visit KC3改 on Chrome Webstore and click on the "Free" button at the top:
 
 ====Install Link====
-[Visit on Chrome Webstore](https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh)
+[https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh Visit on Chrome Webstore]
 '''Please uninstall the old KC3!'''
 
 ====Requirements====
