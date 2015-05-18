@@ -6,6 +6,6 @@ Just visit KC3改 on Chrome Webstore and click on the "Free" button at the top:
 
 
 ==Requirements==
-* '''Browser''': Just your [Google Chrome](http://www.google.com/chrome)
+* '''Browser''': Just your [http://www.google.com/chrome Google Chrome]
 * '''OS''': Will work on any OS that has Chrome
 * '''Device''': Will work on computers, ''not confirmed for mobile''
