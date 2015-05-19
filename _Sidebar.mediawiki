@@ -1,0 +1,17 @@
+* '''Setup'''
+** [[Installation]]
+** [[Updating]]
+** [[Removal]]
+* '''Gameplay Options'''
+** [[Play: API Link|API Link]]
+** [[Play: DMM Frame|DMM Frame]]
+** [[Play: DMM Website|DMm Website]]
+** [[Play: API Address|API Address]]
+* '''Features'''
+** A
+** B
+** C
+* '''FAQ'''
+** A
+** B
+** C
