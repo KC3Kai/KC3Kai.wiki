@@ -1,12 +1,10 @@
 Successor to KanColle Command Center, KC3改 is a Kantai Collection Game Viewer containing useful tools. It's an easy one-click installation from the Chrome Webstore, and its free!
 __NOTOC__
-==Installation==
-Just visit KC3改 on Chrome Webstore and click on the "Free" button at the top:
 
 ===[https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh Visit on Chrome Webstore]===
 '''Please uninstall the old KC3!'''
 
-===Requirements===
+'''Requirements'''
 * '''Browser''': Just your [http://www.google.com/chrome Google Chrome]
 * '''OS''': Will work on any OS that has Chrome
 * '''Device''': Will work on computers, ''not confirmed for mobile''
