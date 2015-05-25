@@ -9,7 +9,7 @@
 ** [[Gameplay: Direct API Link|Direct API Link]]
 * '''Features'''
 ** [[Game Screen]]
-*** [[On-screen Translations]]
+*** [[On-screen Translations|Translations]]
 *** [[Screenshot Feature]]
 ** [[Panel]]
 *** [[Panel: Activity Boxes|Activity Boxes]]
