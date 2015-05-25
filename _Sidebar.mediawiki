@@ -1,8 +1,8 @@
 '''Setup'''
 * [[Installation]]
-* [[Updating]] - important, please read
+* [[Updating]]
 * [[Removal]]
-* [[Troubleshooting]] - in case you encounter errors or is stuck somewhere
+* [[Troubleshooting]]
 
 '''Gameplay Options'''
 * [[Gameplay: Framed API Link|Framed API Link]]
