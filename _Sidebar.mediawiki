@@ -10,7 +10,7 @@
 * '''Features'''
 ** [[Game Screen]]
 *** [[On-screen Translations|Translations]]
-*** [[Screenshot Feature]]
+*** [[Screenshot Feature|Screenshot]]
 ** [[Panel]]
 *** [[Panel: Activity Boxes|Activity Boxes]]
 ** [[Strategy Room]]
