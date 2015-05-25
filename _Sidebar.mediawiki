@@ -1,17 +1,34 @@
-* '''Setup'''
-** [[Installation]]
-** [[Updating]]
-** [[Removal]]
-* '''Gameplay Options'''
-** [[Play: API Link|API Link]]
-** [[Play: DMM Frame|DMM Frame]]
-** [[Play: DMM Website|DMm Website]]
-** [[Play: API Address|API Address]]
-* '''Features'''
-** A
-** B
-** C
-* '''FAQ'''
-** A
-** B
-** C
+'''Setup'''
+* [[Installation]]
+* [[Updating]] - important, please read
+* [[Removal]]
+* [[Troubleshooting]] - in case you encounter errors or is stuck somewhere
+
+'''Gameplay Options'''
+* [[Gameplay: Framed API Link|Framed API Link]]
+* [[Gameplay: Direct DMM website|Direct DMM website]]
+* [[Gameplay: Direct API Link|Direct API Link]]
+
+'''Features'''
+* [[Game Screen]]
+** [[On-screen Translations]]
+** [[Screenshot Feature]]
+* [[Panel]]
+** [[Panel: Activity Boxes|Activity Boxes]]
+* [[Strategy Room]]
+** [[Strategy Room: Home|Home]]
+** [[Strategy Room: Fleets|Fleets]]
+** [[Strategy Room: Quests|Quests]]
+** [[Strategy Room: Ships|Ships]]
+** [[Strategy Room: Equipment|Equipment]]
+** [[Strategy Room: Regular Maps|Regular Maps]]
+** [[Strategy Room: Extra operations|Extra operations]]
+** [[Strategy Room: Events|Events]]
+** [[Strategy Room: Development|Development]]
+** [[Strategy Room: Construction|Construction]]
+** [[Strategy Room: LSC|LSC]]
+** [[Strategy Room: Resources|Resources]]
+** [[Strategy Room: Consumables|Consumables]]
+* [[Settings]]
+**  [[Settings: Alert Sounds|Alert Sounds]]
+**  [[Settings: Backgrounds|Backgrounds]]
