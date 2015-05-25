@@ -10,25 +10,39 @@ __NOTOC__
 
 
 ==Help Contents==
+'''Note''': Each article contains its own mini-FAQ for the specific topic
+
 ===Setup===
 * [[Installation]]
-* [[Updating]]
+* [[Updating]] - important, please read
 * [[Removal]]
+* [[Troubleshooting]] - in case you encounter errors or is stuck somewhere
 
 ===Gameplay Options===
-* 1
-* 2
-* 3
-* 4
+* [[Gameplay: Framed API Link]]
+* [[Gameplay: Direct DMM website]]
+* [[Gameplay: Direct API Link]]
 
 ===Features===
-* 5
-** 9
-
-===FAQ===
-* 1
-* 2
-* 3
-* 4
-* 5
-* 6
+* [[Game Screen]]
+** [[On-screen Translations]]
+** [[Screenshot]]
+* [[Panel]]
+** [[Panel: Activity Boxes]]
+* [[Strategy Room]]
+** [[Strategy Room: Home]]
+** [[Strategy Room: Fleets]]
+** [[Strategy Room: Quests]]
+** [[Strategy Room: Ships]]
+** [[Strategy Room: Equipment]]
+** [[Strategy Room: Regular Maps]]
+** [[Strategy Room: Extra operations]]
+** [[Strategy Room: Events]]
+** [[Strategy Room: Development]]
+** [[Strategy Room: Construction]]
+** [[Strategy Room: LSC]]
+** [[Strategy Room: Resources]]
+** [[Strategy Room: Consumables]]
+* [[Settings]]
+**  [[Settings: Alert Sounds]]
+**  [[Settings: Backgrounds]]
