@@ -8,7 +8,8 @@ __NOTOC__
 * '''OS''': Will work on any OS that has Chrome
 * '''Device''': Will work on computers, ''not confirmed for mobile''
 
-==Contents==
+
+==Help Contents==
 ===Setup===
 * [[Installation]]
 * [[Updating]]
