@@ -46,3 +46,10 @@ __NOTOC__
 * [[Settings]]
 **  [[Settings: Alert Sounds|Alert Sounds]]
 **  [[Settings: Backgrounds|Backgrounds]]
+
+===Technical===
+** [[Cookies]]
+** [[Reading your data]]
+
+===Other Topics===
+** [[Languages]]
