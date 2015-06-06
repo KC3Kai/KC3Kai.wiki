@@ -1,5 +1,5 @@
 '''Direct DMM website''' is an option on how you can play KanColle with KC3改. This is originally made for our cautious group of friends who worry about safety and do not prefer API links, nor iframes. This means this is  the absolute safest way to play:
-* You are ensured your API link is updated since just opening this refreshes your API link
+* You are ensured your API link is updated, since just the fact you visited the DMM play page refreshes your API link
 * DMM is the original intended way to play the game, so yea, its safest
 
 ==Gameplay Mechanism==
@@ -16,6 +16,8 @@ Think of it as a spoon-feed for new players who don't know how this works, and h
 ===Where did "Play via DMM Frame" go?===
 Starting v010, playing via DMM will be done directly on the DMM netgame portal website itself. There will be no more DMM frames with custom backgrounds, etc.
 
-'''Reason:''' Play via DMM is made for our overly cautious group of friends who still worry about safety. Playing it on a frame, with backgrounds and translations, defeats its purpose. Who of us worries about safety that much but still applies customizations? Therefore DMM gameplay will only be at the DMM website itself, which as mentioned, is meant for the cautious.
+'''Reason:''' Play via DMM is made for our overly cautious group of friends who still worry about safety. Playing it on a frame, with backgrounds and translations, defeats its purpose. Who of us worries about safety that much but still applies customizations and uses an iframe? Therefore DMM gameplay will only be at the DMM website itself, which as mentioned, is meant for the cautious.
+
+If you still wanna use custom backgrounds, go use [[Gameplay: Framed API Link|API links]]
 
 __NOTOC__
