@@ -1,4 +1,4 @@
-* [[Home|KC3改 Wiki Home]]
+* '''[[Home|KC3改 Wiki Home]]'''
 * '''Setup'''
 ** [[Installation]]
 ** [[Updating]]
