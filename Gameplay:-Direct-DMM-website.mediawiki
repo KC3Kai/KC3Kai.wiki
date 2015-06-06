@@ -7,7 +7,9 @@ Selecting "Play on DMM Website" on the menu only opens a new page, an HTML file 
 
 On the opened page, you will be shown instructions on how to optionally open "[[Panel|Admiral Dashboard]]". This admiral dashboard, or commonly known as "F12 panel", or just "panel", is the one showing you fleet statuses on real-time, timers, totals like ELoS, AFP, morale, etc. After you've opened the Admiral Dashboard, you will be automatically be redirected to the DMM website to play.
 
-Alternatively, you can click the "Start the game now" button to proceed to the game without bothering about the "Admiral Dashboard". This will redirect you to the DMM kancolle page, where you can play.
+Alternatively, you can click the "Start the game now" button to proceed to the game without bothering about the "Admiral Dashboard". This will redirect you to the DMM website to play.
+
+After you're directed to DMM website, everything is how its supposed to be, playing how its meant to be played. No on-screen translations, no iframes, etc. See [[Reading your data]] article to know more about how we know your data even if you're on DMM.
 
 ==FAQ==
 ===Why need an extra intro page before directing to DMM website?===
