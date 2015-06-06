@@ -1,4 +1,4 @@
-'''Direct DMM website''' is an option on how you can play KanColle with the support of KC3改. This is originally made for our cautious group of friends who worry about safety and do not prefer API links, nor iframes. This means this is  the absolute safest way to play:
+'''Direct DMM website''' is an option on how you can play KanColle with KC3改. This is originally made for our cautious group of friends who worry about safety and do not prefer API links, nor iframes. This means this is  the absolute safest way to play:
 * You are ensured your API link is updated since just opening this refreshes your API link
 * DMM is the original intended way to play the game, so yea, its safest
 
