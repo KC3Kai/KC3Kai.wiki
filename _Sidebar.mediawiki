@@ -33,3 +33,5 @@
 * '''Technical'''
 ** [[Cookies]]
 ** [[Reading your data]]
+* '''Other Topics'''
+** [[Languages]]
