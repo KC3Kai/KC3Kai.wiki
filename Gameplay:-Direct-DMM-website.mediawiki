@@ -5,11 +5,14 @@
 ==Gameplay Mechanism==
 Selecting "Play on DMM Website" on the menu only opens a new page, an HTML file within KC3改. The game is not open at this point. Game client is not open and there is no call to the servers yet. At this point we just opened a file within your computer, included in the KC3改 package (<code>web.html</code>).
 
-On the opened page, you will be shown instructions on how to optionally open "[[Panel|Admiral Dashboard]]". This admiral dashboard, or commonly known as "F12 panel", or just "panel", is the one showing you fleet statuses on real-time, timers, totals like ELoS, AFP, morale, etc.
+On the opened page, you will be shown instructions on how to optionally open "[[Panel|Admiral Dashboard]]". This admiral dashboard, or commonly known as "F12 panel", or just "panel", is the one showing you fleet statuses on real-time, timers, totals like ELoS, AFP, morale, etc. After you've opened the Admiral Dashboard, you will be automatically be redirected to the DMM website to play.
 
 Alternatively, you can click the "Start the game now" button to proceed to the game without bothering about the "Admiral Dashboard". This will redirect you to the DMM kancolle page, where you can play.
 
 ==FAQ==
+===Why need an extra intro page before directing to DMM website?===
+Think of it as a spoon-feed for new players who don't know how this works, and how to open the '''Admiral Dashboard'''. For everyone at least, this page is also the perfect time to open it since we need the panel open at the very start of your game. Opening the panel too late in the middle of a gameplay session will not ensure that data is updated. Things like equipment list and construction timers are loaded at the start of the game.
+
 ===Where did "Play via DMM Frame" go?===
 Starting v010, playing via DMM will be done directly on the DMM netgame portal website itself. There will be no more DMM frames with custom backgrounds, etc.
 
