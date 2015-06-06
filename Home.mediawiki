@@ -48,8 +48,8 @@ __NOTOC__
 **  [[Settings: Backgrounds|Backgrounds]]
 
 ===Technical===
-** [[Cookies]]
-** [[Reading your data]]
+* [[Cookies]]
+* [[Reading your data]]
 
 ===Other Topics===
-** [[Languages]]
+* [[Languages]]
