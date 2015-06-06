@@ -17,3 +17,5 @@ Think of it as a spoon-feed for new players who don't know how this works, and h
 Starting v010, playing via DMM will be done directly on the DMM netgame portal website itself. There will be no more DMM frames with custom backgrounds, etc.
 
 '''Reason:''' Play via DMM is made for our overly cautious group of friends who still worry about safety. Playing it on a frame, with backgrounds and translations, defeats its purpose. Who of us worries about safety that much but still applies customizations? Therefore DMM gameplay will only be at the DMM website itself, which as mentioned, is meant for the cautious.
+
+__NOTOC__
