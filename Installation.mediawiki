@@ -1,11 +1,22 @@
 Just visit KC3改 on Chrome Webstore and click on the "Free" button at the top:
 
-==Install Link==
 ===[https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh Visit on Chrome Webstore]===
-'''Please uninstall the old KC3!'''
-
-
-==Requirements==
+'''Requirements'''
+* '''Uninstall the old KC3!'''
 * '''Browser''': Just your [http://www.google.com/chrome Google Chrome]
 * '''OS''': Will work on any OS that has Chrome
 * '''Device''': Will work on computers, ''not confirmed for mobile''
+
+==FAQ==
+===I get a NETWORK_FAILED error on Chrome Webstore===
+[(- 8-)](https://www.google.com.ph/?#q=network_failed%20chrome%20webstore)
+
+===Can I use other Chromium-based browser?===
+While other chromium-based browsers are not officially supported by the extension, you may still attempt to install it.
+
+Not being officially supported doesn't mean it will be buggy or will have less features, it just means the development team is not responsible and in no obligation to assist and answer questions in installing it. Don't worry though, I'm not that bad of a person and I will still answer to some extent. This is why the following FAQ question will already explain the basic thing you need to do.
+
+===How can I install this to other Chromium-based browsers?===
+Head to the [Releases page here on KC3改 GitHub](https://github.com/dragonjet/KC3Kai/releases), and download the latest `.crx` file there. If the latest claimed version is not there, and that the webstore says there is a higher version, head to the [issues tracker](https://github.com/dragonjet/KC3Kai/issues) and submit a '''New issue''' with the label ''Help'', title ''[CRX Request] Version XX'' where "XX" is the version you want.
+
+Once you have the `.crx` file, open your Chromium-based browser and go to its Extensions page. Drag the `.crx` file onto the page and it will start installation.
