@@ -10,14 +10,18 @@ Just visit KC3改 on Chrome Webstore and click on the "Free" button at the top:
 ==FAQ==
 ===I get a NETWORK_FAILED error on Chrome Webstore===
 [https://www.google.com.ph/?#q=network_failed%20chrome%20webstore (- 8-)]
+* Make sure you are using the latest Chrome
+* Temporarily disable Firewall or add Chrome to the Trusted list. ''You may re-enable Firewall immediately after installation.''
 
 ===Can I use other Chromium-based browser?===
 While other chromium-based browsers are not officially supported by the extension, you may still attempt to install it.
 
-Not being officially supported doesn't mean it will be buggy or will have less features, it just means the development team is not responsible and in no obligation to assist and answer questions in installing it. Don't worry though, I'm not that bad of a person and I will still answer to some extent. This is why the following FAQ question will already explain the basic thing you need to do.
+Not being officially supported doesn't mean it will have less features, it just means the development team is not responsible and in no obligation to assist and answer questions in installing or using it. Also, it is not guaranteed that bugs isolated to those browsers will be fixed nor even given enough attention.
+
+Don't worry though, I'm not that bad of a person and I will still answer to some extent, and will probably fix if its reasonable. This is why the following FAQ question will already explain the basic thing you need to do.
 
 ===How can I install this to other Chromium-based browsers?===
-Head to the [https://github.com/dragonjet/KC3Kai/releases Releases page here on KC3改 GitHub], and download the latest `.crx` file there. If the latest claimed version is not there, and that the webstore says there is a higher version, head to the [https://github.com/dragonjet/KC3Kai/issues issues tracker] and submit a '''New issue''' with the label ''Help'', title ''[CRX Request] Version XX'' where "XX" is the version you want.
+Head to the [https://github.com/dragonjet/KC3Kai/releases Releases page here on KC3改 GitHub], and download the latest <code>.crx</code> file there. If the latest claimed version is not there, and that the webstore says there is a higher version, head to the [https://github.com/dragonjet/KC3Kai/issues issues tracker] and submit a '''New issue''' with the label ''Help'', title ''[CRX Request] Version XX'' where "XX" is the version you want.
 
-Once you have the `.crx` file, open your Chromium-based browser and go to its Extensions page. Drag the `.crx` file onto the page and it will start installation.
+Once you have the <code>.crx</code> file, open your Chromium-based browser and go to its Extensions page. Drag the <code>.crx</code> file onto the page and it will start installation.
 __NOTOC__
