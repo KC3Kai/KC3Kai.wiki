@@ -1,1 +1,18 @@
-[[https://github.com/dragonjet/KC3Kai/blob/master/wiki/images/KC3KaiTranslations.jpg|200px|right]]
+KC3改 offers '''on-screen quest translations''' for players using [[Gameplay: Framed API Link|framed API links]].
+
+
+==How it works==
+[[https://github.com/dragonjet/KC3Kai/blob/master/wiki/images/KC3KaiTranslations.jpg]]
+
+
+==FAQ==
+====Is this bannable?====
+'''No'''. Just make sure you don't go doing screenshots and flailing around your translated picture with your HQ name. Some people even fear doing screenshots with the viewer interface itself, and this not just applies to KC3改. Yes, they even fear taking screenshots having KCV container. It's better safe than sorry. If you really want to share screenshots, edit the picture and blur out your HQ name. But technically speaking, if you play naturally, it's '''100% safe'''.
+
+====I have KC3改 installed but I don't see quest translations===
+* By default, it's disabled. [[Settings|Turn it on]].
+* It only works on [[Gameplay: Framed API Link|framed API links]].
+* It only works if [[Panel|F12 Panel / Admiral Dashboard]] is on.
+
+====Some quests are not translated====
+It must be a new quest, wait for next version.
