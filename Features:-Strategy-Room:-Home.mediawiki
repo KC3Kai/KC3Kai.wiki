@@ -3,18 +3,18 @@ __NOTOC__
 ====Admiral Info====
 Most of these information can also be found in your HQ page inside the game:
 
-* ID: Your unique player ID.
-* Name: Your chosen nickname.
-* Comment: Your chosen comment to be shown at PvP screen, HQ page or at Ranks.
-* Server: The name of the server you belong to.
-* Rank: Your rank.
-* Level: Your HQ level.
+* '''ID:''' Your unique player ID.
+* '''Name:''' Your chosen nickname.
+* '''Comment:''' Your chosen comment to be shown at PvP screen, HQ page or at Ranks.
+* '''Server:''' The name of the server you belong to.
+* '''Rank:''' Your rank.
+* '''Level:''' Your HQ level.
 
 ====Statistics====
 Most of these information is pretty straightforward. Again these can be found on your HQ page inside the game:
 
-PvP: Attacked: The amount of times you have been attacked by another player on your server.
-PvP: Attacked won: The amount of times you have been attacked by another player on your server but have won.
+* '''PvP: Attacked:''' The amount of times you have been attacked by another player on your server.
+* '''PvP: Attacked won:''' The amount of times you have been attacked by another player on your server but have won.
 
 ====News Feed====
 Information fed from the game status such as fleets returning from expeditions, PvP results, etc.
