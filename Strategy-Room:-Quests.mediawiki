@@ -1,0 +1,10 @@
+'''Currently this feature is undergoing experimentation, it is not available in the Webstore build of KC3 Kai (v009) and may have issues.'''
+
+The Quests tab presents tracking on the quests you are doing '''whilst''' using KC3 Kai. For more information about the quest you may want to refer to:
+* [http://kancolle.wikia.com/wiki/Quests Kancolle wikia]
+
+====Recurring quests====
+Recurring quests are shown at the top along with buttons to manually reset quests as needed. As you progress on with each recurring quest(s) completed they will be marked accordingly and present to you the next quest that follows suit.
+
+====Other quests=====
+These quests are usually one-off quests such as Marriage quests.
