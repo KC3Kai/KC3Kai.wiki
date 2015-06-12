@@ -15,7 +15,7 @@
 ** [[Panel]]
 *** [[Panel: Activity Boxes|Activity Boxes]]
 ** [[Strategy Room]]
-*** [[Features: Strategy Room: Home|Home]]
+*** [[Strategy Room: Home|Home]]
 *** [[Strategy Room: Fleets|Fleets]]
 *** [[Strategy Room: Quests|Quests]]
 *** [[Strategy Room: Ships|Ships]]
