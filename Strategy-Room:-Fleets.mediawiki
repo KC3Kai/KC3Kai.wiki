@@ -1,0 +1,6 @@
+Here is where you can find an overview of your fleet setup and various information that is handy.
+
+Every fleet has their fleet name set in the top left of the "bubble" box. Followed by this the combined total level of that fleet, Old Line Of Sight (LoS) calculation, New Equipment Line of Sight (ELoS) calculation as well as your entire fleet's overall speed.
+The next few lines describes the ship class, their names as well the equipments that are set for them.
+
+'''Note''' If you have one ship in your fleet that is slow. The entire fleet will be marked as slow.
