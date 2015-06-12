@@ -17,7 +17,7 @@
 * [http://download.tortoisegit.org/ Download] the tortoisegit. Choose your desired release preference of either stable or testing.
 * Install tortoisegit.
 * ...
-* Point your git link to: <nowiki>git@github.com:dragonjet/KC3Kai.git</nowiki>
+* Point your git link to: <code>git@github.com:dragonjet/KC3Kai.git</code>
 * Clone this on a folder in your computer via the right click button and then Git clone
 * Go into your Chrome browser > menu bar located on the right-hand part of the toolbar with an icon representing 3 horizontal layers > More tools > Extensions.
 * Check the box labelled "Developer mode" located on the right hand upper part of the window.
