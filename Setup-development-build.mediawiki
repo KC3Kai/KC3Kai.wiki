@@ -62,3 +62,5 @@ No, so long as you don't press the Idb button by accident (which only resets you
 * Once you have KC3 Kai popped out into a separate window, press Ctrl+Shift+I (which is the same as opening the developer tools itself).
 * The title of KC3 Kai debug window should be something like: Developer Tools - chrome-devtools://devtools/bundled/devtools.html?&remoteBase=https://chrome-devtools-frontend.appspot.com/serve_file/@196519/&can_doc=true&dockSide=undocked&toolbarColo
 * Go into the Console tab.
+
+__NOTOC__
