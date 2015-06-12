@@ -32,7 +32,7 @@
 ***  [[Settings: Alert Sounds|Alert Sounds]]
 ***  [[Settings: Backgrounds|Backgrounds]]
 * '''Technical'''
-** [[Developer version installation]]
+** [[Developer version installation.|Developer version installation]]
 ** [[Cookies]]
 ** [[Reading your data]]
 * '''Other Topics'''
