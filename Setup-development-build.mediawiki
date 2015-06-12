@@ -17,7 +17,7 @@
 * [http://download.tortoisegit.org/ Download] the tortoisegit. Choose your desired release preference of either stable or testing.
 * Install tortoisegit.
 * ...
-* git@github.com:dragonjet/KC3Kai.git
+* Point your git link to: [nowiki]git@github.com:dragonjet/KC3Kai.git[/nowiki]
 * Clone this on a folder in your computer via the right click button and then Git clone
 * Go into your Chrome browser > menu bar located on the right-hand part of the toolbar with an icon representing 3 horizontal layers > More tools > Extensions.
 * Check the box labelled "Developer mode" located on the right hand upper part of the window.
@@ -39,7 +39,7 @@ From top to bottom:
 * '''Idb''' Clears the internal database of KC3 Kai. Information such as crafting, sortieing, etc data will be cleared.
 * '''Cat''' Prompts a box for showing errors useful for writing custom messages to inform users.
 * '''Msg''' Shows the "status" to the user - useful for writing custom messages.
-* '''Open''' ???
+* '''Open''' Opens up the dashboard.
 * '''Crft''' Prompts a box for showing results of equipment crafting - useful for writing custom messages.
 * '''Com''' Prompts a box for showing compass results - useful for writing custom messages.
 
