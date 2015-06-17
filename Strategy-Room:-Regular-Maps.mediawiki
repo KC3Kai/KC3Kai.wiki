@@ -27,11 +27,14 @@ Clicking on any one of these "bubble" shaped windows will show more information 
 * '''Ship dropped''': Shows an icon of the ship that was dropped on that node.
 
 ==Questions and answers:==
-Question: '''I see the node letters does not correspond to the node letters shown on other sites or even on the maps itself!'''
-Answer: This was covered above, the node letters are '''internal reference''' that is they do not necessarily correspond with whatever node letter that was given from other sites/sources.
+'''Question: I see the node letters does not correspond to the node letters shown on other sites or even on the maps itself!'''
 
-Question: '''I noticed there was a drop for a particular node, but I never got that ship!'''
-Answer: Your ship slots are probably full at the time of that sortie. If and when that happens any result of the ship that was dropped would have been recorded into KC3 Kai '''however''' because your ship slots were full at the time of that sortie you will not get the ship as a result.
+'''Answer:''' This was covered above, the node letters are '''internal reference''' that is they do not necessarily correspond with whatever node letter that was given from other sites/sources.
 
-Question: '''I am browsing through my sortie history and for certain sorties I have used support fleets. However they do not show up as such. Why is that?'''
-Answer: This is a known bug with KC3 kai and it affects event maps for instance where the user had to rely on supports, boss supports or even escort fleet. In some cases, the extra fields may be shown if the user for instance backs out via clicking on other tab before clicking back onto the relevant tab and relevant section '''first''' before clicking on any other sections. In other words, if the affected sortie was 5-1 do not click on other sorties before clicking on 5-1 '''after''' you have clicked to some other tab first.
+'''Question: I noticed there was a drop for a particular node, but I never got that ship!'''
+
+'''Answer:''' Your ship slots are probably full at the time of that sortie. If and when that happens any result of the ship that was dropped would have been recorded into KC3 Kai '''however''' because your ship slots were full at the time of that sortie you will not get the ship as a result.
+
+'''Question: I am browsing through my sortie history and for certain sorties I have used support fleets. However they do not show up as such. Why is that?'''
+
+'''Answer:''' This is a known bug with KC3 kai and it affects event maps for instance where the user had to rely on supports, boss supports or even escort fleet. In some cases, the extra fields may be shown if the user for instance backs out via clicking on other tab before clicking back onto the relevant tab and relevant section '''first''' before clicking on any other sections. In other words, if the affected sortie was 5-1 do not click on other sorties before clicking on 5-1 '''after''' you have clicked to some other tab first.
