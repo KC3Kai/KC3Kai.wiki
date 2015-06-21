@@ -16,3 +16,14 @@ Starting '''Version 006''', KC3改 checks for the latest version when you open t
 # Click on "Update extensions now" button
 # Wait until KC3改 restarts (Make sure you are not mid-sortie)
 # Sometimes, if we ask for additional permissions from your Chrome, it will become disabled, you just need to re-enable them and allow new permissions, but '''do not re-install''' it.
+
+
+==FAQ==
+====I'm using CRX version, how do I update?====
+CRX installations on other Chromium-based browsers are not auto-update. Follow [[Installation#how-can-i-install-this-to-other-chromium-based-browsers|instructions here]] about creating a new issue with the specified title and tags.
+
+====There's a new version, the KC3改 menu still showing I'm on latest====
+It must be cache. Do not clear your cache though. Just follow the steps in the '''Procedures''' above. Once you're updated, the KC3改 menu will fix itself regardless of cache.
+
+====There's a new version, what to do?====
+Hm.. skip some steps in the '''Procedures''' above, you'll know where to start. It's self-explanatory man :v
