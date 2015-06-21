@@ -10,7 +10,7 @@ If interested, you can translate KC3改 to your own language.
 ** Commit your new language files, and push to your own GitHub repo
 ** Create a pull request to `dragonjet/KC3Kai`
 * '''Without GitHub''' (manual)
-** Download the ZIP file from the [project home](https://github.com/dragonjet/KC3Kai)
+** Download the ZIP file from the [https://github.com/dragonjet/KC3Kai project home]
 ** Extract the ZIP on your local computer
 ** Find the directory `\src\data\translations`
 ** Inside, you can see an `en` folder, copy it into a new language
