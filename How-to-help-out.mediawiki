@@ -5,16 +5,16 @@ If interested, you can translate KC3改 to your own language.
 ** Clone your repo to your local computer (Article [[Setup development build]] may help)
 ** Make sure <code style="background:#eee;">dragonjet/KC3Kai</code> is also added as secondary remote
 ** Find the directory <code style="background:#eee;">\src\data\translations</code>
-** Inside, you can see an `en` folder, copy it into a new language
-** Go inside your new language folder, and edit the `json` files
+** Inside, you can see an <code style="background:#eee;">en</code> folder, copy it into a new language
+** Go inside your new language folder, and edit the <code style="background:#eee;">json</code> files
 ** Commit your new language files, and push to your own GitHub repo
 ** Create a pull request to <code style="background:#eee;">dragonjet/KC3Kai</code>
 * '''Without GitHub''' (manual)
 ** Download the ZIP file from the [https://github.com/dragonjet/KC3Kai project home]
 ** Extract the ZIP on your local computer
 ** Find the directory <code style="background:#eee;">\src\data\translations</code>
-** Inside, you can see an `en` folder, copy it into a new language
-** Go inside your new language folder, and edit the `json` files
+** Inside, you can see an <code style="background:#eee;">en</code> folder, copy it into a new language
+** Go inside your new language folder, and edit the <code style="background:#eee;">json</code> files
 
 
 ==Report bugs you encounter==
