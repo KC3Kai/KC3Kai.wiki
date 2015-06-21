@@ -2,8 +2,8 @@ Each page of this wiki already contains Mini-FAQs on common problems per compone
 
 The following are the most common issues:
 
-====Q1===
+====Q1====
 A1
 
-====Q2===
+====Q2====
 A2
