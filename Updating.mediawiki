@@ -27,3 +27,4 @@ It must be cache. Do not clear your cache though. Just follow the steps in the '
 
 ====There's a new version, what to do?====
 Hm.. skip some steps in the '''Procedures''' above, you'll know where to start. It's self-explanatory man :v
+__NOTOC__
