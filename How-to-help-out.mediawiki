@@ -1,0 +1,11 @@
+'''Report bugs you encounter'''
+* [http://kancolle.wikia.com/wiki/User_blog:Dragonjet/KC3%E6%94%B9 Comment on the Dev Blog] (anyone)
+* [https://github.com/dragonjet/KC3Kai/issues Directly on GitHub] (needs GitHub account)
+
+'''Overcoming Chromium'''
+* If you have a Google account, please star the following issues to unlock the full potential of a Chromium-based KanColle Tool. If Chrome team fixes this, we'll break through the largest hurdle in the Chromium environment.
+** [https://code.google.com/p/chromium/issues/detail?id=487422 WebRequest API: allow extensions to read response body]
+** [https://code.google.com/p/chromium/issues/detail?id=104058 WebRequest API: allow extensions to edit response body]
+
+'''Sharing'''
+* Support the cause by spreading the word and sharing KC3改. On social media, you may also like or follow the people behind the service.
