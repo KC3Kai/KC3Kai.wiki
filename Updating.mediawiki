@@ -1,12 +1,16 @@
+Chrome extension update automatically. So in general, you do not need to worry about updating. However, you should be aware of when they happen so you can adjust your timings.
+
+The common problem with auto-update is that it restarts automatically. You do not want this to happen and your game close when you're nearing a boss kill! Avoid going on sortie during expected update times.
+
 Starting '''Version 006''', KC3改 checks for the latest version when you open the menu (the gold heart icon). At the bottom of the menu, it will either tell you "''You are using the latest version!''", or if the next version is nearing its scheduled publish, it will become a countdown timer. This will tell you how much time left before next release.
 
-====Why is timing next release is important?====
-Chrome automatically restarts the extension once it is updated. Which means your game will close, and it might be devastating if you're in the middle of a sortie nearing a boss kill. With the ''next version timers'' available, you can time it so that you're not in them middle of sortie when a version gets released, thus avoiding accidental close.
-
-====What do I do when it's already time for a scheduled release?====
-Publishing new versions on Chrome WebStore is not instantaneous. It may take a few minutes up to one hour before a release gets approved by Google. Check around the [https://www.facebook.com/dragonjetmkii Facebook Page for a real-time post], or the [https://twitter.com/dragonjetmkii Twitter for a real-time tweet] on when the new version is actually available to be downloaded. When you see the post or tweet, follow the next section instructions.
-
-====What to do if a new version is really available?====
+==Procedure==
+# Check if there is a new version on the KC3改 menu
+# If there is, wait until countdown
+# If its done and says a new version is ready, check for announcements
+#* [https://www.facebook.com/dragonjetmkii Facebook]
+#* [https://twitter.com/dragonjetmkii Twitter]
+# Once it's announced, proceed to next step
 # Go to the Chrome's extensions page
 # Check the "Developer Mode" tickbox
 # Click on "Update extensions now" button
