@@ -1,6 +1,6 @@
-'''Local Translations'''<br />
-If interested, you can translate KC3改 to your own language using the
-* With GitHub
+==Local Translations==
+If interested, you can translate KC3改 to your own language.
+* '''With GitHub'''
 ** Fork KC3改 repository
 ** Clone your repo to your local computer (Article [[Setup development build]] may help)
 ** Make sure `dragonjet/KC3Kai` is also added as secondary remote
@@ -9,21 +9,24 @@ If interested, you can translate KC3改 to your own language using the
 ** Go inside your new language folder, and edit the `json` files
 ** Commit your new language files, and push to your own GitHub repo
 ** Create a pull request to `dragonjet/KC3Kai`
-* Without GitHub (manual)
+* '''Without GitHub''' (manual)
 ** Download the ZIP file from the [project home](https://github.com/dragonjet/KC3Kai)
 ** Extract the ZIP on your local computer
 ** Find the directory `\src\data\translations`
 ** Inside, you can see an `en` folder, copy it into a new language
 ** Go inside your new language folder, and edit the `json` files
 
-'''Report bugs you encounter'''
+
+==Report bugs you encounter==
 * [http://kancolle.wikia.com/wiki/User_blog:Dragonjet/KC3%E6%94%B9 Comment on the Dev Blog] (anyone)
 * [https://github.com/dragonjet/KC3Kai/issues Directly on GitHub] (needs GitHub account)
 
-'''Overcoming Chromium'''
+
+==Overcoming Chromium==
 * If you have a Google account, please star the following issues to unlock the full potential of a Chromium-based KanColle Tool. If Chrome team fixes this, we'll break through the largest hurdle in the Chromium environment.
 ** [https://code.google.com/p/chromium/issues/detail?id=487422 WebRequest API: allow extensions to read response body]
 ** [https://code.google.com/p/chromium/issues/detail?id=104058 WebRequest API: allow extensions to edit response body]
 
-'''Sharing'''
+
+==Sharing==
 * Support the cause by spreading the word and sharing KC3改. On social media, you may also like or follow the people behind the service.
