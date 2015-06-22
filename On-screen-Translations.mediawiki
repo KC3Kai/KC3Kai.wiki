@@ -22,4 +22,9 @@ KC3改 offers '''on-screen quest translations''' for players using [[Gameplay: F
 
 ====Some quests are not translated====
 It must be a new quest, wait for next version.
+
+====Why only translate quests, not anything else?====
+Quests can be translated because there is an API call each page you open. This is how the extension gets aware with what you are viewing. The said API call contains the list of Quest on that current quest page, thus we can show overlays with corresponding translations.
+
+However, browsing through pages of ships and equipment doesn't have API calls. This means that the extension does not know what you are currently viewing, therefore cannot put ship and item translation overlays on the screen like how it does with quests.
 __NOTOC__
