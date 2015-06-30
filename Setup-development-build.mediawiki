@@ -2,7 +2,7 @@ Can't wait for the next version? You want to use the latest build as the develop
 
 The system '''requirements''' would be the same as the WebStore version of KC3改, [[Installation|you may review it here]].
 
-==Download==
+==Step 1: Download==
 ====Option: Zip Releases====
 ''to-do content''
 
@@ -28,13 +28,12 @@ If you do not have knowledge with git, but still want the bleeding edge of KC3�
 * Paste the Clone URL into the '''Git Clone''' prompt
 * Wait for cloning process to complete
 
-
-==Installation==
+==Step 2: Install==
 * On your Chrome: '''Chrome Menu''' > '''More tools''' > '''Extensions'''
 * Check "Developer mode" located on the top-right
 * Click on "''Load unpacked extension''"
 * Browse inside you local KC3改 folder and select the sub-folder: '''/src'''
-
+* The gold heart icon will appear on your Chrome, and you can start testing
 
 ==FAQ==
 ====What are the differences between WebStore, Zip, and GitHub versions?====
