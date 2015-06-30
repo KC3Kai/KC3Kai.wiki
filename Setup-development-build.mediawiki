@@ -2,11 +2,11 @@ Can't wait for the next version? You want to use the latest build as the develop
 
 The system '''requirements''' would be the same as the WebStore version of KC3改, [[Installation|you may review it here]].
 
-==Option: Zip Releases==
-to-do content
+==Download==
+====Option: Zip Releases====
+''to-do content''
 
-
-==Option: Zip Download==
+====Option: Zip Download====
 * [https://github.com/dragonjet/KC3Kai/archive/master.zip Download] the ZIP file from the [https://github.com/dragonjet/KC3Kai front page of KC3 Kai github] .
 * Extract the contents of the ZIP file into your preferred directory/folder.
 * Go into your Chrome browser > menu bar located on the right-hand part of the toolbar with an icon representing 3 horizontal layers > More tools > Extensions.
@@ -14,15 +14,12 @@ to-do content
 * Click on "Load unpacked extension".
 * When prompted to "Select the extension directory/folder", navigate to where you extracted the contents of the zip file but under the directory/folder labelled src. For instance, if you extracted into \Downloads\KC3Kai\ then you should point the extension directory/folder as \Downloads\KC3Kai\src
 
-
-==Option: Git Cloning==
+====Option: Git Cloning====
 If you have knowledge with git, you can clone the repository onto your computer:
 * Get Clone URLs from [https://github.com/dragonjet/KC3Kai KC3改 GitHub]
 
-
-==Option: TortoiseGit==
+====Option: TortoiseGit====
 If you do not have knowledge with git, but still want the bleeding edge of KC3改, you may use software like '''TortoiseGit''' to assist you.
-
 * [https://git-scm.com/downloads Download and Install git]
 * [https://code.google.com/p/tortoisegit/wiki/Download Download and Install tortoisegit]
 * Create the directory where you want your latest KC3改 to go
@@ -30,10 +27,13 @@ If you do not have knowledge with git, but still want the bleeding edge of KC3�
 * Go inside your KC3改 folder, right-click, Select '''Git Clone'''
 * Paste the Clone URL into the '''Git Clone''' prompt
 * Wait for cloning process to complete
-* On your browser: '''Chrome Menu''' > '''More tools''' > '''Extensions'''
+
+
+==Installation==
+* On your Chrome: '''Chrome Menu''' > '''More tools''' > '''Extensions'''
 * Check "Developer mode" located on the top-right
 * Click on "''Load unpacked extension''"
-* Browse inside the cloned KC3改 folder and select the sub-folder: '''/src'''
+* Browse inside you local KC3改 folder and select the sub-folder: '''/src'''
 
 
 ==FAQ==
