@@ -3,6 +3,7 @@ Can't wait for the next version? You want to use the latest build as the develop
 The system '''requirements''' would be the same as the WebStore version of KC3改, [[Installation|you may review it here]].
 
 ==Option: Zip Releases==
+to-do content
 
 
 ==Option: Zip Download==
@@ -13,11 +14,13 @@ The system '''requirements''' would be the same as the WebStore version of KC3�
 * Click on "Load unpacked extension".
 * When prompted to "Select the extension directory/folder", navigate to where you extracted the contents of the zip file but under the directory/folder labelled src. For instance, if you extracted into \Downloads\KC3Kai\ then you should point the extension directory/folder as \Downloads\KC3Kai\src
 
+
 ==Option: Git Cloning==
 If you have knowledge with git, you can clone the repository onto your computer:
+* Get Clone URLs from [https://github.com/dragonjet/KC3Kai KC3改 GitHub]
 
 
-==Option: TortoiseGit===
+==Option: TortoiseGit==
 If you do not have knowledge with git, but still want the bleeding edge of KC3改, you may use software like '''TortoiseGit''' to assist you.
 
 * [https://git-scm.com/downloads Download and Install git]
@@ -31,6 +34,7 @@ If you do not have knowledge with git, but still want the bleeding edge of KC3�
 * Check "Developer mode" located on the top-right
 * Click on "''Load unpacked extension''"
 * Browse inside the cloned KC3改 folder and select the sub-folder: '''/src'''
+
 
 ==FAQ==
 ====What are the differences between WebStore, Zip, and GitHub versions?====
