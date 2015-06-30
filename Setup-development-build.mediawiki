@@ -1,11 +1,11 @@
-===Installation===
-'''Requirements'''
-* '''Disable [https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh Webstore] version of KC3 Kai'''
-* '''Browser''': Just your [http://www.google.com/chrome Google Chrome]
-* '''OS''': Will work on any OS that has Chrome
-* '''Device''': Will work on computers, ''not confirmed for mobile''
+Can't wait for the next version? You want to use the latest build as the developers? You have the option to do this by following simple instructions below. There are also multiple options depending on how familiar you are with tools. Don't worry though, there's a way for even the basic layman.
 
-'''Procedure with only one-time update (recommended for testers unfamiliar with git)'''
+The system '''requirements''' would be the same as the WebStore version of KC3改, [[Installation|you may review it here]].
+
+==Option: Zip Releases==
+
+
+==Option: Zip Download==
 * [https://github.com/dragonjet/KC3Kai/archive/master.zip Download] the ZIP file from the [https://github.com/dragonjet/KC3Kai front page of KC3 Kai github] .
 * Extract the contents of the ZIP file into your preferred directory/folder.
 * Go into your Chrome browser > menu bar located on the right-hand part of the toolbar with an icon representing 3 horizontal layers > More tools > Extensions.
@@ -13,35 +13,32 @@
 * Click on "Load unpacked extension".
 * When prompted to "Select the extension directory/folder", navigate to where you extracted the contents of the zip file but under the directory/folder labelled src. For instance, if you extracted into \Downloads\KC3Kai\ then you should point the extension directory/folder as \Downloads\KC3Kai\src
 
-'''Procedure with tortoisegit update method'''
-* [http://download.tortoisegit.org/ Download] the tortoisegit. Choose your desired release preference of either stable or testing.
-* Install tortoisegit.
-* ...
-* Point your git link to: <code>git@github.com:dragonjet/KC3Kai.git</code>
-* Clone this on a folder in your computer via the right click button and then Git clone
-* Go into your Chrome browser > menu bar located on the right-hand part of the toolbar with an icon representing 3 horizontal layers > More tools > Extensions.
-* Check the box labelled "Developer mode" located on the right hand upper part of the window.
-* Click on "Load unpacked extension".
-* When prompted to "Select the extension directory/folder", navigate to where you extracted the contents of the zip file but under the directory/folder labelled src. For instance, if you extracted into \Downloads\KC3Kai\ then you should point the extension directory/folder as \Downloads\KC3Kai\src .
+==Option: Git Cloning==
+If you have knowledge with git, you can clone the repository onto your computer:
+
+
+==Option: TortoiseGit===
+If you do not have knowledge with git, but still want the bleeding edge of KC3改, you may use software like '''TortoiseGit''' to assist you.
+
+* [https://git-scm.com/downloads Download and Install git]
+* [https://code.google.com/p/tortoisegit/wiki/Download Download and Install tortoisegit]
+* Create the directory where you want your latest KC3改 to go
+* Get Clone URLs from [https://github.com/dragonjet/KC3Kai KC3改 GitHub]
+* Go inside your KC3改 folder, right-click, Select '''Git Clone'''
+* Paste the Clone URL into the '''Git Clone''' prompt
+* Wait for cloning process to complete
+* On your browser: '''Chrome Menu''' > '''More tools''' > '''Extensions'''
+* Check "Developer mode" located on the top-right
+* Click on "''Load unpacked extension''"
+* Browse inside the cloned KC3改 folder and select the sub-folder: '''/src'''
 
 ==FAQ==
-====What are the differences between the "Webstore" version and the "GitHub" version of KC3 Kai?====
-There are a few differences between webstore version and the github version. For instance:
-* The notable "developer buttons" are available on the KC3 Kai interface as opposed to Webstore version. Buttons such as F5, Idb, etc are made available.
-* The GitHub version usually offers bleeding edge features as well as fixes unlike the webstore version which is usually deemed as stable build.
-* The ID for Webstore version is not identical to GitHub version. Therefore, any details of the user's profile is not shared between the two.
-* The Webstore version is a signed Chrome extension file by Dragonjet - thereby Dragonjet authored the release of the KC3 Kai and not some other developer/maintainer/etc authored the same copy.
-* GitHub version offers other debugging information which is normally useful to developers/debuggers/etc.
+====What are the differences between WebStore, Zip, and GitHub versions?====
+'''WebStore''' releases are usually stable builds, and is the one recommended for normal players.
 
-====What does each of the button on the KC3 Kai interface "developer buttons" do?====
-From top to bottom:
-* '''F5''' refreshes only the KC3 Kai interface.
-* '''Idb''' Clears the internal database of KC3 Kai. Information such as crafting, sortieing, etc data will be cleared.
-* '''Cat''' Prompts a box for showing errors useful for writing custom messages to inform users.
-* '''Msg''' Shows the "status" to the user - useful for writing custom messages.
-* '''Open''' Opens up the dashboard.
-* '''Crft''' Prompts a box for showing results of equipment crafting - useful for writing custom messages.
-* '''Com''' Prompts a box for showing compass results - useful for writing custom messages.
+'''Zip''' versions are development builds that are worthy to be tested by the interested public. They usually include features/changes that are not yet included on WebStore versions, either because these updates are not yet done, or under testing. That means, it might include some bugs, but that's the reason for zip releases, public testing and getting feedback.
+
+'''GitHub''' versions are the latest (bleeding edge) in KC3改 development. Each code update we do, either minimal or major, is usually pushed to git. Users of git versions can optionally "pull" anytime and these updates appear on their computers. These users are the first to see anything new on the extension. The problem with this is that codes are usually not fully tested and there's a significant chance they come with bugs.
 
 ====Why are there two ways of installing "GitHub" version of KC3 Kai?====
 Installation via ZIP file is intended to prevent much confusion for those unfamiliar with how git works and prefers to just install the viewer as it is. '''However''', at the expense of this should the user prefers to keep updating the copy of the "GitHub" version of KC3 Kai '''via''' ZIP file it is preferred to use tortoisegit for instance.
