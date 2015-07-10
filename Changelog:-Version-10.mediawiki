@@ -1,0 +1,6 @@
+==Quick List==
+* Support for vertical orientation
+* Battle Mode interface during sortie and PvP
+* Quest Progress Tracking
+* Redesigned Strategy Room
+*# Quest Flowchart
