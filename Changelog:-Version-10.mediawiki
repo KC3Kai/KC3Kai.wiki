@@ -41,5 +41,14 @@ It is unfortunate but showing the translation overlays only after clicking is no
 ====My Strategy Room logs are cleared!====
 This is not supposed to happen if you just updated. We are still using the same local storage for your logs. One possible cause is that you reinstalled the extension just to update. Generally reinstalling is not recommended because it is a sure way to clear your logs.
 
+====Screenshot doesn't work!====
+Currently screenshot only works if you're playing via API link. Unfortunately, we cannot use our screen capture mechanism on DMM, at least not yet. There are still plans to support this in the future.
+
+====On-screen translations do not show up!====
+This is the same as above, we do not customize the DMM website with backgrounds nor overlays. It is unfortunate but there are still plans to support this in the future.
+
+====It doesn't apply even if I change the settings!====
+Settings only apply when you restart the game AND panel. It is advised instead to close it, and re-open the game and F12 panel in this case.
+
 [[https://github.com/dragonjet/KC3Kai/blob/master/src/assets/img/logo/128.png]]
 __NOTOC__
