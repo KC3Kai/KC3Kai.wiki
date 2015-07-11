@@ -20,6 +20,9 @@
 # '''Redesigned Strategy Room'''
 #* New container design
 #* Added smaller disabled menus for future
+#* Disabled Sortie History temporarily (under heavy renovation)
+#* Temporarily disabled newsfeed
+#** Will have its own page for all activity witnessed, not just the last five
 # '''Quest Flowchart'''
 #* Be able to see quest hierarchy trees
 #* Also shows current progress of each quest
