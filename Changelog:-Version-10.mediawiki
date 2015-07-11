@@ -1,4 +1,4 @@
-==Quick List==
+==Updates==
 # '''Support for vertical orientation'''
 #* Shows up if you have enough horizontal width (800px)
 #* Also includes its own normal and battle mode
