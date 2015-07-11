@@ -1,8 +1,8 @@
 ==Quick List==
-# Support for '''vertical orientation'''
+# '''Support for vertical orientation'''
 #* Shows up if you have enough horizontal width (800px)
 #* Also includes its own normal and battle mode
-# '''Battle Mode interface''' during sortie and PvP
+# '''Battle Mode interface during sortie and PvP'''
 #* Shows equipment icons and plane capacity for each slot
 #* Shows supply gauge (fuel / ammo) for all ships
 #* Shows nodes you traveled on the top right of the screen
@@ -35,4 +35,4 @@ It is unfortunate but showing the translation overlays only after clicking is no
 ====My Strategy Room logs are cleared!====
 This is not supposed to happen if you just updated. We are still using the same local storage for your logs. One possible cause is that you reinstalled the extension just to update. Generally reinstalling is not recommended because it is a sure way to clear your logs.
 
-====
+__NOTOC__
