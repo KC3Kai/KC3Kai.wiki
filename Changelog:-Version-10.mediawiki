@@ -3,6 +3,7 @@
 #* Shows up if you have enough horizontal width (800px)
 #* Also includes its own normal and battle mode
 # '''Battle Mode interface during sortie and PvP'''
+#* Triggered when you start a sortie or PvP battle
 #* Shows equipment icons and plane capacity for each slot
 #* Shows supply gauge (fuel / ammo) for all ships
 #* Shows nodes you traveled on the top right of the screen
@@ -10,6 +11,7 @@
 #* Shows if support expedition is activated on current node
 #* Shows night battle icon, hints if you killed all the enemies during day battle
 #* Shows rating and drop ship face as soon as battle ends
+#* On PvP, shows opponent ship faces
 # '''Quest Progress Tracking'''
 #* Currently actively counts non-sortie quests in numbers, not just percent
 #* Manual counting reset buttons for when it really did reset in-game
