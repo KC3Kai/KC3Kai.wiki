@@ -1,6 +1,38 @@
 ==Quick List==
-* Support for vertical orientation
-* Battle Mode interface during sortie and PvP
-* Quest Progress Tracking
-* Redesigned Strategy Room
-*# Quest Flowchart
+# Support for '''vertical orientation'''
+#* Shows up if you have enough horizontal width (800px)
+#* Also includes its own normal and battle mode
+# '''Battle Mode interface''' during sortie and PvP
+#* Shows equipment icons and plane capacity for each slot
+#* Shows supply gauge (fuel / ammo) for all ships
+#* Shows nodes you traveled on the top right of the screen
+#* Shows battle conditions such as Detection, Contact, Air Battle, etc
+#* Shows if support expedition is activated on current node
+#* Shows night battle icon, hints if you killed all the enemies during day battle
+#* Shows rating and drop ship face as soon as battle ends
+# '''Quest Progress Tracking'''
+#* Currently actively counts non-sortie quests in numbers, not just percent
+#* Manual counting reset buttons for when it really did reset in-game
+#* Shows progress as on-screen overlay in the Quests page
+# '''Redesigned Strategy Room'''
+#* New container design
+#* Added smaller disabled menus for future
+# '''Quest Flowchart'''
+#* Be able to see quest hierarchy trees
+#* Also shows current progress of each quest
+
+
+==FAQ==
+====The quest counter is wrong, says 0 even though I'm already 50/80%====
+It is only a problem at the beginning. Quest counting always start from zero. If you have done some of the quest beforehand, we cannot count them. Thus, you can only start effectively using the feature on the next quest reset. Just make sure you click on appropriate reset buttons to bring it all back to zero at the start of the day or week.
+
+====The texts are small====
+We do get multiple reports of how they can't read the text and panel values, especially on larger screens. This means you might be using the vertical orientation (docking the panel at the bottom instead of right). It is unfortunate that we had to fit everything so that many people can still be supported avoiding scrollbars.You can try docking to the right to get the horizontal orientation interface with slightly larger texts. Other than that, you can wait for further interface adjustments coming in the next few versions where we set Battle Mode as the main interface.
+
+====I can't see Ooyodo when I open up Quest Screen====
+It is unfortunate but showing the translation overlays only after clicking is not possible. We'd have to put up with that if we want translations.
+
+====My Strategy Room logs are cleared!====
+This is not supposed to happen if you just updated. We are still using the same local storage for your logs. One possible cause is that you reinstalled the extension just to update. Generally reinstalling is not recommended because it is a sure way to clear your logs.
+
+====
