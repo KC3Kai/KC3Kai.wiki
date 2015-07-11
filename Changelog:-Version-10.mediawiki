@@ -8,6 +8,7 @@
 #* Shows supply gauge (fuel / ammo) for all ships
 #* Shows nodes you traveled on the top right of the screen
 #* Shows battle conditions such as Detection, Contact, Air Battle, etc
+#* Shown plane count and number of shot down during air phases
 #* Shows if support expedition is activated on current node
 #* Shows night battle icon, hints if you killed all the enemies during day battle
 #* Shows rating and drop ship face as soon as battle ends
