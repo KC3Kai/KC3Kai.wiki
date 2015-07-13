@@ -16,13 +16,13 @@
 * Fix: Crafting results can now be disabled
 
 ==Beta 11.x==
-Downloadable Beta Preview published on 13th July 2015
+Downloadable Beta Preview published on 15th July 2015
 *
 *
 *
 
 ==WebStore 11.x==
-Chrome WebStore publishing for public auto-update
+Chrome WebStore release for public auto-update on 17th July 2015
 *
 *
 *
