@@ -44,3 +44,4 @@
 ** [[How to help out]]
 * '''Changelog'''
 ** [[Changelog: Version 10|Version 10]]
+** [[Changelog: Version 11|Version 11]]
