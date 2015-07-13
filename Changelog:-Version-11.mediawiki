@@ -1,0 +1,20 @@
+==[https://github.com/dragonjet/KC3Kai/releases/tag/11.0 Beta 11.0]==
+* API Link shown on intro page
+* Enemy Faces and Composition Learning
+* Repairing ship indicator
+* "Ahhh! You are leaving your girls!"
+* Fix: Shiplist duplicated
+* Fix: Battle Contact indicator
+* Separate settings for translation and counting
+* Fix: Reset all quests button
+* Darker modernization quest color
+* Fix: UI Bugs in Vertical Layout
+* Update UI on Quest Rewards
+* Fix: Battle mode defaults to first fleet
+* Fix: Remove timer allowance on construction
+* Fix: Crafting results can now be disabled
+
+==WebStore 11.x==
+*
+*
+*
