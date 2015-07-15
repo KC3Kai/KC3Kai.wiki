@@ -16,7 +16,7 @@
 * Fix: Crafting results can now be disabled
 
 ==Beta 11.1==
-[Downloadable Beta Preview published on 15th July 2015]
+[https://github.com/dragonjet/KC3Kai/releases/tag/11.1 Downloadable Beta Preview published on 15th July 2015]
 * Quest Tracking on-screen overlay now transparent to hint 50%/80% indicators
 * Fix: Maelstrom resource type and count shown are wrong
 * Fix: Panel broken with no data when switching accounts
