@@ -15,11 +15,19 @@
 * Fix: Remove timer allowance on construction
 * Fix: Crafting results can now be disabled
 
-==Beta 11.x==
-Downloadable Beta Preview published on 15th July 2015
-*
-*
-*
+==Beta 11.1==
+[Downloadable Beta Preview published on 15th July 2015]
+* Quest Tracking on-screen overlay now transparent to hint 50%/80% indicators
+* Fix: Maelstrom resource type and count shown are wrong
+* Fix: Panel broken with no data when switching accounts
+* UI Quest title cut-off for vertical orientation
+* Ship Icons: Kako K2, Shouhou Kai, Takanami Kai
+* Sortie Quest Tracking for "defeat" type quests
+* Show enemy faces on engage even if not learned
+* Show enemy formations on horizontal orientation
+* Indonesian and Traditional Chinese Partial translations
+* Construction Desktop Notification: no name if spoiler is off
+
 
 ==WebStore 11.x==
 Chrome WebStore release for public auto-update on 17th July 2015
