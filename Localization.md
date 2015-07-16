@@ -29,6 +29,7 @@ If interested, you can translate KC3改 to your own language.
 
 #### Syncing
 We will be maintaining a note file `\src\data\translations\en\NOTES.md` which translators can read to know which files had been changed on the EN, so that they can also apply those updates on their localized `json` files.
+
 #### Developers.json
 Even though this file mostly contain names and links, a translation fork should still contain this file, and must have the descriptions translated as well, under `desc`.
 
@@ -49,3 +50,11 @@ Since game data is already in Japanese, some files do not need to be translated:
 However, they still need to have their own files, but just contains an empty JSON object `{}`.
 
 The other files still need to be translated though. Those are either data not included on game master, or are words used within the KC3改 interface.
+
+#### Quests.json
+##### Kanji ship names in quest descriptions
+For quest descriptions like
+
+`Have Tenryuu (\u5929\u9f8d) and Tatsuta (\u9f8d\u7530) in your main fleet.`
+
+It is your choice if you want to still include kanji representations like `(\u5929\u9f8d)` in your own language
