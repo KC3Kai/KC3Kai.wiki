@@ -1,0 +1,45 @@
+If interested, you can translate KC3改 to your own language.
+
+==Procedure==
+====With GitHub====
+* Fork KC3改 repository
+* Clone your repo to your local computer (Article [[Setup development build]] may help)
+* Make sure <code style="background:#eee;">dragonjet/KC3Kai</code> is also added as secondary remote
+* Find the directory <code style="background:#eee;">\src\data\translations</code>
+* Inside, you can see an <code style="background:#eee;">en</code> folder, copy it into a new language
+* Go inside your new language folder, and edit the <code style="background:#eee;">json</code> files
+* Commit your new language files, and push to your own GitHub repo
+* Create a pull request to <code style="background:#eee;">dragonjet/KC3Kai</code>
+
+====Without GitHub (manual)====
+* Download the ZIP file from the [https://github.com/dragonjet/KC3Kai project home]
+* Extract the ZIP on your local computer
+* Find the directory <code style="background:#eee;">\src\data\translations</code>
+* Inside, you can see an <code style="background:#eee;">en</code> folder, copy it into a new language
+* Go inside your new language folder, and edit the <code style="background:#eee;">json</code> files
+* [https://github.com/dragonjet/KC3Kai/issues/new Create an issue on the main repo], add a label "translation"
+** You can name the subject as: "*[Translation: <lang_code>] <what_was_translated>*"
+** For example: "*[Translation: JP] Settings Page*"
+
+==Maintaining your translation fork==
+====Developers.json====
+Even though this file mostly contain names and links, a translation fork should still contain this file, and must have the descriptions translated as well, under `desc`.
+
+e.g.
+`\src\data\translations\tcn\developers.json` 
+A description has been translated from
+`"desc": "Developer, DevTester",`
+to
+`"desc": "開發人員, 測試者",`
+
+
+====Syncing====
+We will be maintaining a note file `\src\data\translations\en\NOTES.md` which translators can read to know which files had been changed on the EN, so that they can also apply those updates on their localized `json` files. Please make sure all EN files have 
+
+====Special Case for JP====
+Since game data is already in Japanese, some files do not need to be translated:
+* `ships.json`
+* `items.json`
+However, they still need to have their own files, but just contains an empty JSON object `{}`.
+
+The other files still need to be translated though. Those are either data not included on game master, or are words used within the KC3改 interface.
