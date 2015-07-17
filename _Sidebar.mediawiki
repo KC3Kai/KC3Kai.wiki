@@ -24,7 +24,7 @@
 ** [[Strategy Room: Regular Maps|Regular Maps]]
 ** [[Strategy Room: Extra operations|Extra operations]]
 ** [[Strategy Room: Events|Events]]
-** [[Strategy Room: Development|Development]]
+** [[Strategy Room: Crafting|Crafting]]
 ** [[Strategy Room: Construction|Construction]]
 ** [[Strategy Room: LSC|LSC]]
 ** [[Strategy Room: Resources|Resources]]
