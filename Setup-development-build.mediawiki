@@ -72,6 +72,6 @@ No, so long as you don't press the Idb button by accident (which only resets you
 Normally the stable or otherwise known as "webstore builds" can only be obtained from Google webstore and are not available in for instance a zip file. Webstore builds are signed versions of KC3 Kai authored by Dragonjet and usually contains the file extension prefix .crx.
 
 There are other tell tales:
-* Under extensions with development builds you will see there is an extra line indicating where it is loaded from, e.g. Loaded from: ~/KC3Kai/src
+* Under extensions with development builds you will see there is an extra line indicating where it is loaded from, e.g. <code>Loaded from: ~/KC3Kai/src</code>
 * The development build will have a different ID compared to stable build. Hence this is the same reason as above for why details of your historical involvements such as resources, crafting and what not would be gone as they are stored in a different location and are not shared.
 __NOTOC__
