@@ -62,7 +62,7 @@ No, so long as you don't press the Idb button by accident (which only resets you
 ====How do I debug KC3 Kai?====
 * Once you have KC3 Kai opened up, pop the KC3 Kai into a [http://stackoverflow.com/questions/20220090/undock-chrome-developer-tools separate window].
 * Once you have KC3 Kai popped out into a separate window, press Ctrl+Shift+I (which is the same as opening the developer tools itself).
-* The title of KC3 Kai debug window should be something like: Developer Tools - chrome-devtools://devtools/bundled/devtools.html?&remoteBase=https://chrome-devtools-frontend.appspot.com/serve_file/@196519/&can_doc=true&dockSide=undocked&toolbarColo
+* The title of KC3 Kai debug window should be something like: <nowiki>Developer Tools - chrome-devtools://devtools/bundled/devtools.html?&remoteBase=https://chrome-devtools-frontend.appspot.com/serve_file/@196519/&can_doc=true&dockSide=undocked&toolbarColo</nowiki>
 * Go into the Console tab.
 * Optionally you may also want to look at installing [https://chrome.google.com/webstore/detail/chrome-apps-extensions-de/ohmmkhmmmpcnpikjeljgnaoabkaalbgc?utm_source=chrome-app-launcher-info-dialog Chrome Apps & Extensions Developer Tool]
 
