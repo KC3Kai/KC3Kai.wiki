@@ -19,7 +19,7 @@ Clicking on any one of these "bubble" shaped windows will show more information 
 * Node letter (as referenced internally)
 * Date and time of the sortie (in the format of Month Day, Year - Hour:Minute AM/PM)
 * Replay (function currently not available)
-* '''Detect''': Shows the outcome of enemy detection, possible outcomes are either: '''Failed detection, e.g. scout plane shot down (NO in red letters)''', '''Enemy fleet detection ok, (OK in green letters)''', '''Enemy fleet detected in possibly better ways in conjunction with certain scouting equipments such as radar or sonar (OK+ in green letters).'''
+* '''Detect''': Shows the outcome of enemy detection, possible outcomes are either: Failed detection, e.g. scout plane shot down ('''NO in red letters'''), Enemy fleet detection ok, ('''OK in green letters'''), or Enemy fleet detected in possibly better ways in conjunction with certain scouting equipments such as radar or sonar ('''OK+ in green letters''').
 * '''AirBattle''': Shows whether the user was either: '''denied air superiority (AD in red letters)''', '''air superiority (AS in green letters)''', or '''air supremacy (AS+ in green letters)'''
 * '''Engage''': Shows engagement format for that particular battle. Results are presented as either: Head On (HdOn), Green T (Gr-T), Parallel (Prll) or Red T (Rd-T)
 * '''Support''': Shows whether or not has the user used support fleets (via support expeditions).
