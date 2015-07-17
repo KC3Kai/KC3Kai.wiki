@@ -1,4 +1,4 @@
-Resources page shows a snapshot of your consumables at specified intervals and plots them out on a graph over specified intervals. The following notes for the three graphs are as follows:
+Consumables page shows a snapshot of your consumables at specified intervals and plots them out on a graph over specified intervals. The following notes for the three graphs are as follows:
 
 *'''Over the past day (per hour)'''
 **'''NN:''' Noon (12:00pm or 1200hrs)
