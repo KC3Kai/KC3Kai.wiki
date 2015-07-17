@@ -10,6 +10,6 @@ Consumables page shows a snapshot of your consumables at specified intervals and
 **The formats are indicated as Month/Day
 
 You can hover your mouse over each of the nodes (as indicated as dots on the graph) to see your consumables at a certain point when KC3 Kai captured the details of your consumables.
-
+<br/>
 '''Developer notes:'''
-*Database is accessible via: Ctrl+Shift+I > IndexedDB > KC3 - chrome extension > useitem
+*Database is accessible via: Ctrl+Shift+I > Resources > IndexedDB > KC3 - chrome extension > useitem
