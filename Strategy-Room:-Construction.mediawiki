@@ -8,7 +8,7 @@ The information is ordered as follows (from top to bottom, left to right):
 * Amount(s) of ammo used. Background color scheme is approximately light mellowed ivory. Source: http://encycolorpedia.com/dfd7b3
 * Amount(s) of steel used. Background color scheme is grey80. Source: http://www.somacon.com/p142.php
 * Amount(s) of bauxite used. Background color scheme is approximately dark peach. Source: http://encycolorpedia.com/ffdca8
-* Result(s) from your crafting with the said amounts of resources used.
+* Result(s) from your construction with the said amounts of resources used.
 * Date and time of your construction organized in the format of: Month Day, Year Hour:Minutes AM/PM.
 
 '''Developer notes:'''
