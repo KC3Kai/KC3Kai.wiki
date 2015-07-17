@@ -5,12 +5,15 @@ Options available:
 * '''Select:''' '''All''', '''None''' : This allows selection of hull classifications whether to select all hull classifications or none. Individual options for each hull classification is offered below.
 * '''Equip Stats:''' '''Yes''', '''No''' : This chooses the ability to include the statistics of the ships equipped with certain equipments to boost their stats. Choosing yes will include the equipments currently equipped on the ship itself to have total stats count of the ship itself as well as the entire ship collection stats. Choosing no will not include the equipment stats that are currently equipped on the ship itself.
 * '''DDE''', '''DD''', '''CL''', etc : These are hull classifications. For more information refer to [http://en.wikipedia.org/w/index.php?title=List_of_hull_classifications here]
+* '''Remodel:''' '''All''' '''Max''' '''Non-Max''': This allows to filter your ship list according to whether or not if they were either: non-remodelled, partially remodelled, fully remodelled or no filtering.
+* '''Modernization:''' '''All''' '''Max''' '''Non-Max''': This allows to filter your ship list according to whether or not if they were either: not modernized, fully modernized or no filtering.
 
 ====Sortable area via clicking (placing your cursor on it will highlight the fields in yellow) from left to right====
 * '''ID''' : The identification number for the ship that has been added to your game profile since you started the game. This ID number increments whenever you get a new ship but does not decrease in number for when you either: scrap, used it for modernization or sunk the ship.
 * '''Name''': The name of the ship.
 * '''Type''': Hull classification for the specified ship.
 * '''Level''': The current level of the specified ship.
+* ''':)''': The current morale of the specified ship. Optimal/above average (49) morale are indicated with yellow background.
 * '''HP''': The total health points available on the specified ship.
 * '''FP''': The fire power available on the specified ship.
 * '''Torpedo''': The torpedo stats on the specified ship.
