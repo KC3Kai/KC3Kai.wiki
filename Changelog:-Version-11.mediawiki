@@ -29,9 +29,10 @@
 * Construction Desktop Notification: no name if spoiler is off
 
 
-==WebStore 11.x==
+==WebStore 11.2==
 Chrome WebStore release for public auto-update on 17th July 2015
 * More languages~! Mostly partial translations as of now.
+** English, Japanese, Indonesian, Traditional Chinese, Simplified Chinese.
 * Quest auto reset! The quest states and counts are supposedly reset on their actual times
 ** Although this does remove the need to click reset manually, it is still advised to be careful and clicko n the reset button as soon as you 
 * Quest auto-adjust! Started using just now with quests already halfway through? Fear not, KC3改 will adjust to the nearest count depending on the indicator. If you have 50% indicator on Weekly Modernization, it will adjust to 8/15, still inaccurate if you've actually done 10, but its better than starting with zero, right?
