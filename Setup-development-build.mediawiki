@@ -6,7 +6,9 @@ The system '''requirements''' would be the same as the WebStore version of KC3æ”
 
 ==Step 1: Download==
 ====Option: Zip Releases====
-''to-do content''
+Zip releases are available [https://github.com/dragonjet/KC3Kai/releases here]. From time to time when certain [https://github.com/dragonjet/KC3Kai/milestones milestones] are reached, newer zip releases will be made available for download.
+
+Note that zip releases are not necessarily identical to development builds as they are a "snapshot" of development build once it has reached a certain milestone but may share same ID as development build as opposed to stable (webstore) build.
 
 ====Option: Zip Download====
 * [https://github.com/dragonjet/KC3Kai/archive/master.zip Download] the ZIP file from the [https://github.com/dragonjet/KC3Kai front page of KC3 Kai github] .
