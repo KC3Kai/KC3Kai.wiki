@@ -2,6 +2,8 @@ Can't wait for the next version? You want to use the latest build as the develop
 
 The system '''requirements''' would be the same as the WebStore version of KC3改, [[Installation|you may review it here]].
 
+'''Note:''' Due to the fact that both the development build as well as the stable build shares virtually similar icons and what not. It is '''advisable''' should you use/alternate between development and stable build that you disable one before enabling the other. Otherwise you may confuse yourself as to which one you are currently using or wonder why certain things are incorrect/not functioning as intended.
+
 ==Step 1: Download==
 ====Option: Zip Releases====
 ''to-do content''
@@ -62,5 +64,12 @@ No, so long as you don't press the Idb button by accident (which only resets you
 * Once you have KC3 Kai popped out into a separate window, press Ctrl+Shift+I (which is the same as opening the developer tools itself).
 * The title of KC3 Kai debug window should be something like: Developer Tools - chrome-devtools://devtools/bundled/devtools.html?&remoteBase=https://chrome-devtools-frontend.appspot.com/serve_file/@196519/&can_doc=true&dockSide=undocked&toolbarColo
 * Go into the Console tab.
+* Optionally you may also want to look at installing [https://chrome.google.com/webstore/detail/chrome-apps-extensions-de/ohmmkhmmmpcnpikjeljgnaoabkaalbgc?utm_source=chrome-app-launcher-info-dialog Chrome Apps & Extensions Developer Tool]
 
+====How do I distinguish whether or not I am using the development build of KC3 Kai or not?====
+Normally the stable or otherwise known as "webstore builds" can only be obtained from Google webstore and are not available in for instance a zip file. Webstore builds are signed versions of KC3 Kai authored by Dragonjet and usually contains the file extension prefix .crx.
+
+There are other tell tales:
+* Under extensions with development builds you will see there is an extra line indicating where it is loaded from, e.g. Loaded from: ~/KC3Kai/src
+* The development build will have a different ID compared to stable build. Hence this is the same reason as above for why details of your historical involvements such as resources, crafting and what not would be gone as they are stored in a different location and are not shared.
 __NOTOC__
