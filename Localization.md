@@ -62,7 +62,7 @@ It is your choice if you want to still include kanji representations like `(\u59
 ## Release / Publishing
 
 #### Why shouldn't I make my own localized releases?
-Making your own releases mean creating your own WebStore entry, which means
+Making your own releases mean creating your own WebStore entry, which means we'll have multiple KC3改s in the WebStore, which is not good not because of competition, but for reasons indicated at the bottom of this section.
 
 If you really really want your own release, you may only do so if
 * It's not from the Chrome WebStore, and is only downloadable zip on your fork's releases section.
