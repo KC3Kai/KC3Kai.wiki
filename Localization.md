@@ -22,7 +22,7 @@ If interested, you can translate KC3改 to your own language.
    * For example: "*[Translation: JP] Settings Page*"
 
 ## Translation forks
-* Please make sure all `EN` files have their counterparts in your language directory
+* Please make sure all `EN` `json` files have their counterparts in your language directory
 * Check out `\src\data\translations\en\NOTES.md` for updates, *see below*
 * Also translate `developers.json`, *see below*
 * `terms.json` is still an evolving file which will get updated very often, it is up to you to translate this every time or just wait for it to settle down and translate in one go.
