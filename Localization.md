@@ -58,3 +58,17 @@ For quest descriptions like
 `Have Tenryuu (\u5929\u9f8d) and Tatsuta (\u9f8d\u7530) in your main fleet.`
 
 It is your choice if you want to still include kanji representations like `(\u5929\u9f8d)` in your own language
+
+## Release / Publishing
+
+#### Why shouldn't I make my own localized releases?
+Making your own releases mean creating your own WebStore entry, which means
+
+If you really really want your own release, you may only do so if
+* It's not from the Chrome WebStore, and is only downloadable zip on your fork's releases section.
+* Change the name in the `manifest.json` to add the language, for example: **KanColle Command Center 改 (Tagalog)** or **KC3改 (Tagalog)**, or **.....(PH)**.
+* Retain the list of people in the credits list, but you may add yourself with the description *Translator (lang_code)*, for example **Translator (PH)** or a description in your local language, e.g. **Tagasalin (PH)**
+
+The main reason why separate releases are not recommended since we cannot monitor the codes you use. Please do not make code changes that may put the player at risk. **We don't want a localized KC3改 release being tagged as something detectable and bannable, which will disgrace the KC3改 name**.
+
+Here at KC3改, we uphold safety principles and will never risk our players.
