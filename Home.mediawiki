@@ -43,13 +43,21 @@ __NOTOC__
 ** [[Strategy Room: LSC|LSC]]
 ** [[Strategy Room: Resources|Resources]]
 ** [[Strategy Room: Consumables|Consumables]]
-* [[Settings]]
-**  [[Settings: Alert Sounds|Alert Sounds]]
-**  [[Settings: Backgrounds|Backgrounds]]
+
+===[[Settings]]===
+* [[Settings: Alert Sounds|Alert Sounds]]
+* [[Settings: Backgrounds|Backgrounds]]
 
 ===Technical===
 * [[Cookies]]
 * [[Reading your data]]
+* [[Chrome permissions]]
 
 ===Other Topics===
-* [[Languages]]
+* [[Localization]]
+* [[How to help out]]
+
+==Changelog==
+* [[Changelog: Version 10|Version 10]]
+* [[Changelog: Version 11|Version 11]]
+* [[Changelog: Version 12|Version 12]]
