@@ -20,6 +20,7 @@ If interested, you can translate KC3改 to your own language.
 * [Create an issue on the main repo](https://github.com/dragonjet/KC3Kai/issues/new), add a label "translation"
    * You can name the subject as: "*\[Translation: (lang_code)\] (what_was_translated)*"
    * For example: "*[Translation: JP] Settings Page*"
+* Paste the translation files / links to its pastebin or puush or any preferred text transmission tool.
 
 ## Translation forks
 * Please make sure all `EN` `json` files have their counterparts in your language directory
