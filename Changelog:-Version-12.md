@@ -1,6 +1,9 @@
 ## Version 12 Updates
 * **New** Sortie History in Strategy Room
 * **New** Fleet and Armament Showcase in Strategy Room
+* **New** KanColle Helper Library by [Javran](https://github.com/Javran)
+  * Fleet status reminder (morale, resupply, etc)
+  * Expedition qualification checker
 * Fix: ~Battle Avoided~ bug from the recent game API change
 * Fix: `flowchart.js:147` error caused by Quests not in our translation files
 * Remaining fuel and ammo now updated when resupplied
