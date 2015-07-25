@@ -31,6 +31,6 @@ Here is where you can manage your KC3 Kai player profile. The options are availa
 * '''Import Full Data from a file''': Allows importing your profile data back into your KC3 Kai extension.
 * '''Clear History''': Unknown, presumably it clears resources/consumables graphs.
 * '''Clear History''': Unknown, presumably it clears crafting/building/LSC history.
-<--
-====News Feed====
+
+<!---====News Feed====
 Information fed from the game status such as fleets returning from expeditions, PvP results, etc.-->
