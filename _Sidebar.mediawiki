@@ -16,7 +16,7 @@
 * '''[[Panel]]'''
 ** [[Infoboxes|Popup Info Boxes]]
 * '''[[Strategy Room]]'''
-** [[Strategy Room: Home|Home]]
+** [[Strategy Room: Profile|Profile]]
 ** [[Strategy Room: Fleets|Fleets]]
 ** [[Strategy Room: Quests|Quests]]
 ** [[Strategy Room: Ships|Ships]]
