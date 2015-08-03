@@ -1,12 +1,20 @@
 '''Framed API Link''' is an option on how you can play KanColle with KC3改. This utilizes the speed and convenience of [http://kancolle.wikia.com/wiki/Tutorial:_Proxy_Connection#API_Links API Links] against direct DMM or VPN. Read more about it on the linked wikia article.
 
-By using '''Framed API Link''', you also utilize [[Game Screen|KC3改's Game Screen]]. With it, you will be able to:
+By using '''Framed API Link''', you also utilize [[Game Screen|KC3改's Game Screen]]. Within it, you will be able to:
 * see [[On-screen Translations|on screen quest translations]]
 * [[Screenshot Feature|take screenshots]]
+* [[Strategy Room: Fleets|see an overview of your ships in your fleets, their LoS calculation as well as their equips, etc]]
+* See your ships and their repair/construction timers as well as their faces (if you have enabled that option).
+* Morale indicator, XP bar (and how much left till they level up next), as well as their equipment icons and the name of equipment via the tooltip.
+* An overview of your player profile such as the amount of ships you have as well as equipments and the maximum you can hold for each.
+* [[Strategy Room: Quests| see active quests and their progress indicators.]]
 * [[Settings: Screen|customize your background]]
 * have optional confirmation for closing the game to prevent accidental close
+* and many more!
 
 ==Mechanism==
 
 
 ==FAQ==
+====I pressed some buttons within KC3 Kai frame by accident. Will I get banned?====
+Clicking on some buttons within KC3 Kai frame either shows you more information, resets or dismisses certain UI within KC3 Kai. KC3 Kai does not have any special permissions to arbitrarily inject packets to the game server in order to automate anything. In fact, KC3 Kai collects data passively whilst you play your game normally and presents them to you as it collects the data. 
