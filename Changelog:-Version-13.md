@@ -28,13 +28,13 @@
 
 ## FAQ
 #### The strategy room is broken! Doesn't show anything!
-Fix is coming up on 13.2, which is being processed by webstore at the time of writing. [Check on webstore](https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh) if it's up already.
+Make sure you are on version 13.2
 
 #### I switch to the "Natsuiro" theme and it's all blank!
 Yes that theme is still under construction at the moment
 
 #### The F9 shortcut doesn't work
-Did you read the changelog? Scroll up :v
+If it doesn't work for non-windows OS, search which key generates code `120` for you
 
 
 ## Notes
