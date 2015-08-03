@@ -1,5 +1,3 @@
-'''Currently this feature is undergoing experimentation, it is not available in the Webstore build of KC3 Kai (v009) and may have issues.'''
-
 The Quests tab presents tracking on the quests you are doing '''whilst''' using KC3 Kai. For more information about the quest you may want to refer to:
 * [http://kancolle.wikia.com/wiki/Quests Kancolle wikia]
 
