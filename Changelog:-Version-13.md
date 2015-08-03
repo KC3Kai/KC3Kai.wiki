@@ -36,6 +36,10 @@ Yes that theme is still under construction at the moment
 #### The F9 shortcut doesn't work
 If it doesn't work for non-windows OS, search which key generates code `120` for you
 
+#### The panel tab name is gibberish
+Yes, I see it as much as you do. You can help by starring the following Chromium issue:
+https://code.google.com/p/chromium/issues/detail?id=503031
+
 
 ## Notes
 All github issue tracker entries closed within this period can be found on the following link:
