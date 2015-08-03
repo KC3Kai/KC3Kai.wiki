@@ -1,4 +1,5 @@
-## Version 12 Updates
+### KC3改 Release 12
+
 * **New** Sortie History in Strategy Room
 * **New** Fleet and Armament Showcase in Strategy Room
 * **New** KanColle Helper Library by [Javran](https://github.com/Javran)
