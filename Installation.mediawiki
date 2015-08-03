@@ -8,6 +8,27 @@ Just visit KC3改 on Chrome Webstore and click on the "Free" button at the top:
 * '''Device''': Will work on computers, ''not confirmed for mobile''
 
 ==FAQ==
+====I got prompted to either allow or deny cookie installation when installing KC3 Kai====
+You will need to allow cookie installation when installing KC3 Kai extension. Failing to allow cookie installation can lead to all sort of errors with the extension.
+
+See [http://kancolle.wikia.com/wiki/User_blog_comment:Dragonjet/KC3%E6%94%B9/@comment-1.226.128.137-20150728133756?permalink=290776#comm-290776 here (kancolle.wikia.com link)] for further information.
+
+====I can't see KanColle tab or the under KanColle tab it keeps showing "Waiting for game actions" when I am already in the game!====
+
+This might have to do with not allowing the cookie installation beforehand, see previous question (above). Alternatively you may want to follow this guide as one user writes it but it uses Chromium as opposed to Chrome:
+# Installed Chromium 
+# Made sure Chromium accepts third party cookies 
+# Imported dev build of KC3 Kai 
+# Edited DMM.com's region flag as outlined here Tutorial: Proxy Connection 
+# Restarted Chromium 
+# Opened DMM.com, used "Activate Cookies" option in KC3 Kai toolbar menu 
+# Used "Play on DMM site" option to run the game 
+# Opened Command Center, game ran, and Command Center worked.
+I did basically the same thing with Chrome. The only other extension I'm using on Chrome is Adblock, which I installed before KC3 Kai
+It doesn't work on Chrome even after disabling Adblock though
+So my Chrome installation was basically fresh, too. It just didn't work on it for some reason I don't know
+It's working with API Links too. So everything seems to be in working condition.
+
 ====I get a NETWORK_FAILED error on Chrome Webstore====
 [https://www.google.com.ph/?#q=network_failed%20chrome%20webstore (- 8-)]
 * Make sure you are using the latest Chrome
