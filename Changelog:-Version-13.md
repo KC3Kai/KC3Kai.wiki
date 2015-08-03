@@ -27,6 +27,9 @@
 * `Abukuma Kai Ni` icon
 
 ## FAQ
+#### The strategy room is broken! Doesn't show anything!
+Fix is coming up on 13.2, which is being processed by webstore at the time of writing. [Check on webstore](https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh) if it's up already.
+
 #### I switch to the "Natsuiro" theme and it's all blank!
 Yes that theme is still under construction at the moment
 
