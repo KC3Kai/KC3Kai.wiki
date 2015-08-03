@@ -26,6 +26,11 @@
 * Added `Prinz Eugen` translation
 * `Abukuma Kai Ni` icon
 
+## FAQ
+#### The F9 shortcut doesn't work
+Did you read the changelog? Scroll up :v
+
+
 ## Notes
 All github issue tracker entries closed within this period can be found on the following link:
 
