@@ -27,6 +27,9 @@
 * `Abukuma Kai Ni` icon
 
 ## FAQ
+#### I switch to the "Natsuiro" theme and it's all blank!
+Yes that theme is still under construction at the moment
+
 #### The F9 shortcut doesn't work
 Did you read the changelog? Scroll up :v
 
