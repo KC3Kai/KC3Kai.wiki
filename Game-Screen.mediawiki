@@ -1,0 +1,19 @@
+The KC3 Kai's game screen has two separate parts. One is the normal "HQ mode", the other is the "Battle mode".
+
+The HQ mode screen contains some of the following:
+* [[Screenshot Feature|take screenshots]]
+* [[Strategy Room: Fleets|An overview of your ships in your fleets, their LoS calculation as well as their equips, etc]]
+* See your ships and their repair/construction timers as well as their faces (if you have enabled that option).
+* Morale indicator, XP bar (and how much left till they level up next), as well as their equipment icons and the name of equipment via the tooltip.
+* An overview of your player profile such as the amount of ships you have as well as equipments and the maximum you can hold for each.
+* [[Strategy Room: Quests|Active quests and their progress indicators.]]
+* Reminders for warning on certain types such as fleets with low morale or that they have not been resupplied yet.
+* [[Strategy Room: Crafting|See the results from your equipment crafting well before the game shows you the results of your crafting (if you have enabled that option).]]
+* and many more!
+
+The battle mode screen contains a minimal set of information from the HQ screen, in a bid to make the most of the screen dimensions the player has, only the fleet that is to be sortied will have information shown. These include (but are not limited to):
+* Fuel and ammo gauge.
+* Node prediction as well as enemy statistics during the actual battle. (Only if you have it enabled).
+* Boss gauge and boss prediction.
+* An overview of the progress made on specific sortie maps.
+* HP prediction of your ships (Only if you have it enabled).
