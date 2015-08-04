@@ -21,6 +21,8 @@
 * Fixed Air Battle encounters do not show battle details
 * Fixed empty/crashing Showcase tab on strategy room
 * Fixed no icons for furniture box nodes
+* Fixed KC3改 menu translation
+* Fixed Fleet tab crash when a ship is missing
 
 ### Others
 * Added `Prinz Eugen` translation
