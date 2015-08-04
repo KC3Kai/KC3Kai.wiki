@@ -19,12 +19,12 @@ Starting '''Version 006''', KC3改 checks for the latest version when you open t
 
 
 ==FAQ==
-====I'm using CRX version, how do I update?====
-CRX installations on other Chromium-based browsers are not auto-update. Follow [[Installation#how-can-i-install-this-to-other-chromium-based-browsers|instructions here]] about creating a new issue with the specified title and tags.
+====I'm using another Chromium-based browser, how do I update?====
+Generally, we recommend non-Google Chrome browser to use development builds. The guide is below.
+
+====I'm using development build, how do I update?====
+You shouldn't worry about WebStore releases if you're on development build though. To update your source, simply do a `git pull`, or if not using git, re-download the master zip from the [https://github.com/dragonjet/KC3Kai project home page].
 
 ====There's a new version, the KC3改 menu still showing I'm on latest====
 It must be cache. Do not clear your cache though. Just follow the steps in the '''Procedures''' above. Once you're updated, the KC3改 menu will fix itself regardless of cache.
-
-====There's a new version, what to do?====
-Hm.. skip some steps in the '''Procedures''' above, you'll know where to start. It's self-explanatory man :v
 __NOTOC__
