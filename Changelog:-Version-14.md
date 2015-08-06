@@ -18,7 +18,8 @@ For general recommendations on how to update your KC3改, please read the articl
 ## FAQ
 
 #### New cookie implementation does not work
-* Have you enabled it? Go to settings, find section *DMM Gameplay*, check the "Force Cookie". Only do this if you're aware of the risk and want to navigate DMM.
+* Question 1, do you need to enable it? "Refreshing API Link" and "Play via DMM" do not need "Force cookies" (*as explain on next FAQ item*). You'll only need it if you will navigate DMM. If you really want it enabled, read on.
+* Have you enabled it? Go to settings, find section *DMM Gameplay*, check the "Force Cookie". Only do this if you're aware of the risk and want to navigate DMM (*what risk? there's another FAQ item below*).
 * Error Area? Try to go back, Click your browser "back" button, or on your keyboard press [Backspace]. Then re-try to click what you wanted. See if Still Error Area, if yes, proceed to next item on this checklist.
 * Please try to clear your cookies, revisit DMM, and choose **Japanese** as language. Browse DMM again. If the you really get error areas, report to us, what is the trigger (what you clicked), and the steps you've done.
 * Are you clicking a game from the Game Listing, where it sometimes asks you about age, where you can proceed or not? That is unsupported and will actually lead you to the Japanese site, `dmm.co.jp`.
