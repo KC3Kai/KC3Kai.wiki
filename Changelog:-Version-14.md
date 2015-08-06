@@ -32,3 +32,6 @@ No, you can still use the menu's "Refresh API link" and "Play KanColle via DMM" 
 It is actually a war behind the scenes. Previously we just set the cookies once, it will work all the time. Now, DMM is fighting back and reverting those cookies back to their original form. KC3改 fights back and asks the help of Chrome, to tell us, if the cookies changed for DMM, notify the extension. When it does, we rewrite the cookies into the accessible one. This doesn't only happen once, but multiple times per page. Like a tug-of-war.
 
 Now, the about the risk, you might ask, "*is it bannable?*" The answer is no, it is not "kancolle-bannable". However, "dmm-bannable" is a different story. By the way, we have NEVER HEARD of anyone getting banned on DMM. So it's up to you to read on. It comes debatable and philosophical beyond this point. Does DMM really hate us foreigners to even ban us if we try to force ourselves in? I will not discuss it here, please read more resources on kancolle communities about it.
+
+#### Why do you have alot of spelling errors?
+ikr. I'm very sleepy now. But either way I am known to be prone to spelling errors, I hate this keyboard.
