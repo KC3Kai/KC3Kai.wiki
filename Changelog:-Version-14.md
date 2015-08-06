@@ -2,6 +2,8 @@ For general recommendations on how to update your KC3改, please read the articl
 
 ## Content
 * **New Region Cookie implementation**
+  * By default off, you can enable it on settings.
+  * This is only for those who want to browse DMM. If you're just playing kancolle, no need to turn it on.
   * It is recommended to clear your cookies first
   * Requires wide testing so please participate and navigate DMM
   * [Report to us](http://kancolle.wikia.com/wiki/User_blog:Dragonjet/KC3%E6%94%B9) of any findings and triggers of Error Areas
@@ -17,6 +19,7 @@ For general recommendations on how to update your KC3改, please read the articl
 
 #### New cookie implementation does not work
 * Have you enabled it? Go to settings, find section *DMM Gameplay*, check the "Force Cookie". Only do this if you're aware of the risk and want to navigate DMM.
+* Error Area? Try to go back, Click your browser "back" button, or on your keyboard press [Backspace]. Then re-try to click what you wanted. See if Still Error Area, if yes, proceed to next item on this checklist.
 * Please try to clear your cookies, revisit DMM, and choose **Japanese** as language. Browse DMM again. If the you really get error areas, report to us, what is the trigger (what you clicked), and the steps you've done.
 * Are you clicking a game from the Game Listing, where it sometimes asks you about age, where you can proceed or not? That is unsupported and will actually lead you to the Japanese site, `dmm.co.jp`.
 
