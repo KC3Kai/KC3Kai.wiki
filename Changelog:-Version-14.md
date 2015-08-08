@@ -28,6 +28,9 @@ For general recommendations on how to update your KC3改, please read the articl
 #### So if I don't turn on "Force Cookie" setting, I cannot play via DMM or Refresh API link?
 No, you can still use the menu's "Refresh API link" and "Play KanColle via DMM" without turning it on. We have made special exceptions for these two menu entries that writes safe cookies. The "force cookie" setting is only applicable for those who want to navigate and browse DMM. So if you play normally, you don't need to turn it on.
 
+#### "Play via DMM" gets Error Area, but Refreshing API Link is fine
+On v14, there is a minor thing we forgot, that clicking "Play via DMM" goes through another page, and you'd have to click another button ("*Start the game now*") to actually get directed to DMM. We should've put the cookie writing on that button instead of the one on the menu. So what you have to do is just re-click "Play via DMM" and by then would have written the cookies again.
+
 #### So what's the "risk" you mentioned?
 It is actually a war behind the scenes. Previously we just set the cookies once, it will work all the time. Now, DMM is fighting back and reverting those cookies back to their original form. KC3改 fights back and asks the help of Chrome, to tell us, if the cookies changed for DMM, notify the extension. When it does, we rewrite the cookies into the accessible one. This doesn't only happen once, but multiple times per page. Like a tug-of-war.
 
