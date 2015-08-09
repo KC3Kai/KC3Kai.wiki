@@ -1,10 +1,10 @@
 ### New
 * **Natsuiro Theme**
-** Select theme via Settings, under Panel
-** Has its own horizontal and vertical orientations
-** No need for battle mode, can switch views anytime
-** Has combined fleet mode to see two fleets at once
-** Screenshot button always visible :3
+  * Select theme via Settings, under Panel
+  * Has its own horizontal and vertical orientations
+  * No need for battle mode, can switch views anytime
+  * Has combined fleet mode to see two fleets at once
+  * Screenshot button always visible :3
 
 ### Enhancements
 * Screenshot button on Horizontal Battle Mode
