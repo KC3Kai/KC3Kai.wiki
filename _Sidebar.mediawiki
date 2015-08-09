@@ -43,5 +43,5 @@
 ** [[Localization]]
 ** [[How to help out]]
 * '''[[Changelogs]]'''
-** [[Changelog: Version 14| Version 14]]
+** [[Changelog: Version 14|Version 14]]
 ** [[Changelog: Version 15|Latest: Version 15]]
