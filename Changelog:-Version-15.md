@@ -1,3 +1,5 @@
+## Contents
+
 ### New
 * **Natsuiro Theme**
   * Select theme via Settings, under Panel
@@ -19,3 +21,9 @@
 ### Fixes
 * Clear ship name tooltips on timers when completed
 * Fixed "[Just Another Bug](https://github.com/dragonjet/KC3Kai/issues/529)" on Night Battle
+
+
+## FAQ
+
+### I'm having problems with the Natsuiro theme!
+Yes it's not yet 100% complete. No need to report these as bugs.
