@@ -13,4 +13,4 @@ The information is ordered as follows (from top to bottom, left to right):
 
 '''Developer notes:'''
 * <code>src/pages/strategy/tabs/lscs/</code>
-* Color codes are Hex color codes and they are as follows: <nowiki>#c1ffc1 , #dfd7b3 , #CCCCCC , #FFDCA8</nowiki>
+* Color codes are Hex color codes and they are as follows: <nowiki>#C1FFC1, #DFD7B3, #CCCCCC, and #FFDCA8 </nowiki>
