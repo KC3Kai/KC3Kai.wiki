@@ -31,6 +31,7 @@ If interested, you can translate KC3改 to your own language.
 Since game data is already in Japanese, some files do not need to be translated:
 * `ships.json`
 * `items.json`
+
 However, they still need to have their own files, but just contains an empty JSON object `{}`.
 
 #### Quests.json
