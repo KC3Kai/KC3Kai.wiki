@@ -23,34 +23,15 @@ If interested, you can translate KC3改 to your own language.
 * Paste the translation files / links to its pastebin or puush or any preferred text transmission tool.
 
 ## Translation forks
-* Please make sure all `EN` `json` files have their counterparts in your language directory
-* Check out `\src\data\translations\en\NOTES.md` for updates, *see below*
-* Also translate `developers.json`, *see below*
+* The only required file is `terms.json`. If there are missing files from your translation directory, it will extend the English translations by default.
+* You do not need `developers.json` and `settings.json` on your localized directory anymore. The translatable words on those files are now moved into `terms.json`.
 * `terms.json` is still an evolving file which will get updated very often, it is up to you to translate this every time or just wait for it to settle down and translate in one go.
-
-#### Syncing
-We will be maintaining a note file `\src\data\translations\en\NOTES.md` which translators can read to know which files had been changed on the EN, so that they can also apply those updates on their localized `json` files.
-
-#### Developers.json
-Even though this file mostly contain names and links, a translation fork should still contain this file, and must have the descriptions translated as well, under `desc`.
-
-e.g. `\src\data\translations\tcn\developers.json`
-
-A description has been translated from
-
-`"desc": "Developer, DevTester",`
-
-to
-
-`"desc": "開發人員, 測試者",`
 
 #### Special Case for JP
 Since game data is already in Japanese, some files do not need to be translated:
 * `ships.json`
 * `items.json`
 However, they still need to have their own files, but just contains an empty JSON object `{}`.
-
-The other files still need to be translated though. Those are either data not included on game master, or are words used within the KC3改 interface.
 
 #### Quests.json
 ##### Kanji ship names in quest descriptions
