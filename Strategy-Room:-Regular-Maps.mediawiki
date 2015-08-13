@@ -2,7 +2,7 @@ __NOTOC__
 ==Overview==
 '''Currently this feature is still experimental - bugs may still be apparent with this feature'''
 
-Regular Maps presents a log of user's historical sorties '''when''' the user uses KC3 Kai to interface with the game. In other words it will '''not''' show all of the user's historical sorties from ever since the user started playing the game '''and''' without using KC3 Kai.
+Regular Maps presents a log of user's historical sorties '''when''' the user uses KC3 Kai to interface with the game. In other words it will '''not''' show all of the user's historical sorties from ever since the user started playing the game '''and''' without using KC3 Kai. Also it will not show resource nodes or dead end nodes.
 
 The information is organized as follows: 
 * World #-Map #
