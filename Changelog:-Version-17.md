@@ -12,29 +12,37 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av017) f
     * Shows AA capability, which is the fighter power. It will look higher if equipped on a ship because of the plane slot multiplier
     * It *can* show veteran effects to fighter capability only if the plane is "maxed" at level 7
 * **Strategy Room: Shiplock Planner**
-  * 
-  * 
+  * Shows up to five colored boxes which correspond to an in-game ship-lock
+  * Shows all ships on a list. Each ship can be dragged onto a colored box
+  * To release a ship from a color, click on the ship's face
+  * Ships that are transparent are those already locked in-game, and cannot be removed from a colored box
+* **New Game content**
+  * [Added icons of new ships](https://github.com/dragonjet/KC3Kai/issues/556)
+  * [Added icons of new abyssals](https://github.com/dragonjet/KC3Kai/issues/558)
+  * [Added new event quests](https://github.com/dragonjet/KC3Kai/issues/576)
+  * [Ongoing: Additional node letters](https://github.com/dragonjet/KC3Kai/issues/540)
 * **Other new additions**
   * [Tooltip hover on enemies to see their stats](https://github.com/dragonjet/KC3Kai/issues/587)
-  * 
-  * 
+  * [Shows each ship's Reinforcement Expansion item on the panel](https://github.com/dragonjet/KC3Kai/issues/581)
 
 #### Enhancements
 * [Battle Rating: differentiating S from Perfect-S](https://github.com/dragonjet/KC3Kai/issues/615)
 * [Natsuiro: Readable resource nodes](https://github.com/dragonjet/KC3Kai/issues/604)
 * [Better interface for sunk enemies](https://github.com/dragonjet/KC3Kai/issues/590)
-* []
 
 #### Fixes
 * [PvP Night Battle prediction](https://github.com/dragonjet/KC3Kai/issues/624)
 * [Sortie Night Battle prediction](https://github.com/dragonjet/KC3Kai/issues/606)
 * [More Battle prediction fixes](https://github.com/dragonjet/KC3Kai/issues/589)
+* [More combined fleet prediction fixes](hhttps://github.com/dragonjet/KC3Kai/issues/578)
 * [Additional code bug on Battle prediction](https://github.com/dragonjet/KC3Kai/issues/596)
 * [Natsuiro: Level falls down the box if grater than 99](https://github.com/dragonjet/KC3Kai/issues/620)
 * [Abyss HP looked healed when starting night battle](https://github.com/dragonjet/KC3Kai/issues/609)
 * [Natsuiro: Quest counter trigger on craft equipment](https://github.com/dragonjet/KC3Kai/issues/599)
 * [Strategy Room: Event History only 1 record](https://github.com/dragonjet/KC3Kai/issues/597)
-
+* [Completely disabled Combined Fleet mode on default theme](https://github.com/dragonjet/KC3Kai/issues/566)
+* [Natsuiro: Shiplist suddenly disappearing](https://github.com/dragonjet/KC3Kai/issues/577)
+* [Overlays being cleared on first Quest page](https://github.com/dragonjet/KC3Kai/issues/465)
 
 ----
 ## FAQ
