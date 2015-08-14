@@ -3,14 +3,21 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av017) f
 ## Content
 #### New Features
 * **Strategy Room: Aircraft**
-  * A
-  * B
+  * List all aircraft, from fighters to seaplanes and gyros
+  * Each plane has its own box, in contrast to "Equipment List" which summarizes counts
+  * Each plane box has the level indicator and its chevrons
+  * Player has the ability to set a name for each plane
+    * This for those who want a bit of role-play, assigning your own squadron names and seeing their growth, or decline
+    * The names only shows up on this page, not in-game, not on the panel
+    * Shows AA capability, which is the fighter power. It will look higher if equipped on a ship because of the plane slot multiplier
+    * It *can* show veteran effects to fighter capability only if the plane is "maxed" at level 7
 * **Strategy Room: Shiplock Planner**
-  * A
-  * B
-* [Tooltip hover on enemies to see their stats](https://github.com/dragonjet/KC3Kai/issues/587)
-* x
-* x
+  * 
+  * 
+* **Other new additions**
+  * [Tooltip hover on enemies to see their stats](https://github.com/dragonjet/KC3Kai/issues/587)
+  * 
+  * 
 
 #### Enhancements
 * [Battle Rating: differentiating S from Perfect-S](https://github.com/dragonjet/KC3Kai/issues/615)
