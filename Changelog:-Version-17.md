@@ -34,7 +34,7 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av017) f
 * [PvP Night Battle prediction](https://github.com/dragonjet/KC3Kai/issues/624)
 * [Sortie Night Battle prediction](https://github.com/dragonjet/KC3Kai/issues/606)
 * [More Battle prediction fixes](https://github.com/dragonjet/KC3Kai/issues/589)
-* [More combined fleet prediction fixes](hhttps://github.com/dragonjet/KC3Kai/issues/578)
+* [More combined fleet prediction fixes](https://github.com/dragonjet/KC3Kai/issues/578)
 * [Additional code bug on Battle prediction](https://github.com/dragonjet/KC3Kai/issues/596)
 * [Natsuiro: Level falls down the box if grater than 99](https://github.com/dragonjet/KC3Kai/issues/620)
 * [Abyss HP looked healed when starting night battle](https://github.com/dragonjet/KC3Kai/issues/609)
