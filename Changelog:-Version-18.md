@@ -2,19 +2,25 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av018) f
 
 ## Content
 #### New Features
-* A
-* B
+* [#665](https://github.com/dragonjet/KC3Kai/issues/665) Manual quest overrides on Strategy Room
+* [#644](https://github.com/dragonjet/KC3Kai/issues/644) Custom alarm preview when changing volume
 * C
 
 #### Enhancements
-* A
+* [#693](https://github.com/dragonjet/KC3Kai/issues/693) Enemy HP Bar Colors
 * B
 * C
 
 #### Fixes
-* A
-* B
-* C
+* [#672](https://github.com/dragonjet/KC3Kai/issues/672) Reset Quest buttons in Strategy Room do not affect quest list on the panel
+* [#664](https://github.com/dragonjet/KC3Kai/issues/664) Air parity is not displaying on the battle panel
+* [#660](https://github.com/dragonjet/KC3Kai/issues/660) Air battle prediction incorrect
+* [#656](https://github.com/dragonjet/KC3Kai/issues/656) Wrong equipment considered on Fighter Power
+* [#641](https://github.com/dragonjet/KC3Kai/issues/641) Equipment tabs for Drum改 and Onigiri show Flyboats
+* [#638](https://github.com/dragonjet/KC3Kai/issues/638) `undefined` on map names
+
+#### Translations
+* [#647](https://github.com/dragonjet/KC3Kai/issues/647) [#648](https://github.com/dragonjet/KC3Kai/pull/648) [Indonesian] Fixed Mispelled Words
 
 ----
 ## FAQ
