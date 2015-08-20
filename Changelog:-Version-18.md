@@ -3,13 +3,23 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av018) f
 ## Content
 #### New Features
 * [#665](https://github.com/dragonjet/KC3Kai/issues/665) Manual quest overrides on Strategy Room
-* [#644](https://github.com/dragonjet/KC3Kai/issues/644) Custom alarm preview when changing volume
-* C
 
 #### Enhancements
+* [#644](https://github.com/dragonjet/KC3Kai/issues/644) Custom alarm preview when changing volume
 * [#693](https://github.com/dragonjet/KC3Kai/issues/693) Enemy HP Bar Colors
-* B
-* C
+* [#611](https://github.com/dragonjet/KC3Kai/issues/611) FCF indicators on ship boxes
+* [#417](https://github.com/dragonjet/KC3Kai/issues/417) Sortie History improved pagination
+* [#369](https://github.com/dragonjet/KC3Kai/issues/369) Include difficulty on Sortie History
+* [#582](https://github.com/dragonjet/KC3Kai/issues/582) Natsuiro Theme
+  * Status indicators
+    * Resupply will be marked if not 100% fuel/ammo
+    * Morale will become a countdown to full regen if orange or below
+    * Taiha indicator if any ship on fleet is red HP
+    * Combine status (which Task Force) for Fleet 1 and Combined Mode
+    * [#28](https://github.com/dragonjet/KC3Kai/issues/28) Support expedition power
+  * eLoS Formula toggle
+  * HQ exp toggle
+  * Show crafting results
 
 #### Fixes
 * [#672](https://github.com/dragonjet/KC3Kai/issues/672) Reset Quest buttons in Strategy Room do not affect quest list on the panel
