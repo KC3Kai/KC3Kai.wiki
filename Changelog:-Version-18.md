@@ -53,3 +53,12 @@ Expeditions helpers and planners are generally still under construction, so just
 
 #### The support expedition power is wrong
 It is based on [Shelling damage calculation](http://kancolle.wikia.com/wiki/Expedition#Shelling_damage_calculation) on the wikia. We assumed non-CV(L) are just adding pure firepower, while the special formula applies to CV(L)s. If there is a better formula, inform us by creating a [new issue on Github](https://github.com/dragonjet/KC3Kai/issues/new), or [comment on the dev blog](http://kancolle.wikia.com/wiki/User_blog:Dragonjet/KC3%E6%94%B9).
+
+#### How do I dismiss the crafting box message?
+Click on either "Basic" or "Battle" tab
+
+#### How do I see the crafting message again?
+You cannot get it back once you've moved to Basic or Battle tab. Just go to the strategy room and check the equipment crafting history.
+
+#### Activity tab is not clickable
+It isn't. There's nothing there unless you do something it was subscribed to, like crafting equipment. It will auto-focus when you trigger it so there's no need for it to be clickable.
