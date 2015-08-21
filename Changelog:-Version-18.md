@@ -6,6 +6,7 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av018) f
 * [#36](https://github.com/dragonjet/KC3Kai/issues/36) Repair Timers on HP bars
 
 #### Enhancements
+* [#701](https://github.com/dragonjet/KC3Kai/issues/701) Tooltips on air battle icons
 * [#644](https://github.com/dragonjet/KC3Kai/issues/644) Custom alarm preview when changing volume
 * [#693](https://github.com/dragonjet/KC3Kai/issues/693) Enemy HP Bar Colors
 * [#611](https://github.com/dragonjet/KC3Kai/issues/611) FCF indicators on ship boxes
@@ -33,6 +34,7 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av018) f
 
 #### Translations
 * [#647](https://github.com/dragonjet/KC3Kai/issues/647) [#648](https://github.com/dragonjet/KC3Kai/pull/648) [Indonesian] Fixed Mispelled Words
+* [#658](https://github.com/dragonjet/KC3Kai/issues/658) [Italian] Updated translations and new items
 
 ----
 ## FAQ
