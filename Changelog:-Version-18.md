@@ -62,3 +62,6 @@ You cannot get it back once you've moved to Basic or Battle tab. Just go to the 
 
 #### Activity tab is not clickable
 It isn't. There's nothing there unless you do something it was subscribed to, like crafting equipment. It will auto-focus when you trigger it so there's no need for it to be clickable.
+
+#### I don't like the troll comments on sortie history like "Kid's choice"
+Disable **Troll Comments** on settings.
