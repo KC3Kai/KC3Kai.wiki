@@ -4,6 +4,7 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av018) f
 #### New Features
 * [#665](https://github.com/dragonjet/KC3Kai/issues/665) Manual quest overrides on Strategy Room
 * [#36](https://github.com/dragonjet/KC3Kai/issues/36) Repair Timers on HP bars
+* 
 
 #### Enhancements
 * [#701](https://github.com/dragonjet/KC3Kai/issues/701) Tooltips on air battle icons
@@ -23,6 +24,8 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av018) f
   * eLoS Formula toggle
   * HQ exp toggle
   * Show crafting results
+* Change DING alert sound to POP
+* Updated Strategy Room Profile Buttons
 
 #### Fixes
 * [#672](https://github.com/dragonjet/KC3Kai/issues/672) Reset Quest buttons in Strategy Room do not affect quest list on the panel
@@ -35,6 +38,10 @@ See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av018) f
 #### Translations
 * [#647](https://github.com/dragonjet/KC3Kai/issues/647) [#648](https://github.com/dragonjet/KC3Kai/pull/648) [Indonesian] Fixed Mispelled Words
 * [#658](https://github.com/dragonjet/KC3Kai/issues/658) [Italian] Updated translations and new items
+* [add vietnamese translation](https://github.com/dragonjet/KC3Kai/commit/2d6e0f717a9eb571f6c67f7740e505ffd13ef28b)
+* [zhCN update](https://github.com/dragonjet/KC3Kai/commit/a193976d60ee7d59624c089c45d8d45f63e2ee4a)
+* Multiple additional Japanese translations
+* Added `Prototype Nanzan`
 
 ----
 ## FAQ
@@ -65,3 +72,6 @@ It isn't. There's nothing there unless you do something it was subscribed to, li
 
 #### I don't like the troll comments on sortie history like "Kid's choice"
 Disable **Troll Comments** on settings.
+
+#### What's that new "Fit" button on the panel
+It will resize your browser window to fit the game screen. You'll need to click on it multiple times though to get it right.
