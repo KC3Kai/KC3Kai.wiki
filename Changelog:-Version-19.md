@@ -1,0 +1,26 @@
+See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av019) for issue list.
+
+## Content
+
+#### New Features
+
+#### Enhancements
+* [#713](https://github.com/dragonjet/KC3Kai/issues/713) DING! alert added back
+* [#717](https://github.com/dragonjet/KC3Kai/pull/717) Event History updates
+
+#### Fixes
+* [#721](https://github.com/dragonjet/KC3Kai/issues/721) Toggling eLoS displays the next fleet's values (*[fixed by arghblargh](https://github.com/dragonjet/KC3Kai/pull/727)*)
+
+#### Translations
+* [`3e65869`](https://github.com/dragonjet/KC3Kai/commit/3e65869e044cc758095a81ec4821e02b44a96bc3) New Russian Translations by **Agc0de6** and **RoyOzz**
+* [`0a76efa`](0a76efa0243d3c4f0541817c0c11ce9195add2df) French `terms` by **Arkayda**
+* [#708](https://github.com/dragonjet/KC3Kai/pull/708/files) Japanese `terms` update by **nicky008**
+* [#711](https://github.com/dragonjet/KC3Kai/pull/711/files) Korean `items`, `terms` update by **Yukinyaa**
+* [#716](https://github.com/dragonjet/KC3Kai/pull/716/files) Traditional Chinese `quests` correction by **ynntk4815**
+* [#729](https://github.com/dragonjet/KC3Kai/pull/729) zhCN `items`, `stype`, `terms`, 
+
+----
+## FAQ
+
+#### Q
+A
