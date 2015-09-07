@@ -12,6 +12,8 @@ __NOTOC__
 ==Help Contents==
 '''Note''': Each article contains its own mini-FAQ for the specific topic
 
+For updates, see [[Changelogs]].
+
 ===Setup===
 * [[Installation]]
 * [[Updating]] - important, please read
@@ -56,8 +58,3 @@ __NOTOC__
 ===Other Topics===
 * [[Localization]]
 * [[How to help out]]
-
-==Changelog==
-* [[Changelog: Version 10|Version 10]]
-* [[Changelog: Version 11|Version 11]]
-* [[Changelog: Version 12|Version 12]]
