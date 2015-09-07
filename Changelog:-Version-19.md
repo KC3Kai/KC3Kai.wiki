@@ -1,4 +1,4 @@
-## Content
+## Updates
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av019).
 
 #### Panel
@@ -42,9 +42,3 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * [#729](https://github.com/KC3Kai/KC3Kai/pull/729) zhCN `items`, `stype`, `terms` update by **Diablohu**
 * [#730](https://github.com/KC3Kai/KC3Kai/pull/730) Indonesian `terms` update by **hufuhufu**
 * [#750](https://github.com/KC3Kai/KC3Kai/pull/750) Various Indonesian updates by **freezebear**
-
-----
-## FAQ
-
-#### Q
-A
