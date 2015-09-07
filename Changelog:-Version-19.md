@@ -1,19 +1,17 @@
-See [this page](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av019) for issue list.
-
 ## Content
+See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av019).
 
-#### New Features
-* .
-* .
+#### Panel
+* [#721](https://github.com/dragonjet/KC3Kai/issues/721) Toggling eLoS displays the next fleet's values [by **arghblargh**](https://github.com/dragonjet/KC3Kai/pull/727)
+* [#732](https://github.com/dragonjet/KC3Kai/issues/732) Bug on night battle with non-first fleet while combined
 
-#### Enhancements
-* [#713](https://github.com/dragonjet/KC3Kai/issues/713) DING! alert added back
+#### Strategy Room
 * [#717](https://github.com/dragonjet/KC3Kai/pull/717) Event History updates
+* [#301](https://github.com/KC3Kai/KC3Kai/issues/301) Expedition Scoring Table
 * [#731](https://github.com/dragonjet/KC3Kai/issues/731) Help Section for all Strategy Room tabs
 
-#### Fixes
-* [#721](https://github.com/dragonjet/KC3Kai/issues/721) Toggling eLoS displays the next fleet's values (*[fixed by arghblargh](https://github.com/dragonjet/KC3Kai/pull/727)*)
-* [#732](https://github.com/dragonjet/KC3Kai/issues/732) Bug on night battle with non-first fleet while combined
+#### Settings
+* [#713](https://github.com/dragonjet/KC3Kai/issues/713) DING! alert added back
 
 #### Translations
 * [`3e65869`](https://github.com/dragonjet/KC3Kai/commit/3e65869e044cc758095a81ec4821e02b44a96bc3) New Russian Translations by **Agc0de6** and **RoyOzz**
