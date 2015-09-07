@@ -8,6 +8,12 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * [#743](https://github.com/KC3Kai/KC3Kai/pull/743) LoS image when toggling formulas
 * [#744](https://github.com/KC3Kai/KC3Kai/pull/744) Add triggers for bucket-related events
 * [`dd705f4`](https://github.com/KC3Kai/KC3Kai/commit/dd705f49508ed213cf60ac4719c5b9f11da71039) Update HQ EXP Processing and Troll Typo Fix
+* [`beb9153`](https://github.com/KC3Kai/KC3Kai/commit/beb9153f2387540d4a85e0785784cc8693cc5580) Expedition results on Activity tab, logging
+* [#757](https://github.com/KC3Kai/KC3Kai/pull/757) Toggle fleet status timers by **bcc32**
+* [`e92f3c9`](https://github.com/KC3Kai/KC3Kai/commit/e92f3c97b304538e9635e54ab285c0d631e3fe0e) PvP Perfect S
+
+#### Game Page
+* [`84374a9`](https://github.com/KC3Kai/KC3Kai/commit/84374a939d4cc4ffb880eceb2803475362347690) Enforces no cache to be loaded on API page (partial for [#752](https://github.com/KC3Kai/KC3Kai/issues/752))
 
 #### Strategy Room
 * [#717](https://github.com/KC3Kai/KC3Kai/pull/717) Event History updates
@@ -19,6 +25,7 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * [`c29b4bf`](https://github.com/KC3Kai/KC3Kai/commit/c29b4bfe28e4fac2a6961caac659377eab3b315c) Conceal 9999 HP incase the difficulty is already chosen
 * [#739](https://github.com/KC3Kai/KC3Kai/issues/739) Tooltips on drops in sortie history
 * [`ddc18bd`](https://github.com/KC3Kai/KC3Kai/commit/ddc18bdf4d0c99e27e69356fec5aeeb424939cfa)+[`8afee05`](https://github.com/KC3Kai/KC3Kai/commit/8afee0563295641b664a636702f0348a7259247d) Various strategy room updates by **ReiFan49**
+* [`d54cff4`](https://github.com/KC3Kai/KC3Kai/commit/d54cff4042a703e4722aad154db33ef09502adff) Log Base EXP and MVP of each Node (partial for [#572](https://github.com/KC3Kai/KC3Kai/issues/572))
 
 #### Settings
 * [#713](https://github.com/dragonjet/KC3Kai/issues/713) DING! alert added back
@@ -27,12 +34,14 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 
 #### Translations
 * [`3e65869`](https://github.com/KC3Kai/KC3Kai/commit/3e65869e044cc758095a81ec4821e02b44a96bc3) New Russian Translations by **Agc0de6** and **RoyOzz**
+* [#759](https://github.com/KC3Kai/KC3Kai/pull/759) New Spanish translation by **FluffyPanzer**
 * [`0a76efa`](0a76efa0243d3c4f0541817c0c11ce9195add2df) French `terms` by **Arkayda**
 * [#708](https://github.com/KC3Kai/KC3Kai/pull/708/files) Japanese `terms` update by **nicky008**
 * [#711](https://github.com/KC3Kai/KC3Kai/pull/711/files) Korean `items`, `terms` update by **Yukinyaa**
-* [#716](https://github.com/KC3Kai/KC3Kai/pull/716/files)+[#737](https://github.com/KC3Kai/KC3Kai/pull/737) Traditional Chinese updates by **ynntk4815**
+* [#716](https://github.com/KC3Kai/KC3Kai/pull/716/files)+[#737](https://github.com/KC3Kai/KC3Kai/pull/737)+[#758](https://github.com/KC3Kai/KC3Kai/pull/758) Traditional Chinese updates by **ynntk4815**
 * [#729](https://github.com/KC3Kai/KC3Kai/pull/729) zhCN `items`, `stype`, `terms` update by **Diablohu**
 * [#730](https://github.com/KC3Kai/KC3Kai/pull/730) Indonesian `terms` update by **hufuhufu**
+* [#750](https://github.com/KC3Kai/KC3Kai/pull/750) Various Indonesian updates by **freezebear**
 
 ----
 ## FAQ
