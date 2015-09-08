@@ -49,6 +49,12 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 
 ----
 ----
-
 ## 19.2
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av019.2).
+
+#### Data
+#### Panel
+#### Game Page
+#### Strategy Room
+#### Settings
+#### Translations
