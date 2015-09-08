@@ -16,19 +16,55 @@
 * '''[[Panel]]'''
 ** [[Infoboxes|Popup Info Boxes]]
 * '''[[Strategy Room]]'''
-** [[Strategy Room: Profile|Profile]]
-** [[Strategy Room: Fleets|Fleets]]
-** [[Strategy Room: Quests|Quests]]
-** [[Strategy Room: Ships|Ships]]
-** [[Strategy Room: Equipment|Equipment]]
-** [[Strategy Room: Regular Maps|Regular Maps]]
-** [[Strategy Room: Extra operations|Extra operations]]
-** [[Strategy Room: Events|Events]]
-** [[Strategy Room: Crafting|Crafting]]
-** [[Strategy Room: Construction|Construction]]
-** [[Strategy Room: LSC|LSC]]
-** [[Strategy Room: Resources|Resources]]
-** [[Strategy Room: Consumables|Consumables]]
+** Player
+*** [[Strategy Room: Profile|Profile]]
+*** [[Strategy Room: Newsfeed|Newsfeed]]
+*** [[Strategy Room: Screenshots|Screenshots]]
+*** [[Strategy Room: Resources|Resources]]
+*** [[Strategy Room: Consumables|Consumables]]
+*** [[Strategy Room: Showcase|Showcase]]
+** Ships
+*** [[Strategy Room: Ships|Ship List]]
+*** [[Strategy Room: Construction|Construction]]
+*** [[Strategy Room: LSC|LSC]]
+<!-- *** EDIT ME
+*** EDIT ME
+*** EDIT ME
+*** EDIT ME -->
+** Equipment
+*** [[Strategy Room: Equipment|Equipment List]]
+*** [[Strategy Room: Crafting|Crafting]]
+*** [[Strategy Room: Aircraft|Aircraft]]
+<!-- *** EDIT ME --->
+** Fleet
+*** [[Strategy Room: Fleets|Current]]
+*** [[Strategy Room: Export|Export]]
+*** [[Strategy Room: Locking|Locking]]
+<!-- *** EDIT ME --->
+** Quests
+<!-- *** EDIT ME --->
+*** [[Strategy Room: Quests|Flowchart]]
+<!-- *** EDIT ME --->
+** Sortie
+*** [[Strategy Room: Regular Maps|Maps]]
+*** [[Strategy Room: Events|Events]]
+** PvP
+<!-- *** EDIT ME
+*** EDIT ME --->
+** Expeditions
+<!-- *** EDIT ME
+*** EDIT ME --->
+*** [[Strategy Room: Scorer|Scorer]]
+** Goals
+<!-- *** EDIT ME
+*** EDIT ME
+*** EDIT ME
+*** EDIT ME -->
+** Game Data
+<!-- *** EDIT ME
+*** EDIT ME
+*** EDIT ME -->
+<!-- *** [[Strategy Room: Extra operations|Extra operations]] -->
 * '''[[Settings]]'''
 **  [[Settings: Global|Global]]
 **  [[Settings: Screen|Screen]]
