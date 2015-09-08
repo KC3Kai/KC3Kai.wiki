@@ -1,7 +1,11 @@
 ## Updates
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av019).
 
+#### Data
+* [#771](https://github.com/KC3Kai/KC3Kai/issues/771) Added translations for new quests
+
 #### Panel
+* [#769](https://github.com/KC3Kai/KC3Kai/issues/769) **Battle Prediction Fix**
 * [#721](https://github.com/KC3Kai/KC3Kai/issues/721) Toggling eLoS will not include next fleet's values [by **arghblargh**](https://github.com/KC3Kai/KC3Kai/pull/727)
 * [#732](https://github.com/dragonjet/KC3Kai/issues/732) Bug on night battle with non-first fleet while combined
 * [#733](https://github.com/KC3Kai/KC3Kai/pull/733) Update display when bucket used on docked ship
