@@ -20,6 +20,7 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * [`84374a9`](https://github.com/KC3Kai/KC3Kai/commit/84374a939d4cc4ffb880eceb2803475362347690) Enforces no cache to be loaded on API page (partial for [#752](https://github.com/KC3Kai/KC3Kai/issues/752))
 
 #### Strategy Room
+* **Some new enhancements on Sortie History prevent the list from showing up, but do not worry, your records are still there, and will be back once the enhancements are stabilized on 19.2**
 * [#717](https://github.com/KC3Kai/KC3Kai/pull/717) Event History updates
 * [#301](https://github.com/KC3Kai/KC3Kai/issues/301) Expedition Scoring Table
 * [#731](https://github.com/KC3Kai/KC3Kai/issues/731) Help Section for all Strategy Room tabs
