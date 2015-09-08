@@ -27,10 +27,10 @@ done all daily quests badge, done all weekly quests badge, done all monthlies qu
 
 ====Accounts====
 Here is where you can manage your KC3 Kai player profile. The options are available as follows:
-* '''Export Full Data to a file''': Allows exporting your profile data in comma-separated value plain-text format file. '''WARNING''' it contains personal information such as (but are not restricted to) your API key. If you intend to publicize your profile information - make sure that you edit your personal information out as appropriately.
-* '''Import Full Data from a file''': Allows importing your profile data back into your KC3 Kai extension.
-* '''Clear History''': Unknown, presumably it clears resources/consumables graphs.
-* '''Clear History''': Unknown, presumably it clears crafting/building/LSC history.
+* '''Export Quick Data to a file''': Allows exporting a portion of your profile data in comma-separated value plain-text formatted file. '''WARNING''' it contains personal information such as (but are not restricted to) your API key. If you intend to publicize your profile information - make sure that you edit your personal information out as appropriately.
+* '''Import Quick Data from a file''': Allows (re-)importing a portion of your profile data back into your KC3 Kai extension.
+* '''Clear Quick Data''': Clears a portion of your profile data.
+* '''Clear History''': Clears historical information about your logged game play with KC3 Kai such as (but are not restricted to) crafting/building/LSC/sortie/etc.
 
 <!---====News Feed====
 Information fed from the game status such as fleets returning from expeditions, PvP results, etc.-->
