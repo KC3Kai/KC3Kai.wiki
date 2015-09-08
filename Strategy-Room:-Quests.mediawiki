@@ -4,5 +4,8 @@ The Quests tab presents tracking on the quests you are doing '''whilst''' using 
 ====Recurring quests====
 Recurring quests are shown at the top along with buttons to manually reset quests as needed. As you progress on with each recurring quest(s) completed they will be marked accordingly and present to you the next quest that follows suit.
 
-====Other quests=====
-These quests are usually one-off quests such as Marriage quests.
+====Other quests====
+These quests are usually one-off quests such as Marriage/Events/etc quests.
+
+'''NOTE'''
+* Once the recurring quests are reset, the changes does not immediately take effect on the KC3 Kai panel itself. In order to update the KC3 Kai panel with new information you will need to run your game through the quests screen so that it picks up activated quests.
