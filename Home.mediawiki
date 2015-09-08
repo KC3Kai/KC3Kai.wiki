@@ -32,7 +32,6 @@ For updates, see [[Changelogs]].
 * [[Panel]]
 ** [[Panel: Activity Boxes|Activity Boxes]]
 * [[Strategy Room]]
-* '''[[Strategy Room]]'''
 ** Player
 *** [[Strategy Room: Profile|Profile]]
 *** [[Strategy Room: Newsfeed|Newsfeed]]
