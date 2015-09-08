@@ -18,11 +18,13 @@ It has multiple pages for different purposes:
 
 ==FAQ==
 ====All my data was missing/cleared!====
-Did you re-install? That was unfortunate. Chrome clears you data if the extension was uninstalled, and a re-install is the same as uninstall-install process.
+Did you re-install? If so that is unfortunate. Chrome clears you data if the extension was un-installed, and a re-install is basically the same as un-install and install process.
 
-'''Is there any way to get my data back?''' Sadly, no. Now go play and start building your game history once again!
+'''Is there any way to get my data back?''' Short answer is no but long answer is maybe. Now go play and start building your game history once again!
 
-'''Is there any way plan to fix this?''' One, it ain't a bug. Second, you're right we still need to address this. There are plans to implement data migration feature, and even device sync features. That's so far ahead into the future though, better take a ride with [http://en.wikipedia.org/wiki/Marty_McFly Marty McFly].
+'''Is there any way plan to fix this?''' 
+* One, it ain't a bug. 
+* Second, you're right we still need to address this. There are plans to implement data migration feature, and even device sync features. That's so far ahead into the future though, better take a ride with [http://en.wikipedia.org/wiki/Marty_McFly Marty McFly].
 
 ====It says "No player data available"====
 Then you probably haven't played the game with the [[Panel|F12 panel / Admiral Dashboard]] enabled. Play first and wait til you get to the home screen, where your secretary is.
