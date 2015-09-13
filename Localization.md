@@ -4,20 +4,20 @@ If interested, you can translate KC3改 to your own language.
 #### With GitHub
 * Fork KC3改 repository
 * Clone your repo to your local computer (Article [[Setup development build]] may help)
-* Make sure <code style="background:#eee;">dragonjet/KC3Kai</code> is also added as secondary remote
+* Make sure <code style="background:#eee;">KC3Kai/KC3Kai</code> is also added as secondary remote
 * Find the directory <code style="background:#eee;">\src\data\translations</code>
 * Inside, you can see an <code style="background:#eee;">en</code> folder, copy it into a new language
 * Go inside your new language folder, and edit the <code style="background:#eee;">json</code> files
 * Commit your new language files, and push to your own GitHub repo
-* Create a pull request to <code style="background:#eee;">dragonjet/KC3Kai</code>
+* Create a pull request to <code style="background:#eee;">KC3Kai/KC3Kai</code>
 
 #### Without GitHub (manual)
-* Download the ZIP file from the [project home](https://github.com/dragonjet/KC3Kai)
+* Download the ZIP file from the [project home](https://github.com/KC3Kai/KC3Kai)
 * Extract the ZIP on your local computer
 * Find the directory `\src\data\translations`
 * Inside, you can see an `en` folder, copy it into a new language
 * Go inside your new language folder, and edit the `json` files
-* [Create an issue on the main repo](https://github.com/dragonjet/KC3Kai/issues/new), add a label "translation"
+* [Create an issue on the main repo](https://github.com/KC3Kai/KC3Kai/issues/new), add a label "translation"
    * You can name the subject as: "*\[Translation: (lang_code)\] (what_was_translated)*"
    * For example: "*[Translation: JP] Settings Page*"
 * Paste the translation files / links to its pastebin or puush or any preferred text transmission tool.
@@ -41,6 +41,12 @@ For quest descriptions like
 `Have Tenryuu (\u5929\u9f8d) and Tatsuta (\u9f8d\u7530) in your main fleet.`
 
 It is your choice if you want to still include kanji representations like `(\u5929\u9f8d)` in your own language
+
+#### How to test my own translation?
+
+1. Make sure you've inspected the devpanel. ([Undock the panel](https://cloud.githubusercontent.com/assets/9847780/9834846/18aaa73e-59f8-11e5-952f-bfd56b922f21.png), inspect the panel using <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd>/<kbd>J</kbd> and voile, a new inspection window appears!)
+2. Find out which thing that you're translating on (you can find it by [finding the whole inspection panel for the english term for the thing you're doing out](https://cloud.githubusercontent.com/assets/9847780/9834858/a239d01a-59f8-11e5-901b-98c98ee4e054.png))
+3. [Make sure it fits the boundary](https://cloud.githubusercontent.com/assets/9847780/9834864/d4c34908-59f8-11e5-9699-21226e80093b.png) if possible.
 
 ## Release / Publishing
 
