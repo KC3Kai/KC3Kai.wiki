@@ -34,3 +34,4 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * [#748](https://github.com/KC3Kai/KC3Kai/issues/748) Toggle fleet status countdown or true time
 
 #### Translations
+See [translation repository](https://github.com/KC3Kai/kc3-translations/commits/master).
