@@ -20,6 +20,7 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * [#841](https://github.com/KC3Kai/KC3Kai/issues/841) Fleet buttons indicate resupply status and taiha
 * [#855](https://github.com/KC3Kai/KC3Kai/issues/855) Update plane slots upon returning home
 * [#857](https://github.com/KC3Kai/KC3Kai/issues/857) Fixed shiplist crash when scrapping member
+* [#863](https://github.com/KC3Kai/KC3Kai/issues/863) Alarm sounds don't overlap
 
 #### Strategy Room
 * [#255](https://github.com/KC3Kai/KC3Kai/issues/255) Screenshot history (imgur-based only)
