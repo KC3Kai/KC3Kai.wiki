@@ -21,9 +21,6 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * [#855](https://github.com/KC3Kai/KC3Kai/issues/855) Update plane slots upon returning home
 * [#857](https://github.com/KC3Kai/KC3Kai/issues/857) Fixed shiplist crash when scrapping member
 
-
-#### Game Page
-
 #### Strategy Room
 * [#255](https://github.com/KC3Kai/KC3Kai/issues/255) Screenshot history (imgur-based only)
 * [#861](https://github.com/KC3Kai/KC3Kai/issues/861) Manual compute rates if not available
