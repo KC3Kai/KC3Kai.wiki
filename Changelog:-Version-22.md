@@ -2,8 +2,10 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 
 ## 22.2
 *Oct 31 - 2100 JST*
-
-* [991](https://github.com/KC3Kai/KC3Kai/issues/991) Fixed: Annoying Taiha Alert does not work
+* [**Support Equipment dragging**](https://github.com/KC3Kai/KC3Kai/issues/993)
+  * F12-Panel: Fleet now updates when you use equipment dragging
+* [**Annoying Taiha Alert Fix**](https://github.com/KC3Kai/KC3Kai/issues/991)
+  * Fixed build bug that causes alert error on WebStore builds only
 
 ----
 
