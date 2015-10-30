@@ -1,6 +1,28 @@
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av022).
 
+## 22.1
+* [**Support Fleet Preset Feature**](https://github.com/KC3Kai/KC3Kai/issues/988)
+  * F12-Panel: Fleet now updates when you select a preset
+  * Strategy Room > Fleets > Presets
+* [**October 30, 2015 New Quests**](https://github.com/KC3Kai/KC3Kai/issues/989) (EN Translation)
+  * x
+  * x
+  * x
+  * x
+  * x
+  * x
+  * x
+
+----
+
+## 22.0
+
 ### Features and Enhancements
+* [**Aircraft Proficiency Formula Applied**](https://github.com/KC3Kai/KC3Kai/commit/760611389a371e54b49b1bbdfb33fd558d2d1a79)
+  * New Settings: Regular, With Veteran Bonus as Whole number, With Veteran bonus as bounds
+  * [#968](https://github.com/KC3Kai/KC3Kai/pull/968) Fix calculation
+* [**Docking page HP bars**](https://github.com/KC3Kai/KC3Kai/commit/6a3eb665a3cb2dd7b6c3622136dbf6625e5e7e7e)
+  * Strategy Room > Ships > Docking
 * [**Expedition History**](https://github.com/KC3Kai/KC3Kai/issues/103)
   * Strategy Room > Expeditions > History
 * [**Rank Points Counter**](https://github.com/KC3Kai/KC3Kai/issues/122)
