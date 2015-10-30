@@ -11,3 +11,5 @@
 * [[Changelog: Version 20|Version 20]]
 * [[Changelog: Version 21|Version 21]]
 * [[Changelog: Version 22|Version 22]]
+
+If the latest version is not on this list, click on the last item and change the version number on the address. It's most probably made but this page is pretty much forgotten all the time. Your next best bet is the sidebar on the right.
