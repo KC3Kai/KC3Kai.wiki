@@ -1,0 +1,49 @@
+See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av022).
+
+### Features and Enhancements
+* [**Expedition History**](https://github.com/KC3Kai/KC3Kai/issues/103)
+  * Strategy Room > Expeditions > History
+* [**Rank Points Counter**](https://github.com/KC3Kai/KC3Kai/issues/122)
+  * Strategy Room > Profile
+  * F12-Panel: Clickable admiral rank to toggle points or rank name
+* [**Real time morale indicator and alert**](https://github.com/KC3Kai/KC3Kai/issues/337)
+  * F12-Panel: Fleet status morale time now counts down
+  * Estimate only! Does not indicate real in-game morale recovery (+/- 3 mins)
+  * [Forced Desktop notification](https://github.com/KC3Kai/KC3Kai/issues/958)
+  * [Related enhancement](https://github.com/KC3Kai/KC3Kai/issues/472)
+* [**Specialized Expedition Tab**](https://github.com/KC3Kai/KC3Kai/issues/685) 
+  * F12-Panel: New tab: *Expedition*
+  * Can select expedition number and it will check for requirements
+  * Check the currently selected fleet (select using the numbers at the top)
+  * See detailed features: [#932](https://github.com/KC3Kai/KC3Kai/issues/932) [#978](https://github.com/KC3Kai/KC3Kai/issues/978) 
+* [**Ability to type on DMM Frames**](https://github.com/KC3Kai/KC3Kai/issues/942)
+  * Press <kbd>F7</kbd>  to get 20 seconds of keyboard input time
+  * There will be a time bar at the bottom of the game screen on input time
+* [**Submit data to poi-statistics**](https://github.com/KC3Kai/KC3Kai/issues/952)
+  * Enable on settings (*default disabled*)
+  * Database: [db.kcwiki.moe](http://db.kcwiki.moe)
+* [**Annoying Taiha Alert**](https://github.com/KC3Kai/KC3Kai/issues/954)
+  * Enable on settings (*default disabled*)
+  * Heartbeat sound effect
+  * Blurred screen, blood splatter, and red inner glow for both screen and panel
+  * May cause visual glitches for low-spec computers
+* [**Equipment List: All**](https://github.com/KC3Kai/KC3Kai/pull/956)
+  * Strategy Room > Equipment > Equipment List > All
+
+### Bug Fixes
+* [963](https://github.com/KC3Kai/KC3Kai/issues/963) Corrections on daily Akashi data
+* [951](https://github.com/KC3Kai/KC3Kai/issues/951) Missing devmats on LSC history
+* [966](https://github.com/KC3Kai/KC3Kai/issues/966) Supply bars over 100%
+
+### Translations
+[See translation commits](https://github.com/KC3Kai/kc3-translations/commits/master)
+* New language: `nl` Dutch by [**@omekeki**](https://github.com/omekeki)
+* `it` quests and terminologies update and new item by @RanFoxRun
+* `tcn` quests and items update by @kololz
+* `id` terminologies update and new item by @hufuhufu
+* `th` terminologies update by @arialypse 
+* `es` terminologies update by @ForteBX
+* `scn` new item by @Javran
+* `en` new item by @McDohl
+* `en` "click on it" by @dragonjet
+* `scn` updates by @Diablohu
