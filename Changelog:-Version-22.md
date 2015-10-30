@@ -4,14 +4,6 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * [**Support Fleet Preset Feature**](https://github.com/KC3Kai/KC3Kai/issues/988)
   * F12-Panel: Fleet now updates when you select a preset
   * Strategy Room > Fleets > Presets
-* [**October 30, 2015 New Quests**](https://github.com/KC3Kai/KC3Kai/issues/989) (EN Translation)
-  * x
-  * x
-  * x
-  * x
-  * x
-  * x
-  * x
 
 ----
 
