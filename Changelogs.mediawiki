@@ -12,4 +12,8 @@
 * [[Changelog: Version 21|Version 21]]
 * [[Changelog: Version 22|Version 22]]
 
+----
+
 If the latest version is not on this list, click on the last item and change the version number on the address. It's most probably made but this page is pretty much forgotten all the time. Your next best bet is the sidebar on the right.
+
+Note that only whole number versions have changelog pages. Minor increments are included in their major version. (e.g. <code>22.0</code>, <code>22.1</code>, and <code>22.2</code> are on the [[Changelog: Version 22|Version 22]] page)
