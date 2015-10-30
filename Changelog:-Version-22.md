@@ -1,6 +1,15 @@
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av022).
 
+## 22.2
+*Oct 31 - 2100 JST*
+
+* [991](https://github.com/KC3Kai/KC3Kai/issues/991) Fixed: Annoying Taiha Alert does not work
+
+----
+
 ## 22.1
+*Oct 30 - 2000 JST*
+
 * [**Support Fleet Preset Feature**](https://github.com/KC3Kai/KC3Kai/issues/988)
   * F12-Panel: Fleet now updates when you select a preset
   * Strategy Room > Fleets > Presets
@@ -8,6 +17,7 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 ----
 
 ## 22.0
+*Oct 30 - 1300 JST*
 
 ### Features and Enhancements
 * [**Aircraft Proficiency Formula Applied**](https://github.com/KC3Kai/KC3Kai/commit/760611389a371e54b49b1bbdfb33fd558d2d1a79)
