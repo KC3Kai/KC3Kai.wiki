@@ -1,11 +1,18 @@
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av022).
 
 ## 22.2
-*Oct 31 - 2100 JST*
+*Oct 31 - 2100 JST* - This update will clear your settings. Please reconfigure.
 * [**Support Equipment dragging**](https://github.com/KC3Kai/KC3Kai/issues/993)
   * F12-Panel: Fleet now updates when you use equipment dragging
-* [**Annoying Taiha Alert Fix**](https://github.com/KC3Kai/KC3Kai/issues/991)
-  * Fixed build bug that causes alert error on WebStore builds only
+* **Annoying Taiha Alert**
+  * [Fixed build bug that causes alert error on WebStore builds only](https://github.com/KC3Kai/KC3Kai/issues/991)
+  * [Does not trigger during PvP](https://github.com/KC3Kai/KC3Kai/issues/995)
+* [**Ship and Enemy icons bundled into app**](https://github.com/KC3Kai/KC3Kai/issues/986)
+  * No more problems with photobucket being blocked by ISP
+  * Increase in app file size by 2~3mb
+* [**Translations for New Quests**](https://github.com/KC3Kai/KC3Kai/issues/989)
+  * There are still three untranslated quests on EN
+* [**Fixed: Exit confirmation not working**](https://github.com/KC3Kai/KC3Kai/issues/985)
 
 ----
 
