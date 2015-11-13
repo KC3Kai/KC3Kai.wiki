@@ -22,6 +22,8 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 
 ### FAQ
 #### Strategy Room: Ship Library
+* **The CG viewer just says "Loading..." and Voice buttons don't work!**
+  * Have you played the game since you updated to v23? If not, go play first and refresh the whole thing it if it has been open.
 * **The CG viewer is looping all the images!**
   * I can't believe you're asking this... There are instructions on the Strategy Room itself, and it takes quite a significant amount of screen space for you to miss it.
 * **I am a linux user but I have succesfully changed the  security settings**
