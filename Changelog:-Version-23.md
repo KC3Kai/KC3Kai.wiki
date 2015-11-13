@@ -36,7 +36,7 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * **Where are the default equipment?**
   * It's not there, nothing to show you. [Just visit the wikia](http://kancolle.wikia.com)
 * **Abyssals are not translated?**
-  *You don't say!
+  * You don't say!
 
 #### Strategy Room: Equipment Library
 * **Repair Team has two broken images**
