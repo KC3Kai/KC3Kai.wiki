@@ -2,6 +2,8 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 
 ## 23.0
 
+still being written! in the mean time, please check the FAQ at the bottom!
+
 ### Features and Enhancements
 * ..
 * ..
