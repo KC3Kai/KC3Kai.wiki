@@ -81,3 +81,4 @@
 * '''[[Changelogs]]'''
 ** [[Changelog: Version 21|Version 21]]
 ** [[Changelog: Version 22|Version 22]]
+** [[Changelog: Version 23|Version 23]]
