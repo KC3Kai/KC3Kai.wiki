@@ -1,24 +1,36 @@
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av023).
 
-## 23.0
-
-still being written! in the mean time, please check the FAQ at the bottom!
+## 23.0+23.1
 
 ### Features and Enhancements
-* ..
-* ..
-* ..
+* **Strategy Room: Library Modules**
+  * Data Update Viewer
+  * Ship Library
+  * Equipment Library
+* **[Data Collection](https://github.com/KC3Kai/KC3Kai/issues/1020)**
+  * Submits data to [KC3改 Website](http://kc3.jetri.co/)
+  * Data includes latest master file and untranslated quests
+  * Configurable (default enabled)
+* **[Facebook page on menu](https://github.com/KC3Kai/KC3Kai/issues/971 )**
+  * https://www.facebook.com/kc3kai
+* **[Quest Translations without WebStore release](https://github.com/KC3Kai/KC3Kai/issues/780)**
+  * Checks for new quest translations on every startup of F12 panel
+  * Configurable (default enabled)
 
 ### Bug Fixes
-* ..
-* ..
-* ..
+* [#1017](https://github.com/KC3Kai/KC3Kai/issues/1017) Negative quest reset timer
+* [#1012 ](https://github.com/KC3Kai/KC3Kai/issues/1012) DMM buttons leaking thru in the iframe
+* [#999](https://github.com/KC3Kai/KC3Kai/issues/999) corrections to akashi mod list
+* [#998](https://github.com/KC3Kai/KC3Kai/issues/998) Taiha Alert triggers but no animation on-screen on API play
+* [#995](https://github.com/KC3Kai/KC3Kai/issues/995) disable taiha alert for pvp battle
+
 
 ### Translations
 [See translation commits](https://github.com/KC3Kai/kc3-translations/commits/master)
-* ..
-* ..
-* ..
+* [#1014](https://github.com/KC3Kai/KC3Kai/issues/1014) Quest translation correction
+* [#1013](https://github.com/KC3Kai/KC3Kai/issues/1013) inherit english for untranslated terms
+* [#1008](https://github.com/KC3Kai/KC3Kai/pull/1008) [#1006](https://github.com/KC3Kai/KC3Kai/pull/1006) More translatable terms
+* [#989](https://github.com/KC3Kai/KC3Kai/issues/989) Oct 30 quests
 
 ----
 
