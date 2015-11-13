@@ -47,9 +47,9 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
   * Have you played the game since you updated to v23? If not, go play first and refresh the whole thing it if it has been open.
 * **The CG viewer is looping all the images!**
   * I can't believe you're asking this... There are instructions on the Strategy Room itself, and it takes quite a significant amount of screen space for you to miss it.
-* **I am a linux user but I have succesfully changed the  security settings**
-  * dragonjet: *lol [Crazyteitoku](https://github.com/Crazyteitoku), you're the only one that has this problem*
-  * Crazyteitoku: ლ(ಠ益ಠლ) (ﾉಠ益ಠ)ﾉ彡┻━┻
+* **When I visit the Adobe site, it prompts me to install a flash player but it is already installed!**
+  * One or more extensions you have installed maybe is the cause of this. In one scenario [https://chrome.google.com/webstore/detail/scriptsafe/oiigbmnaadbkfbmpbfijlflahbdbdgdf?hl=en ScriptSafe] can and will block sites from invoking certain calls to your flash player therefore as a result it knows your computer does not have flash installed (even though it is but is blocked by the site). You'll need to allow it for that to happen.
+  * Another scenario is to think of this situation more differently. At times the Developer Console actually shows errors under Console tab which maybe is the cause for things to fail. Again in most cases it usually boils down to extensions.
 * **The hourlies are in the wrong order**
   * We can see that. Kuma with it
 * **I sometimes click hourlies and no sound (she actually has no hourlies)**
