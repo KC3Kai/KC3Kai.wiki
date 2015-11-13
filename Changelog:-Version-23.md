@@ -18,6 +18,8 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * ..
 * ..
 
+----
+
 ### FAQ
 #### Strategy Room: Ship Library
 * **The CG viewer is looping all the images!**
