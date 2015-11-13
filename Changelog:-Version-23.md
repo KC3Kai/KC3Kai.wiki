@@ -23,7 +23,8 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 * **The CG viewer is looping all the images!**
   * I can't believe you're asking this... There are instructions on the Strategy Room itself, and it takes quite a significant amount of screen space for you to miss it.
 * **I am a linux user but I have succesfully changed the  security settings**
-  * lol @[Crazyteitoku](https://github.com/Crazyteitoku), you're the only one that has this problem
+  * dragonjet: *lol [Crazyteitoku](https://github.com/Crazyteitoku), you're the only one that has this problem*
+  * Crazyteitoku: ლ(ಠ益ಠლ) (ﾉಠ益ಠ)ﾉ彡┻━┻
 * **The hourlies are in the wrong order**
   * We can see that. Kuma with it
 * **I sometimes click hourlies and no sound (she actually has no hourlies)**
