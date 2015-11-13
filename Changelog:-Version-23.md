@@ -1,6 +1,13 @@
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av023).
 
-## 23.0+23.1
+## 23.2
+* Fix [#1021](https://github.com/KC3Kai/KC3Kai/issues/1021) Master Data Comparator
+* Fix [#1023](https://github.com/KC3Kai/KC3Kai/issues/1023) Padded Equipment ID for Library > Updates
+* Fix [#1026](https://github.com/KC3Kai/KC3Kai/issues/1026) Ship Library preemptive counter to old data errors
+* Fix [#1025](https://github.com/KC3Kai/KC3Kai/issues/1025) EN was not inherited if quests reloaded from live
+
+----
+## 23.1
 
 ### Features and Enhancements
 * **Strategy Room: Library Modules**
