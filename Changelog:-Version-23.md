@@ -37,7 +37,7 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
   *You don't say!
 
 #### Strategy Room: Equipment Library
-* **Repair Team has two broken image**
+* **Repair Team has two broken images**
   * You don't say!
 * **Will you guys add list of ship types that can equip each item?**
   * Probably
