@@ -44,6 +44,27 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
 
 ----
 
-# v24 FAQ
-### Q
-A
+## v24 FAQ
+### Replay Feature
+* **The replay website does not have any sounds!**
+  * Yes, sounds are not yet implemented at this point in the Beta.
+* **Q**
+  * A
+* **Q**
+  * A
+
+### asd
+* **Q**
+  * A
+* **Q**
+  * A
+* **Q**
+  * A
+
+### asd
+* **Q**
+  * A
+* **Q**
+  * A
+* **Q**
+  * A
