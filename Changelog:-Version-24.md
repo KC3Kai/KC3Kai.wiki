@@ -35,10 +35,12 @@ See [this page for list of issues and pull requests](https://github.com/dragonje
   * Spacing fix by @LostLogia4
   * Removed "check requirements" and replaced with Resupply Status
 * **[Updated Translations](https://github.com/KC3Kai/kc3-translations/commits/master)**
-  * .
-  * .
-  * .
-  * .
+  * `scn` [discussion](https://github.com/KC3Kai/kc3-translations/pull/30)
+  * `th` terms @arialypse 
+  * `it` terms @RanFoxRun
+  * `id` terms @hufuhufu @VRarara
+  * `tcn` [terms](https://github.com/KC3Kai/KC3Kai/issues/1029) @angel84326 terms @kololz
+  * `ru` terms @Agc0de6 
 
 ----
 
