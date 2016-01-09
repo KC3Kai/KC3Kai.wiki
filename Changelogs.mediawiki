@@ -13,6 +13,8 @@
 * [[Changelog: Version 22|Version 22]]
 * [[Changelog: Version 23|Version 23]]
 * [[Changelog: Version 24|Version 24]]
+* [[Changelog: Version 25|Version 25]]
+* [[Changelog: Version 26|Version 26]]
 
 ----
 
