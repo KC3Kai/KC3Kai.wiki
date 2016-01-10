@@ -2,6 +2,15 @@
 
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av024).
 
+
+## 24.4
+* [Fix for the new Combined Fleet Type (Transport) Prediction](https://github.com/KC3Kai/KC3Kai/issues/1045)
+* Updated Fall 2015 Event nodes so they show up as letters by @bamboo3250
+* [Fall 2015 Tab on Event History](https://github.com/KC3Kai/KC3Kai/issues/1050)
+
+## 24.3
+* Quick fix for missing file on webstore builds
+
 ## 24.2
 
 * **[Replay Feature](http://bit.ly/1MU1z7y) by @[fourinone41](https://github.com/fourinone41)**
