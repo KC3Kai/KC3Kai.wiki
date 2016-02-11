@@ -2,6 +2,23 @@
 
 See [this page for list of issues and pull requests](https://github.com/dragonjet/KC3Kai/issues?q=milestone%3Av026).
 
+### 26.2
+* [#1141](https://github.com/KC3Kai/KC3Kai/issues/1141) Support new node type (fixes battle prediction)
+  * [dfd7ac](https://github.com/KC3Kai/KC3Kai/commit/dfd7acd2c78e47f8ac95ee029ca379e39359f4b2)
+  * [1fbb77](https://github.com/KC3Kai/KC3Kai/commit/1fbb7772a03cacf235beb8d70e1cc1b14ae4555c)
+* [#1130](https://github.com/KC3Kai/KC3Kai/issues/1130) Bring back the Fit Window button
+* Updated node names for event maps
+  * [1fbfbf](https://github.com/KC3Kai/KC3Kai/commit/1fbfbf768c02032ecaad15261b8f08682d82a505)
+  * [50f694](https://github.com/KC3Kai/KC3Kai/commit/50f694ec5a5155f4aa4fe4fd1b7d940d2600afe0)
+  * [9df327](https://github.com/KC3Kai/KC3Kai/commit/9df3270ccb50769954ac7b107b28a6e46c4e1ec9)
+* [61e07a](https://github.com/KC3Kai/KC3Kai/commit/61e07a8258b5f35d941be8d7f6a8f87332169b29) [FIX] Changing rank doesn't update the map rank
+* [832f6a](https://github.com/KC3Kai/KC3Kai/commit/832f6a0671bf389d685dc5c319f6a7f18ddd3bd2) Sortie logs jump to current event
+* [f8f98d](https://github.com/KC3Kai/KC3Kai/commit/f8f98db1e727209e165e10ce4fe26a14ab575949) ship library: slot item fix
+* [98ce4a](https://github.com/KC3Kai/KC3Kai/commit/98ce4a7b692025038c45c8b0947f455de1de8a46) Mass icon update: All abyss ships + Oboro Kai + Kasumi Remodels + New Ships
+* [d92a67](https://github.com/KC3Kai/KC3Kai/commit/d92a67f611e401d66b81db62d9d914329dda8a7f) Plain theme base, not finalized
+
+
+### 26.0
 * **Daily Resource Ledger** by @ReiFan49
   * [Suggested by @LostLogia4 in #809](https://github.com/KC3Kai/KC3Kai/issues/809)
   * Records your usage and gains in the Strategy Room
