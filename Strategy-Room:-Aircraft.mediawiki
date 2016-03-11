@@ -1,0 +1,5 @@
+Aircraft page lists all the aircraft you currently have in your fleet, allowing you to see the current rank of each aircraft individually. The rank starts from unranked to blue stripes, then yellow diagonal stripes and double chevron as the maximum rank attainable, though certain planes may start with predetermined ranks.
+
+This page also displays the air power given by your aircraft. When unequipped, it displays the anti-air stats in grey as listed in the plane's stats, regardless of actual rank and air battle capability. When it is equipped, the equipped shipgirl will be displayed at the right and the actual air power given by the aircraft will be displayed in blue color, preceded by a tilde to indicate the approximate value of the air power.
+
+And finally, you can name aircrafts individually, allowing you to identify each aircraft by their name.
