@@ -1,0 +1,3 @@
+Displays the top six kanmusu of from each ship category, with the highest level as the first in the list, regardless if they were heartlocked or not, along with the remaining values of their hard stats from their modernization cap (firepower, torpedo, anti-air, armor and luck).
+
+It also displays the top four equipment from each equipment category, with a single start being predetermined as the main measure of rank (firepower stats for cannons, torpedo stats for torpedo bombers).
