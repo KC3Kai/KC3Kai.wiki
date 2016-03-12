@@ -2,4 +2,4 @@ Aircraft page lists all the aircraft you currently have in your fleet, allowing 
 
 This page also displays the air power given by your aircraft. When unequipped, it displays the anti-air stats in grey as listed in the plane's stats, regardless of actual rank and air battle capability. When it is equipped, the equipped shipgirl will be displayed at the right and the actual air power given by the aircraft will be displayed in blue color, preceded by a tilde to indicate the approximate value of the air power.
 
-And finally, you can name aircrafts individually, allowing you to identify each aircraft by their name.
+And finally, you can '''name each aircraft individually''', allowing you to identify each aircraft by their name.
