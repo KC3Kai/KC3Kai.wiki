@@ -1,3 +1,7 @@
+###[27.3](https://github.com/KC3Kai/KC3Kai/pull/1201)
+* TL repos for new items and quests in the latest update
+* Merging pull requests with "release" tag are uploaded to the webstore
+
 ###27.0
 
 * [Enhanced support for international language](https://github.com/KC3Kai/kc3-translations/pull/42)
