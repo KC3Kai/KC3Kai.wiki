@@ -81,3 +81,4 @@
 * '''[[Changelogs]]'''
 ** [[Changelog: Version 25|Version 25]]
 ** [[Changelog: Version 26|Version 26]]
+** [[Changelog: Version 27|Version 27]]
