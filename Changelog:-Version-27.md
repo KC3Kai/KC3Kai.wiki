@@ -1,12 +1,21 @@
-###27.4
-* Fixed non-functional API page bug
+### [27.5](https://github.com/KC3Kai/KC3Kai/pull/1205)
+* Fix for unable to open KC3 menu / also fixes long time to open menu
+  * Use local donation button image, in case puush is inacessible for players
+* Ability for translators to define localization for K2 -B, -C, Zwei and Drei
+* #1206 API Page Reload Confirmation
+* #1004 Rank Points: Reset 1hr before, End of month midnight cut-off, +ExOp bonus
+* #1207 Manual Rank Point cut-off button
 
-###[27.3](https://github.com/KC3Kai/KC3Kai/pull/1201)
+### [27.4](https://github.com/KC3Kai/KC3Kai/pull/1204)
+* Fix #1202 battle info fix for maps without gauges
+* Refresh page after Forget/Update API Liks
+* Auto-start API Links on DevTools
+
+### [27.3](https://github.com/KC3Kai/KC3Kai/pull/1201)
 * TL repos for new items and quests in the latest update
 * Merging pull requests with "release" tag are uploaded to the webstore
 
-###27.0
-
+### [27.0](https://github.com/KC3Kai/KC3Kai/pull/1197)
 * [Enhanced support for international language](https://github.com/KC3Kai/kc3-translations/pull/42)
 * [Enhanced ledger functionality](https://github.com/KC3Kai/KC3Kai/issues/809)
 * [KC3Kai library now supports Version params, allowing CG prefetching](https://github.com/KC3Kai/KC3Kai/pull/1184)
