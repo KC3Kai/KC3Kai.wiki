@@ -1,3 +1,14 @@
+###[27.6](https://github.com/KC3Kai/KC3Kai/pull/1208)
+* Updated TL pointer
+* Disable KC3 Online
+* Rank pt: /1428
+* Rank pt: Last day of month 22 JST at night via wikiwiki
+* Add current/max exp to profile tab
+* World 6-4 Gauge
+* Further fix for TL ability in ship name suffixes
+* Fix #1210 Recover from localstorage.maps = null
+* Fix #1212 Game Player Scale
+
 ### [27.5](https://github.com/KC3Kai/KC3Kai/pull/1205)
 * Fix for unable to open KC3 menu / also fixes long time to open menu
   * Use local donation button image, in case puush is inacessible for players
