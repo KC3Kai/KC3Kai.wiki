@@ -24,6 +24,7 @@
 
 ### [27.3](https://github.com/KC3Kai/KC3Kai/pull/1201)
 * TL repos for new items and quests in the latest update
+* Hotfix for "Play via API Link", will stage new API features for another time
 * Merging pull requests with "release" tag are uploaded to the webstore
 
 ### [27.0](https://github.com/KC3Kai/KC3Kai/pull/1197)
