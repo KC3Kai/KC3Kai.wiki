@@ -16,15 +16,11 @@
 * [[Changelog: Version 25|Version 25]]
 * [[Changelog: Version 26|Version 26]]
 * [[Changelog: Version 27|Version 27]]
-* Version 28
-  * [28.0](https://github.com/KC3Kai/KC3Kai/pull/1219)
-  * [28.1](https://github.com/KC3Kai/KC3Kai/pull/1225)
-  * [28.2](https://github.com/KC3Kai/KC3Kai/pull/1232)
-  * [28.3](https://github.com/KC3Kai/KC3Kai/pull/1241)
-  * [28.4](https://github.com/KC3Kai/KC3Kai/pull/1256)
+* '''Version 28'''
+** [https://github.com/KC3Kai/KC3Kai/pull/1219 28.0]
+** [https://github.com/KC3Kai/KC3Kai/pull/1225 28.1]
+** [https://github.com/KC3Kai/KC3Kai/pull/1232 28.2]
+** [https://github.com/KC3Kai/KC3Kai/pull/1241 28.3]
+** [https://github.com/KC3Kai/KC3Kai/pull/1256 28.4]
 
-----
-
-If the latest version is not on this list, click on the last item and change the version number on the address. It's most probably made but this page is pretty much forgotten all the time. Your next best bet is the sidebar on the right.
-
-Note that only whole number versions have changelog pages. Minor increments are included in their major version. (e.g. <code>22.0</code>, <code>22.1</code>, and <code>22.2</code> are on the [[Changelog: Version 22|Version 22]] page)
+[https://github.com/KC3Kai/KC3Kai/pulls?q=is%3Apr+label%3Arelease+sort%3Aupdated-desc See all WebStore releases]
