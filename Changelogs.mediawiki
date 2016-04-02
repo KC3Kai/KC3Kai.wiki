@@ -16,6 +16,12 @@
 * [[Changelog: Version 25|Version 25]]
 * [[Changelog: Version 26|Version 26]]
 * [[Changelog: Version 27|Version 27]]
+* Version 28
+  * [28.0](https://github.com/KC3Kai/KC3Kai/pull/1219)
+  * [28.1](https://github.com/KC3Kai/KC3Kai/pull/1225)
+  * [28.2](https://github.com/KC3Kai/KC3Kai/pull/1232)
+  * [28.3](https://github.com/KC3Kai/KC3Kai/pull/1241)
+  * [28.4](https://github.com/KC3Kai/KC3Kai/pull/1256)
 
 ----
 
