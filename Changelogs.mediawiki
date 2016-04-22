@@ -22,5 +22,7 @@
 ** [https://github.com/KC3Kai/KC3Kai/pull/1232 28.2]
 ** [https://github.com/KC3Kai/KC3Kai/pull/1241 28.3]
 ** [https://github.com/KC3Kai/KC3Kai/pull/1256 28.4]
+* '''Version 29'''
+** [https://github.com/KC3Kai/KC3Kai/pull/1282 29.0]
 
 [https://github.com/KC3Kai/KC3Kai/pulls?q=is%3Apr+label%3Arelease+sort%3Aupdated-desc See all WebStore releases]
