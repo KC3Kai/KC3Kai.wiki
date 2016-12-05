@@ -4,7 +4,7 @@
 * <kbd>F7</kbd> Get 20 seconds of keyboard typing time
 * <kbd>F9</kbd> Take Screenshot
 * <kbd>F10</kbd> Clear current overlays
-* :warning: <kbd>Esc</kbd> <kbd>Esc</kbd> <kbd>Esc</kbd> Emergency exit (will close game immediately even with exit confirmation enabled)
+* :warning: <kbd>Esc</kbd> <kbd>Esc</kbd> <kbd>Esc</kbd> Emergency exit
 * :warning: <kbd>Tab</kbd> Hold to show KC3改 Special HUD
 * :warning: <kbd>F6</kbd> Preload the CG of dropped ship
 
