@@ -78,8 +78,3 @@
 * '''Other Topics'''
 ** [[Localization]]
 ** [[How to help out]]
-* '''[[Changelogs]]'''
-** [[Versioning System]]
-** [[Changelog: Version 25|Version 25]]
-** [[Changelog: Version 26|Version 26]]
-** [[Changelog: Version 27|Version 27]]
