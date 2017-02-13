@@ -1,6 +1,12 @@
 # Got white\black screen? Devtools doesn't link to game? Then fear not, you are not the first one and this guide was made for you!
 
 
+## TL;DR
+1. Update your Chrome browser and KC3 extension
+2. Use ONLY **Play on DMM website** from now on
+3. Check your adblock extension
+4. Check chrome://plugins and\or chrome://flags for things that might block Flash
+5. Read all from bellow
 
 ### Little backstory
 Since Chrome version 55 we got tonn of opened issues [like this one](https://github.com/KC3Kai/KC3Kai/issues/1641). Problem was Chrome sided and was caused by Google (thanks Google). Guys from Google decided that it's [time to start killing Flash](https://blog.google/products/chrome/flash-and-chrome/). It's still a long road, but first strike was disabling cross domain requests from flash. That's why play via api link mode got broken. But fear not! Flash doesn't ends on chrome! There are browsers like chromium (yes, chromium is not a chrome) that can work with KC3 extension and still supports flash.
