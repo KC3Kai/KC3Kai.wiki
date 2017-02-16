@@ -18,12 +18,14 @@ For updates, see [[Changelogs]].
 * [[Installation]]
 * [[Updating]] - important, please read
 * [[Removal]]
+
 * [[Troubleshooting]] - in case you encounter errors or is stuck somewhere
 
 ===Gameplay Options===
-* [[Gameplay: Framed API Link|Framed API Link]]
 * [[Gameplay: Direct DMM website|Direct DMM website]]
+* [[Gameplay: Framed API Link|Framed DMM Page]]
 * [[Gameplay: Direct API Link|Direct API Link]]
+* [[Startup-problems]] - about game not started issues for different KC3 gameplay options
 
 ===Features===
 * [[Game Screen]]
