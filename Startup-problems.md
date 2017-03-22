@@ -4,9 +4,11 @@
 ## TL;DR
 1. Update your Chrome browser and KC3 extension
 2. Use ONLY **Play on DMM website** from now on
-3. Check your ad-block extension
+3. Check your ad-block extension. Check if Chrome is blocking js files i.e. your sources tab inside devtools will have yellow warning sign near it
 4. Check `chrome://plugins` and(or) `chrome://flags` for things that might block Flash
-5. Read all from bellow
+5. If possible reinstall Chrome and KC3 Extension
+6. Read all from bellow
+
 
 ### Little backstory
 Since Chrome version 55 we got tons of opened issues [like this one](https://github.com/KC3Kai/KC3Kai/issues/1641). Problem was Chrome sided and was caused by Google (thanks Google). Guys from Google decided that it's [time to start killing Flash](https://blog.google/products/chrome/flash-and-chrome/). It's still a long road, but first strike was replace Flash with HTML5. That's why Play via DMM frame mode got broken. But fear not! Flash doesn't ends on chrome! There are browsers like chromium (yes, chromium is not a chrome) that can work with KC3 extension and still supports flash.
@@ -35,8 +37,7 @@ Are you using **[Play on DMM site](http://imgur.com/qjrPrOH.png)** mode? If not 
 
 
 ## I am on **Play on DMM site** mode but panel doesn't work.
-Just to be sure, consider checking if your ad-block extension is blocking anything. It's not like we want to show you ads but ad-block my disable some JS file that we need. We got [reports](https://github.com/KC3Kai/KC3Kai/issues/1819) about such behavior before. Also it's less likely but your malware protection might block some files too (check quarantine). If it does [let us know](https://github.com/KC3Kai/KC3Kai/issues/new) so we can update this page.
-
+Just to be sure, consider checking if your ad-block extension is blocking anything. It's not like we want to show you ads but ad-block my disable some JS file that we need. We got [reports](https://github.com/KC3Kai/KC3Kai/issues/1819) about such behavior before. Even Chrome itself might block something. In this case you will see yellow warning sign near to Source tab inside devtools. This reports shows that reinstall helped in this case. [1906](https://github.com/KC3Kai/KC3Kai/issues/1906) [1908](https://github.com/KC3Kai/KC3Kai/issues/1908) Also it's less likely but your malware protection might block some files too (check quarantine). If it does [let us know](https://github.com/KC3Kai/KC3Kai/issues/new) so we can update this page.
 
 ## I am on latest browser and extension versions. I am using **Play on DMM site** and it's not an ad-block issue.
 I am sorry to say that i don't know what have caused troubles. Please look if there is an already open issue with similar to yours description [here](https://github.com/KC3Kai/KC3Kai/issues) or in the latest [here](https://github.com/KC3Kai/KC3Kai/issues?q=is%3Aissue+is%3Aclosed). If it's not, open [new one](https://github.com/KC3Kai/KC3Kai/issues/new). Screenshots containing you [console and network](http://imgur.com/Qt0W6FY.png) tab inside DevTools might help us solve your issue faster, but if you see **API token** as part of any url on those, please don't forget to **blur it**. **Nobody besides you should know token**.
