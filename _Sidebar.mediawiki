@@ -71,6 +71,7 @@
 **  [[Settings: Panel|Panel]]
 **  [[Settings: Alerts|Alerts]]
 **  [[Settings: Infoboxes|Infoboxes]]
+**  [[Settings: PushNotifications|Push Notifications]]
 * '''Technical'''
 ** [[Cookies]]
 ** [[Reading your data]]
