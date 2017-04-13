@@ -87,6 +87,7 @@ For updates, see [[Changelogs]].
 ===[[Settings]]===
 * [[Settings: Alert Sounds|Alert Sounds]]
 * [[Settings: Backgrounds|Backgrounds]]
+* [[Settings: PushNotifications|Push Notifications]]
 
 ===Technical===
 * [[Cookies]]
