@@ -7,7 +7,8 @@
 3. Check your ad-block extension. Check if Chrome is blocking js files i.e. your sources tab inside devtools will have yellow warning sign near it
 4. Check `chrome://plugins` and(or) `chrome://flags` for things that might block Flash
 5. If possible reinstall Chrome and KC3 Extension
-6. Read all from bellow
+6. Check if your chrome devtools aren't forcing [mobile mode](https://developers.google.com/web/tools/chrome-devtools/device-mode/)
+7. Read all from bellow
 
 
 ### Little backstory
@@ -28,9 +29,13 @@ Now go to your extensions **chrome://extensions/** page. Check **developers mode
 You should see orange heart in the toolbar now. Extension from store has gold one.
 
 
-## I am on the latest, still no game window or i see some katakana about adobe flash player.
+## I am on the latest, still no game window or i see some katakana about *adobe flash player*.
 Go to flags **chrome://flags** or settings **chrome://settings**. One of this two links should work. Look for sections with Flash (Ctrl+F should help). If option is saying **disable flash** or **replace flash with html5** set it to **disabled**. If it's saying **always run flash** then set it to **enabled**. The exact setting words may vary. It's also a chance that you don't have flash installed e.g. if you switch to other then chrome browser.
 
+## I am on the latest, still no game window or i see some katakana about *PC*.
+If it looks like so:
+![image](http://i.imgur.com/i5wI8wG.png)
+Then it means you have turned device mode on. You can turn it off with this [button](https://developers.google.com/web/tools/chrome-devtools/device-mode/imgs/device-mode-initial-view.png).
 
 ## Nope, still white screen or DevTools (KC3 panel) doesn't react.
 Are you using **[Play on DMM site](http://imgur.com/qjrPrOH.png)** mode? If not you should use it. It already has all customization and should be more natural. Other modes was marked **(old)** for a reason and they **will** stop working because of Chrome updates at some point whether we want it or not. Read [backstory](#little-backstory).
@@ -40,4 +45,4 @@ Are you using **[Play on DMM site](http://imgur.com/qjrPrOH.png)** mode? If not 
 Just to be sure, consider checking if your ad-block extension is blocking anything. It's not like we want to show you ads but ad-block my disable some JS file that we need. We got [reports](https://github.com/KC3Kai/KC3Kai/issues/1819) about such behavior before. Even Chrome itself might block something. In this case you will see yellow warning sign near to Source tab inside devtools (in case of js files) or experience extension looking broken (in case of css). This reports shows that reinstall can help [1906](https://github.com/KC3Kai/KC3Kai/issues/1906) [1908](https://github.com/KC3Kai/KC3Kai/issues/1908). Also it's less likely but your malware protection might block some files too (check quarantine). If it does [let us know](https://github.com/KC3Kai/KC3Kai/issues/new) so we can update this page.
 
 ## I am on latest browser and extension versions. I am using **Play on DMM site** and it's not an ad-block issue.
-I am sorry to say that i don't know what have caused troubles. Please look if there is an already open issue with similar to yours description [here](https://github.com/KC3Kai/KC3Kai/issues) or in the latest [here](https://github.com/KC3Kai/KC3Kai/issues?q=is%3Aissue+is%3Aclosed). If it's not, open [new one](https://github.com/KC3Kai/KC3Kai/issues/new). Screenshots containing you [console and network](http://imgur.com/Qt0W6FY.png) tab inside DevTools might help us solve your issue faster, but if you see **API token** as part of any url on those, please don't forget to **blur it**. **Nobody besides you should know token**.
+I am sorry to say that i don't know what have caused troubles. Try run a game directly through [dmm](http://www.dmm.com/netgame/social/-/gadgets/=/app_id=854854/) without extensions. May be thing that prevents game from loading isn't related to KC3. After that please look if there is an already open issue with similar to yours description [here](https://github.com/KC3Kai/KC3Kai/issues) or in the latest [here](https://github.com/KC3Kai/KC3Kai/issues?q=is%3Aissue+is%3Aclosed). If it's not, open [new one](https://github.com/KC3Kai/KC3Kai/issues/new). Screenshots containing your [console and network](http://imgur.com/Qt0W6FY.png) tab inside DevTools might help us solve your issue faster, but if you see **API token** as part of any url on those, please don't forget to **blur it**. **Nobody besides you should know token**.
