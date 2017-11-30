@@ -5,7 +5,9 @@
 1. Update your Chrome browser and KC3 extension
 2. Use ONLY **Play on DMM website** from now on
 3. Check your ad-block extension. Check if Chrome is blocking js files i.e. your sources tab inside devtools will have yellow warning sign near it
-4. Check `chrome://plugins` and(or) `chrome://flags` for things that might block Flash
+4. 
+  - new chrome. Check `chrome://settings/content/flash` add `http://www.dmm.com:80` to allowed (yeah they still don't use https). Optional open StrategyRoom look for it's url in address bar (e.g. `chrome-extension://amppjea.....icaiflc/`) and add it to allowed too. Used by ships page.  
+  - old chrome. Check `chrome://plugins` and(or) `chrome://flags` for things that might block Flash
 5. If possible reinstall Chrome and KC3 Extension
 6. Check if your chrome devtools aren't forcing [mobile mode](https://developers.google.com/web/tools/chrome-devtools/device-mode/)
 7. Read all from bellow
@@ -22,14 +24,10 @@ Can't post links that are starting from **chrome://** here, so if you see someth
 ## What should be my first step?
 Please do check that you are using latest Chrome **chrome://help/** and [KC3 version](http://imgur.com/qjrPrOH.png). Chrome usually starts autoupdate process whenever you check for it's version. KC3 can be forced to autoupdate on this page **chrome://extensions/**
 
-
-## I **can't** update browser. Is there a way to use old KC3 for me?
-If you can't update browser by some reasons besides you don't know how to do it, there is still a chance for you. It's called developer mode. Download and extract packaged version from [this page](https://github.com/KC3Kai/KC3Kai/releases). Or more steps: First go to [this page](https://github.com/KC3Kai/KC3Kai). [Click on branch and then on tags] (http://imgur.com/5Dr4YMC.png). Now select previous version that was working for you and click green **Clone or download** on the right. Select download as zip in popup. Extract this zip to some folder (e.g. D:\KC3Kai). Go to this [page](https://github.com/KC3Kai/kc3-translations) and download zip from it too. Last one should be placed inside unzipped folder of first one (e.g D:\KC3Kai\src\data\lang).
-Now go to your extensions **chrome://extensions/** page. Check **developers mode**. Click on load unpacked extension and select `src` folder from first zip (e.g. D:\KC3Kai\src).
-You should see orange heart in the toolbar now. Extension from store has gold one.
-
-
 ## I am on the latest, still no game window or i see some katakana about *adobe flash player*.
+**New Chrome**:  
+Check `chrome://settings/content/flash` add `http://www.dmm.com:80` to allowed. (yeah they still don't use https). Then open your Strategy Room. Look for SR url in address bar (e.g. chrome-extension://amppjeamdmkhjfajcpbndacngicaiflc/) and add it to allowed in settings.  
+**Old Chrome**:  
 Go to flags **chrome://flags** or settings **chrome://settings**. One of this two links should work. Look for sections with Flash (Ctrl+F should help). If option is saying **disable flash** or **replace flash with html5** set it to **disabled**. If it's saying **always run flash** then set it to **enabled**. The exact setting words may vary. It's also a chance that you don't have flash installed e.g. if you switch to other then chrome browser.
 
 ## I am on the latest, still no game window or i see some katakana about *PC*.
