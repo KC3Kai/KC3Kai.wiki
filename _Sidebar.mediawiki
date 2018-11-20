@@ -72,6 +72,7 @@
 **  [[Settings: Alerts|Alerts]]
 **  [[Settings: Infoboxes|Infoboxes]]
 **  [[Settings: PushNotifications|Push Notifications]]
+**  [[Settings: Database Submissions|Database Submissions]]
 * '''Technical'''
 ** [[Cookies]]
 ** [[Reading your data]]
