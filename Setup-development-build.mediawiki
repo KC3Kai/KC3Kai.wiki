@@ -40,6 +40,10 @@ If you do not have knowledge with git, but still want the bleeding edge of KC3æ”
 * The gold heart icon will appear on your Chrome, and you can start testing
 
 ==FAQ==
+====I get an error about fatal error when loading ships TL data, how do I fix it?====
+If you freshly installed your dev build, you will need to get the translation repo. If you have installed via zip, [https://github.com/KC3Kai/kc3-translations/archive/master.zip Download the translation repo] and extract it in \KC3Kai\src\data\lang\ 
+If you installed via git cloning, just run git submodule update --init
+
 ====What are the differences between WebStore, Zip, and GitHub versions?====
 '''WebStore''' releases are usually stable builds, and is the one recommended for normal players.
 
