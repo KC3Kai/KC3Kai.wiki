@@ -80,3 +80,4 @@
 * '''Other Topics'''
 ** [[Localization]]
 ** [[How to help out]]
+** [[Privacy Policy]]
