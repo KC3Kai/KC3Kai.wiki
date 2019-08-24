@@ -18,7 +18,7 @@ The extension has certain features that lets you download images that have your 
 
 
 ## Game Data Collection
-The KC3 extension has a feature that allows users to opt-in to submitting their in-game results to TsunDB, PoiDB, or OpenDB. The services keeps records to it can display collective analysis of the information sent in by all users. The users themselves benefit from these information.
+The KC3 extension has a feature that allows users to opt-in to submitting their in-game results to TsunDB, PoiDB, or OpenDB. The services keep records to it can display collective analysis of the information sent in by all users. The users themselves benefit from these information.
 
 The feature is by opt-in, which means users will have to take action, before the data can be transmitted to the external servers. The module needs to be enabled in a checkbox in the extension's Settings page.
 
