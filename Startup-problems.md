@@ -2,6 +2,7 @@
 
 
 ## TL;DR
+0. **SPECIAL: Use a JP hosted proxy/VPN to bypass the limitation of foreign region access.** Alternatively, try this extension: https://github.com/kcwiki/chrome-extension-dmm OR this tool: https://github.com/Tibowl/KCCacheProxy
 1. Update your Chrome browser and KC3 extension
 2. Use ONLY **Play on DMM website** from now on
 3. Check your ad-block extension. Check if Chrome is blocking js files i.e. your sources tab inside devtools will have yellow warning sign near it
