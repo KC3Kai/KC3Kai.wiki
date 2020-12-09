@@ -20,8 +20,8 @@
 * <kbd>W</kbd> Switch to Battle info tab
 * <kbd>E</kbd> Switch to Quest list tab
 * <kbd>R</kbd> Switch to Expedition planner tab
-* Holding <kbd>Ctrl</kbd> then hover on ship to view tool-tip, force to show day Anti-sub power if possible
-* Holding <kbd>Alt</kbd> or <kbd>Meta</kbd> then hover on ship to view tool-tip, force to show day Shelling power if possible
+* Holding <kbd>Ctrl</kbd> or <kbd>Meta</kbd> then hover on ship to view tool-tip, force to show day Anti-sub power if possible
+* Holding <kbd>Alt</kbd> then hover on ship to view tool-tip, force to show day Shelling power if possible
 * Holding <kbd>Alt</kbd> then open battle logs/simulator in a smaller popup window instead of a new tab
 
 ## Chrome Built-in
