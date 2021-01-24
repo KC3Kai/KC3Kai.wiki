@@ -2,19 +2,25 @@
 
 
 ## TL;DR
-0. **SPECIAL: Use a JP hosted proxy/VPN to bypass the limitation of foreign region access.** Alternatively, try this extension: https://github.com/kcwiki/chrome-extension-dmm OR this tool: https://github.com/Tibowl/KCCacheProxy
 1. Update your Chrome browser and KC3 extension
 2. Use ONLY **Play on DMM website** from now on
-3. Check your ad-block extension. Check if Chrome is blocking js files i.e. your sources tab inside devtools will have yellow warning sign near it
-4. 
-  - new chrome. Check `chrome://settings/content/flash` add `http://www.dmm.com:80` to allowed (yeah they still don't use https). Optional open StrategyRoom look for it's url in address bar (e.g. `chrome-extension://amppjea.....icaiflc/`) and add it to allowed too. Used by ships page.  
-  - old chrome. Check `chrome://plugins` and(or) `chrome://flags` for things that might block Flash
-5. If possible reinstall Chrome and KC3 Extension
-6. Check if your chrome devtools aren't forcing [mobile mode](https://developers.google.com/web/tools/chrome-devtools/device-mode/)
-7. Read all from bellow
+3. Ensure you have used a method to bypass the regional blocks if accessing the game from non-Japanese IP address
+4. Check your ad-block extension. Check if Chrome is blocking important JS files i.e. your `Console` tab inside devtools will have messages with `net::ERR_BLOCKED_BY_CLIENT` in red, allow DMM site in your extension settings.
+5. Check your script-block extension. Allow the JS from DMM domain and its sub-frames.
+6. If possible reinstall Chrome and KC3 Extension
+7. Check if your chrome devtools aren't forcing [mobile mode](https://developers.google.com/web/tools/chrome-devtools/device-mode/)
+8. Read all from bellow
 
+### Bypassing regional blocks
+Since February 26, 2020, KanColle login (or gadget) server is blocking all non-Japanese IP addresses directly. Additionally with `General DMM Cookie-based Block`, to connect and load the game, you have to enable at least one method to bypass these restrictions. There are several options:
+ * Using a Japanese hosted proxy or VPN (actually using a Japanese IP).
+   * To register new DMM account and join a game server for the first time, this is the only available method for now.
+ * Enabling `Force Cookie Hack` and `Gadget Block Bypass` options in KC3 settings page.
+ * Using alternative tools, such as https://github.com/kcwiki/chrome-extension-dmm or https://github.com/Tibowl/KCCacheProxy
 
-### Little backstory
+More details about connection can be found on external [wiki](https://en.kancollewiki.net/Tutorial:_Connection) [pages](https://kancolle.fandom.com/wiki/Tutorial:_Connection).
+
+### Little backstory about Flash version
 Since Chrome version 55 we got tons of opened issues [like this one](https://github.com/KC3Kai/KC3Kai/issues/1641). Problem was Chrome sided and was caused by Google (thanks Google). Guys from Google decided that it's [time to start killing Flash](https://blog.google/products/chrome/flash-and-chrome/). It's still a long road, but first strike was replace Flash with HTML5. That's why Play via DMM frame mode got broken. But fear not! Flash doesn't ends on chrome! There are browsers like chromium (yes, chromium is not a chrome) that can work with KC3 extension and still supports flash.
 
 And another group of guys from Google wanna introduce us a new security feature called [OOPIFs](http://www.chromium.org/developers/design-documents/oop-iframes) which isolate cross-domain iframe into another Chrome process to prevent privacy data being stolen. That's why Play via API link mode is blocked by Chrome. Because this feature is strict to extensions and unstable, Google guys have tried to enable it secretly and test using a long time, until recently they finally decide to enable it for most of Chrome stable channel users. That's why API link mode still works sometimes or for someone. KC3 has not found any easy workaround for this yet, recommend try other mode instead, see [this thread](https://github.com/KC3Kai/KC3Kai/issues/1755). As there is no GUI to disable this feature yet, to make API link mode working again, follow official guide at [this page](https://groups.google.com/a/chromium.org/forum/#!topic/site-isolation-dev/UKSYoabCcOs).
