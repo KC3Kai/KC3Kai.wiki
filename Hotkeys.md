@@ -23,6 +23,7 @@
 * Holding <kbd>Ctrl</kbd> or <kbd>Meta</kbd> then hover on ship to view tool-tip, force to show day Anti-sub power if possible
 * Holding <kbd>Alt</kbd> then hover on ship to view tool-tip, force to show day Shelling power if possible
 * Holding <kbd>Alt</kbd> then open battle logs/simulator in a smaller popup window instead of a new tab
+* Holding <kbd>Alt</kbd> then switch to Fleet #1 ~ #4 view, also change the setting fleet of pre-sortie checks on equipment & tags
 
 ## Chrome Built-in
 These are hotkeys in Chrome that might be useful while playing
