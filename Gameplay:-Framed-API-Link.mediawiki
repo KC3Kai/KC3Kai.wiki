@@ -1,3 +1,11 @@
+'''CAUTION'''
+
+Since October 2020, the game has been changed to save cookies of in-game settings into DMM domain from sub frame with different domain name (IP address of KC servers), to migrate the violation of cookies ''SameSite security policy'' for Chromium-based browsers. However, since '''Framed API Link''' mode introduces the non-DMM domain to browser's top domain field, the game is still not able to save/load cookies thank to operations blocked by browser. To migrate this issue, you have to disable all the related flags via <code>chrome://flags</code> page. The possible flags are:
+* <code>chrome://flags/#same-site-by-default-cookies</code>
+* <code>chrome://flags/#enable-removing-all-third-party-cookies</code>
+* <code>chrome://flags/#cookies-without-same-site-must-be-secure</code>
+
+
 '''Framed API Link''' is an option on how you can play KanColle with KC3改. This utilizes the speed and convenience of [http://kancolle.wikia.com/wiki/Tutorial:_Proxy_Connection#API_Links API Links] against direct DMM or VPN. Read more about it on the linked wikia article.
 
 By using '''Framed API Link''', you also utilize [[Game Screen|KC3改's Game Screen]]. Within it, you will be able to:
