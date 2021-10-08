@@ -90,6 +90,7 @@ For updates, see [[Changelogs]].
 * [[Settings: PushNotifications|Push Notifications]]
 
 ===Technical===
+* [[Hotkeys]]
 * [[Cookies]]
 * [[Reading your data]]
 * [[Chrome permissions]]
