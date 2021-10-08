@@ -74,6 +74,7 @@
 **  [[Settings: PushNotifications|Push Notifications]]
 **  [[Settings: Database Submissions|Database Submissions]]
 * '''Technical'''
+** [[Hotkeys]]
 ** [[Cookies]]
 ** [[Reading your data]]
 ** [[Chrome permissions]]
