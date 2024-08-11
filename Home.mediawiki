@@ -16,7 +16,7 @@ For updates, see [[Changelogs]].
 
 ===Setup===
 * [[Installation]]
-* [[Updating]] - important, please read
+* [[Updating]] / [[Migrating-from-Webstore]] - important, please read
 * [[Removal]]
 
 * [[Troubleshooting]] - in case you encounter errors or is stuck somewhere
