@@ -4,7 +4,7 @@
 ## TL;DR
 1. Update your Chrome browser and KC3 extension
 2. Use ONLY **Play on DMM website** from now on
-3. Ensure you have used a method to bypass the regional blocks if accessing the game from non-Japanese IP address
+3. Ensure you have used a method to bypass the DMM regional blocks if accessing the game from non-Japanese IP address
 4. Check your ad-block extension. Check if Chrome is blocking important JS files i.e. your `Console` tab inside devtools will have messages with `net::ERR_BLOCKED_BY_CLIENT` in red, allow DMM site in your extension settings.
 5. Check your script-block extension. Allow the JS from DMM domain and its sub-frames.
 6. If possible reinstall Chrome and KC3 Extension
@@ -12,6 +12,9 @@
 8. Read all from bellow
 
 ### Bypassing regional blocks
+Since December 2024, KanColle login (or gadget) server blocks have gone along with the migration of login and game servers.
+No gadget bypassing needed any more for most players. But general DMM cookie-based regional blocks still exist.
+
 Since February 26, 2020, KanColle login (or gadget) server is blocking all non-Japanese IP addresses directly. Additionally with `General DMM Cookie-based Block`, to connect and load the game, you have to enable at least one method to bypass these restrictions. There are several options:
  * Using a Japanese hosted proxy or VPN (actually using a Japanese IP).
    * To register new DMM account and join a game server for the first time, this is the only available method for now.
