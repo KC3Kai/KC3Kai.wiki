@@ -1,6 +1,6 @@
 KC3改 may stop working in Chrome, become unable to receive webstore updates and/or become removed from the webstore in the near future, due to changes in [Chrome's extension policy](https://blog.chromium.org/2024/05/manifest-v2-phase-out-begins.html). Updates will be posted here in the case that webstore publishing becomes no longer possible.
 
-KC3改 is still usable in Chrome as of version 131 (2024-12-10), but Chrome may start automatically turning off manifest V2 extensions with the message <code>These extensions are no longer supported. Chrome recommends that you remove them.</code>, currently they may be manually turned back on with the grey sliders in <code>Manage extensions</code>. **It is strongly recommended to make Data Backups in Strategy Room regularly at this time, as it is unknown when KC3改 may become permanently turned off.**
+KC3改 is still usable in Chrome as of version 131 (2024-12-20), but Chrome may start automatically turning off manifest V2 extensions with the message <code>These extensions are no longer supported. Chrome recommends that you remove them.</code>, currently they may be manually turned back on with the grey sliders in <code>Manage extensions</code>. **It is strongly recommended to make Data Backups in Strategy Room regularly at this time, as it is unknown when KC3改 may become permanently turned off.**
 
 [damecon-browser](https://github.com/planetarian/damecon-browser/releases), a standalone KC3改 browser, is under development (alpha build available).
 
