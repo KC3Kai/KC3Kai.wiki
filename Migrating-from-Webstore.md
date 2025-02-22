@@ -18,7 +18,7 @@ Recommended for users who wish to keep all features of webstore KC3改 until dam
 
 ### Automatic Setup (Windows only)
 * Install [Python](https://www.python.org/downloads/) if it is not already installed.
-* Download [chromium-standalone-updater](https://github.com/KC3Kai/KC3Kai/releases/download/35.6.34/chromium-standalone-updater-win64.zip). The updater will download Chromium version 121 and the latest KC3改 release, which is ~450MB of files, so make sure it is in a location with enough disk space, then run `start-chrome-win`.
+* Download [chromium-standalone-updater](https://github.com/KC3Kai/KC3Kai/releases/download/35.6.34/chromium-standalone-updater-win64.zip). The updater will download Chromium version 121 and the latest KC3改 release, which is ~450MB of files, so make sure it is in a location with enough disk space, then run `start-chrome-win` (do not run `chrome.exe` directly).
   * Alternatively, can download [chromium-standalone-updater with Chromium 121 already included](https://github.com/KC3Kai/KC3Kai/releases/download/35.6.34/chromium-standalone-updater-chromium-included-win64.zip) (126MB zip).
 * On subsequent runs of `start-chrome-win`, it will check for KC3改 updates and automatically download them if available.
 
