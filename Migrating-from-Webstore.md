@@ -12,9 +12,15 @@ Recommended for most users. Note however that the current version is still alpha
 ## Option 2: Old Chromium
 Install KC3改 in an old version of Chromium which still supports V2 extensions.
 
-Recommended for users who wish to keep all features of webstore KC3改 until damecon-browser catches up in development, and do not mind updating KC3改 manually.
+Recommended for users who wish to keep all features of webstore KC3改 until damecon-browser catches up in development, and do not mind either installing Python or updating KC3改 manually.
 
 **Note: For security reasons, not recommended to use old versions of Chromium for anything other than playing KanColle.**
+
+### Automatic Setup (Windows only)
+* Install [Python](https://www.python.org/downloads/) if it is not already installed.
+* Download [chromium-standalone-updater](https://github.com/KC3Kai/KC3Kai/releases/download/35.6.34/chromium-standalone-updater-win64.zip). The updater will download Chromium version 121 and the latest KC3改 release, which is ~450MB of files, so make sure it is in a location with enough disk space, then run `start-chromium`.
+  * Alternatively, can download [chromium-standalone-updater with Chromium 121 already included](https://github.com/KC3Kai/KC3Kai/releases/download/35.6.34/chromium-standalone-updater-chromium-included-win64.zip) (126MB zip).
+* On subsequent runs of `start-chromium`, it will check for KC3改 updates and automatically download them if available.
 
 ### Manual Setup
 * Download a version of Chromium which supports V2 extensions (versions before 124 recommended): [Official Site/Instructions](https://www.chromium.org/getting-involved/download-chromium/#downloading-old-builds-of-chrome-chromium), [Unofficial Listing](https://vikyd.github.io/download-chromium-history-version/#/)
