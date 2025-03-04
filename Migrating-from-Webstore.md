@@ -5,9 +5,13 @@ KC3改 is still usable in Chrome as of version 131 (2024-12-20), but Chrome may 
 There are reports that as of Chrome version 133 (2025-02), manifest V2 extensions have started being permanently disabled with no way to turn them back on. In this case, a replacement for webstore KC3改 is required:
 
 ## Option 1: damecon-browser
-[damecon-browser](https://github.com/planetarian/damecon-browser/releases), a standalone KC3改 browser, is under development, and an alpha build is available for use. Please see [instructions on its front page](https://github.com/planetarian/damecon-browser#-damecon-browser).
+damecon-browser, a standalone KC3改 browser, is under development, and an alpha build is available for use.
 
-Recommended for most users. Note however that the current version is still alpha: core features work, but some side panel and Strategy Room features (such as screenshots and Showcase export) may not work and some browser QOL features may be missing.
+[Download here](https://github.com/planetarian/damecon-browser/releases) (`damecon-browser-0.x.x-win.zip` under Assets)
+
+Please see [instructions on its front page](https://github.com/planetarian/damecon-browser#-damecon-browser).
+
+Recommended for most users. Note however that the current version is still alpha: core features work, but some side panel and Strategy Room features (such as screenshots and Showcase export) may not work and some browser QOL features may be missing. ([currently known missing features](https://github.com/planetarian/damecon-browser/issues/3))
 
 ## Option 2: Old Chromium
 Install KC3改 in an old version of Chromium which still supports V2 extensions.
