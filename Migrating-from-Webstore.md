@@ -1,8 +1,12 @@
-KC3改 may stop working in Chrome, become unable to receive webstore updates and/or become removed from the webstore in the near future, due to changes in [Chrome's extension policy](https://blog.chromium.org/2024/05/manifest-v2-phase-out-begins.html). Updates will be posted here in the case that webstore publishing becomes no longer possible.
+As part of Google's [manifest V2 phase-out](https://blog.chromium.org/2024/05/manifest-v2-phase-out-begins.html), Google has begun to disable manifest V2 extensions permanently with Chrome v133, which has started being rolled out at the end of February 2025.
 
-KC3改 is still usable in Chrome as of version 131 (2024-12-20), but Chrome may start automatically turning off manifest V2 extensions with the message <code>These extensions are no longer supported. Chrome recommends that you remove them.</code>, currently they may be manually turned back on with the grey sliders in <code>Manage extensions</code>. **It is strongly recommended to make Data Backups in Strategy Room regularly at this time, as it is unknown when KC3改 may become permanently turned off.**
+#### What does this mean?
+KC3改 will no longer work on **mainline Chrome** going forward. Furthermore, pushing updates to KC3改 via the webstore will also no longer be possible, and the ability to install KC3改 from the webstore has already been removed in v133.
 
-There are reports that as of Chrome version 133 (2025-02), manifest V2 extensions have started being permanently disabled with no way to turn them back on. In this case, a replacement for webstore KC3改 is required:
+#### What will happen to KC3改?
+KC3改 will continue being developed and maintained as usual. However, in order to continue using KC3改, you must switch to an alternate method listed below.
+
+**Once KC3改 becomes permanently disabled, you will no longer be able to make a Data Backup from Strategy Room. Please do so ASAP before your browser updates if you intend to transfer your data.** If you already missed it, see [Option 3](#option-3-edit-registry-flag-temporary-solution) for a way to recover it.
 
 ## Option 1: damecon-browser
 damecon-browser, a standalone KC3改 browser, is under development, and an alpha build is available for use.
@@ -22,8 +26,8 @@ Recommended for users who wish to keep all features of webstore KC3改 until dam
 
 ### Automatic Installation + Update (Windows only)
 * Install [Python](https://www.python.org/downloads/) if it is not already installed.
-* Download [chromium-standalone-updater](https://github.com/KC3Kai/KC3Kai/releases/download/35.6.34/kc3kai-chromium-standalone-updater-win64.zip). The updater will download Chromium version 121 and the latest KC3改 release, which is ~450MB of files, so make sure it is in a location with enough disk space, then run `start-chrome-win` (do not run `chrome.exe` directly).
-  * Alternatively, can download [chromium-standalone-updater with Chromium 121 already included](https://github.com/KC3Kai/KC3Kai/releases/download/35.6.34/kc3kai-chromium-standalone-updater-chromium-included-win64.zip) (126MB zip), if the above link has trouble downloading Chromium by itself.
+* Download [chromium-standalone-updater](https://github.com/KC3Kai/KC3Kai/releases/download/35.6.34/kc3kai-chromium-standalone-updater-win64.zip). The updater will download Chromium version 123 and the latest KC3改 release, which is ~450MB of files, so make sure it is in a location with enough disk space, then run `start-chrome-win` (do not run `chrome.exe` directly).
+  * Alternatively, can download [chromium-standalone-updater with Chromium 123 already included](https://github.com/KC3Kai/KC3Kai/releases/download/35.6.34/kc3kai-chromium-standalone-updater-chromium-included-win64.zip) (126MB zip), if the above link has trouble downloading Chromium by itself.
 * On subsequent runs of `start-chrome-win`, it will check for KC3改 updates and automatically download them if available.
 
 ### Manual Setup
@@ -32,7 +36,8 @@ Recommended for users who wish to keep all features of webstore KC3改 until dam
 * Note: Unlike with webstore or damecon-browser or the above Automatic Installation, **KC3改 updates are not automatic, and must be done manually** by downloading the new zip release and overwriting the loaded files, or git pulling.
 
 ## Option 3: Edit registry flag (temporary solution)
-[Edit registry flag](https://www.reddit.com/r/chrome/comments/1d799pa/tutorial_on_how_to_enable_manifest_v2_extensions/) to extend V2 support in Chrome temporarily until around June 2025.
+[Edit registry flag](https://www.reddit.com/r/chrome/comments/1d799pa/tutorial_on_how_to_enable_manifest_v2_extensions/) to extend V2 support in mainline Chrome temporarily until around June 2025.
+
+Recommended only if you did not make a Data Backup before your webstore KC3改 became permanently disabled and wish to recover it, consider this method your last chance to make one.
 
 **Note that improperly editing the registry may cause system instability, please do so at your own risk.**
-
