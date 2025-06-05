@@ -9,9 +9,9 @@ KC3改 will continue being developed and maintained as usual. However, in order 
 **Once KC3改 becomes permanently disabled, you will no longer be able to make a Data Backup from Strategy Room. Please do so ASAP before your browser updates if you intend to transfer your data.** If you already missed it, see [Option 3](#option-3-edit-registry-flag-temporary-solution) for a way to recover it.
 
 ## Option 1: damecon-browser
-damecon-browser, a standalone KC3改 browser, is under development, and an alpha build is available for use.
+damecon-browser, a standalone KC3改 browser, is under development, and a beta build is available for use.
 
-[Download here](https://github.com/planetarian/damecon-browser/releases) (Expand the Assets section, select `damecon-browser-*.*.*-win.zip`)
+[Download here](https://github.com/planetarian/damecon-browser/releases) (Expand the Assets section, select `damecon-browser-*.Setup.exe`)
 
 Please see [instructions on its front page](https://github.com/planetarian/damecon-browser#-damecon-browser).
 
