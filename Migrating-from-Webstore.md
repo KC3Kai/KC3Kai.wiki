@@ -15,7 +15,7 @@ damecon-browser, a standalone KC3改 browser, is under development, and a beta b
 
 Please see [instructions on its front page](https://github.com/planetarian/damecon-browser#-damecon-browser).
 
-Recommended for most users. Note however that the current version is still alpha: core features work (including KCCP support and Data Backup restoring), but some side panel and Strategy Room features (such as screenshots and Showcase export) may not work and some browser QOL features may be missing. ([currently known missing features](https://github.com/planetarian/damecon-browser/issues/3))
+Recommended for most users. Note however that the current version is still alpha: core features work (including KCCP support and Data Backup restoring), but some side panel and Strategy Room features (such as screen fit) may not work and some browser QOL features may be missing. ([currently known missing features](https://github.com/planetarian/damecon-browser/issues/3))
 
 ## Option 2: Old Chromium
 Install KC3改 in an old version of Chromium which still supports V2 extensions, and use that old version for nothing but playing KanColle.
