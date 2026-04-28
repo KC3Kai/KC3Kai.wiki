@@ -38,6 +38,8 @@ Recommended for users who wish to keep all features of webstore KC3改 until dam
 ## Option 3: Edit registry flag (temporary solution)
 [Edit registry flag](https://www.reddit.com/r/chrome/comments/1d799pa/tutorial_on_how_to_enable_manifest_v2_extensions/) to extend V2 support in mainline Chrome temporarily until around June 2025.
 
+Or add following command line arguments to Chrome startup shortcuts: [`--disable-features=ExtensionManifestV2Unsupported,ExtensionManifestV2Disabled`](https://blog.halpas.com/archives/18758).
+
 Recommended only if you did not make a Data Backup before your webstore KC3改 became permanently disabled and wish to recover it, consider this method your last chance to make one.
 
 **Note that improperly editing the registry may cause system instability, please do so at your own risk.**
