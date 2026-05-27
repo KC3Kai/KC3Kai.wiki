@@ -88,6 +88,7 @@ For updates, see [[Changelogs]].
 * [[Settings: Alert Sounds|Alert Sounds]]
 * [[Settings: Backgrounds|Backgrounds]]
 * [[Settings: PushNotifications|Push Notifications]]
+* [[Settings: Panel]]
 
 ===Technical===
 * [[Hotkeys]]
