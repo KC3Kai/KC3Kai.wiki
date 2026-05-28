@@ -61,3 +61,7 @@ The panel consists of several "modules" that cannot be separated within this gui
 All modules have a spacing of 5 pixels. You can increase or decrease it using the CSS of  
 `.module {margin: 5px;}` (replace 5 by your desired value)  
 Be aware that if the value is too low, the boxes will be basically touching if not even overlapping; if it's too large, it will leave less space for the boxes' contents. In my opinion, value of 5 - 10 pixels is usually optimal, though if your panel is very big, you can use more.
+
+##### Modules having a spacing of 15px
+<img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/70d79ff8-2d1b-4909-8d0c-e3b932a2935c" />
+
