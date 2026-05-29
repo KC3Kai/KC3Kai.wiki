@@ -6,7 +6,7 @@ The theme itself is designed to be heavily responsive (changing according to the
 <img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/7b4067e4-6335-4317-b2cf-57ededbd435c" />
 
 ## Basic panel settings
-You can change the whole panel in several ways. The most basic thing is changing the background colour and image. If you dislike the purple colour and / or Fubuki image, you can simply use `#ddeeff` instead of `#def` in Settings => Panel => Background color and you will revert to the usual blue colour without background image
+You can change the whole panel in several ways. The most basic thing is changing the background colour and image in panel settings which work just like for the other themes. If you dislike the purple colour and / or Fubuki image, you can simply use `#ddeeff` instead of `#def` in Settings => Panel => Background color and you will revert to the usual blue colour without background image
 
 ### Maximum width
 You can limit the width of the content by using CSS (replace 800 with your desired maximum width)  
