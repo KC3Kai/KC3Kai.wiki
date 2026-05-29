@@ -91,7 +91,7 @@ By default, the theme is using the following breakpoints:
 - 961 pixels or more => 3 columns
 
 The last two options are identical at the moment, but can be used for further customization.  
-The breakpoints can be edited to different values (as can be seen further in the guide), but remember that if you shift some value, it needs to have its neighbour shifted too, to prevent creating empty or overlapping ranges, which would likely break the styles within those ranges. This can be a bit tricky, so either know what you are doing or expect some trial and error here.
+The breakpoints can be edited to different values (as you can see them further in the guide in `@container` directive), but remember that if you shift some value, it needs to have its neighbour shifted too, to prevent creating empty or overlapping ranges, which would likely break the styles within those ranges. This can be a bit tricky, so either know what you are doing or expect some trial and error here.
 
 ### Single column order
 If you use single column layout (539 pixels or less), the only customization here is reordering the blocks within the column. Copypaste the following CSS - which comes in the original order - and change the values to the order the modules should show in. If the `order` is left out, it comes before the ordered blocks, so I recommend using all of 1 - 7 numbers as you wish them to be ordered.
