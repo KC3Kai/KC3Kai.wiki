@@ -69,3 +69,26 @@ Be aware that if the value is too low, the boxes will be basically touching, if 
 ##### Modules having a spacing of 15px
 <img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/70d79ff8-2d1b-4909-8d0c-e3b932a2935c" />
 
+### A note on breakpoints
+By default, the theme is using the following breakpoints:
+- 0 - 539 pixels => 1 column
+- 540 - 800 pixels => 2 columns
+- 801 - 960 pixels => 3 columns
+- 961 pixels or more => 3 columns
+
+The last two options are identical at the moment, but can be used for further customization.  
+The breakpoints can be edited to different values (as can be seen further in the guide), but remember that if you shift some value, it needs to have its neighbour shifted too, to prevent creating empty or overlapping ranges, which would likely break the styles within those ranges. This can be a bit tricky, so either know what you are doing or expect some trial and error here.
+
+### Single column order
+If you use single column layout (539 pixels or less), the only customization here is reordering the blocks within the column. Copypaste the following CSS - which comes in the original order - and change the values to the order the modules should show in. If the `order` is left out, it comes before the ordered blocks, so I recommend using all of 1 - 7 numbers as you wish them to be ordered.
+```
+@container wrapper (width < 540px) {
+  .module.admiral {order: 1;}
+  .module.activity {order: 2;}
+  .module.controls {order: 3;}
+  .module.summary {order: 4;}
+  .module.fleet {order: 5;}
+  .module.status {order: 6;}
+  .module.quests {order: 7;}
+}
+```
