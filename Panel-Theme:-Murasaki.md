@@ -1,6 +1,6 @@
 # KC3Kai theme Murasaki
 Hello and welcome to the CSS guide of Murasaki KC3Kai theme.  
-The theme itself is designed to be heavily responsive (changing according to the size of the screen), but there are few things that you can do with the them to customize it further. Let's go through them one by one.
+The theme itself is designed to be heavily responsive (changing according to the size of the screen), but there are few things that you can do with the theme to customize it further. Let's go through them one by one.
 
 ##### An example of a detached Murasaki window (examples will use smaller size to keep the guide legible)
 <img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/7b4067e4-6335-4317-b2cf-57ededbd435c" />
