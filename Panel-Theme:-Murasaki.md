@@ -38,7 +38,7 @@ which will make your panel centered.
 <img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/ed9041eb-4d0b-43dd-8381-4dfe095e9742" />
 
 ### Minimum height
-You might wish for your window to not jump when its content changes all the time. For that I recommend using the CSS of (replace 800 by your desired minimum height)  
+You might wish for your window to not jump all the time when its content changes. For that I recommend using the CSS of (replace 800 by your desired minimum height)  
 ```
 .width-wrapper .wrapper {min-height: 800px;}
 ```  
