@@ -162,6 +162,7 @@ This is the default CSS that you can copy and alter:
 }
 ```
 
+- if you don't define the area of some module, it will use its initial area from the theme's CSS, so it's usually better to define all of them (unless you, say, only switch two simple small modules, or so)
 - working with grid can be difficult at times - the areas can overlap, the widths can behave wonky at times, and so on. Don't feel discouraged if it doesn't work right away, there's usually a solution that will make it work so that it does what you want (or you can visit us at discord for some guidance!)
 
 ### Triple column order
