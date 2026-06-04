@@ -106,3 +106,133 @@ If you use single column layout (539 pixels or less), the only customization her
   .module.quests {order: 7;}
 }
 ```
+
+### Double column order
+Two column layout (540 to 800 pixels) is a bit trickier to work with, as you need to put the modules within a grid. The default grid that is used has two columns and five rows and its areas are named for convenience:
+
+| admiral | controls |
+| --- | --- |
+| **admiral** | **summary** |
+| **activity** | **fleet** |
+| **quests** | **fleet** |
+| **quests** | **status** |
+
+This is the default CSS that you can copy and alter:
+
+```
+@container wrapper (540px <= width <= 800px) {
+	.wrapper {
+		grid-template-columns: minmax(240px, 2fr) 3fr;
+		grid-template-rows: auto auto 1fr auto;
+	}
+	.module.admiral {
+		grid-area: admiral;
+	}
+	.module.activity {
+		grid-area: activity;
+	}
+	.module.controls {
+		grid-area: controls;
+	}
+	.module.summary {
+		grid-area: summary;
+	}
+	.module.fleet {
+		grid-area: fleet;
+	}
+	.module.status {
+		grid-area: status;
+	}
+	.module.quests {
+		grid-area: quests;
+	}
+}
+```
+
+- `grid-template-columns` defines the width of the columns. The first column here is set to "minimum of 240 pixels and maximum of 2/5ths of the panel", while the second column is set to take the remainder or 3/5ths of the width.
+- `grid-template-rows` defines the width of the rows. Here the best tip is to take the most important row that will become bigger (usually with activity and fleet panel in it) and give it 1fr and the other rows auto. This will allow the important row to grow, while the others will get as small as possible
+- the named areas don't have to be used and you can freely place the modules into the grid by using numbering (which corresponds to bars of an imaginary table of the grid, numbered from 1). For example this CSS of admiral module is identical to what is the default setting above, it tells the admiral module to be placed between the first and second bar of the table column-wise and the first and third bar of the table row-wise (meaning it spans two rows):
+
+```
+@container wrapper (540px <= width <= 800px) {
+	.module.admiral {
+		grid-column: 1 / 2;
+		grid-row: 1 / 3;
+	}
+}
+```
+
+- working with grid can be difficult at times - the areas can overlap, the widths can behave wonky at times, and so on. Don't feel discouraged if it doesn't work right away, there's usually a solution that will make it work so that it does what you want (or you can visit us at discord for some guidance!)
+
+### Triple column order
+Working with triple column order is identical to the double column layout, just with different layout of the modules. There are two widths to work with, but you only need to change one, usually. The areas are named identically:
+
+| admiral | fleet| controls |
+| --- | --- | --- |
+| **admiral** | **fleet** | **summary** |
+| **activity** | **fleet** | **quests** |
+| **activity** | **fleet** | **status** |
+
+The following CSS is for changing the layout between 801 and 960 pixels; the left column is between 240 pixels and 1/4 of the panel width wide, the middle column (with fleet module) takes half of the panel (or 2/3rds of the remainder without 240px) and the right column takes the remaining 1/4 of the panel (or 1/3rds of the remainder without 240px); the heights are as before, the main row that increases as possible is the activity panel one:
+
+```
+@container wrapper (800px < width <= 960px) {
+	.wrapper {
+		grid-template-columns: minmax(240px, 2fr) 4fr 2fr;
+		grid-template-rows: auto auto 1fr auto;
+	}
+	.module.admiral {
+		grid-area: admiral;
+	}
+	.module.activity {
+		grid-area: activity;
+	}
+	.module.controls {
+		grid-area: controls;
+	}
+	.module.summary {
+		grid-area: summary;
+	}
+	.module.fleet {
+		grid-area: fleet;
+	}
+	.module.status {
+		grid-area: status;
+	}
+	.module.quests {
+		grid-area: quests;
+	}
+}
+```
+
+And the following CSS is for the layout above 961 pixels; the column and row workings are identical to the other three column layout width:
+
+```
+@container wrapper (width > 960px) {
+	.wrapper {
+		grid-template-columns: minmax(240px, 2fr) 4fr 2fr;
+		grid-template-rows: auto auto 1fr auto;
+	}
+	.module.admiral {
+		grid-area: admiral;
+	}
+	.module.activity {
+		grid-area: activity;
+	}
+	.module.controls {
+		grid-area: controls;
+	}
+	.module.summary {
+		grid-area: summary;
+	}
+	.module.fleet {
+		grid-area: fleet;
+	}
+	.module.status {
+		grid-area: status;
+	}
+	.module.quests {
+		grid-area: quests;
+	}
+}
+```
